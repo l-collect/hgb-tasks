@@ -5318,6 +5318,44 @@
                 "exact": true
               }
             }
+          },
+          "邮件页": {
+            "elements": {
+              "系统邮件": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1750,
+                  290,
+                  140,
+                  240
+                ],
+                "text": "系统邮件"
+              },
+              "一键已读": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  250,
+                  895,
+                  240,
+                  80
+                ],
+                "text": "一键已读"
+              },
+              "关闭": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1710,
+                  118,
+                  106,
+                  106
+                ],
+                "template": "panel-close",
+                "minimumScore": 0.8
+              }
+            }
           }
         }
       },
@@ -5740,6 +5778,13 @@
       "bytes": 10535,
       "sha256": "93d993342797626a9c36fdfd6a8036125f783f2ddbf8c76528a3549f4922bad3",
       "release": "v1.1.0"
+    },
+    {
+      "id": "panel-close",
+      "assetName": "panel-close.61fb2d4c.png",
+      "bytes": 7778,
+      "sha256": "61fb2d4cb08b7572b67da86e38bdd2c959892689d900c262eb9babff215080a3",
+      "release": "v3"
     }
   ],
   "taskOrder": [
