@@ -1,0 +1,179 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_f0784c1b6d18a6 2,36,41-42,58,63-64,92,97-98,106,111-112,118,123-124,140,144-145,161,166-167,183,188-189,205,210-211,227,232-233,249,254-255,271,276-277,298-302,320-324,327-331,340-345,348-351,354-358,369-373,400,402,404-405,413,418-419,427,432-433,439,444-445,451,456-457,463,468-469,475,480-481,493,498-499,505,507,510-511,523,528-529,535,540-541,549,554-555,567,572-573,579,584-585,593,598-599,605,610-611,623,628-629,635,640-641,649,654-655,661,666-667,679,683-684,692,697-698,706,711-712,718,723-724,730,735-736,742,747-748,760,764-765,773,778-779,785,790-791,799,804-805,811,816-817,823,828-829,835,840-841,853,858-859,865,870-871,879,884-885,891,896-897,909,914-915,921,926-927,935,940-941,947,952-953,965,970-971,977,982-983,991,996-997,1010-1011,1013-1014,1022,1024,1027-1028,1036,1041-1042,1048,1053-1054,1067-1068,1070-1071,1077,1081-1082,1090,1092,1095-1096,1102,1107-1108,1114,1119-1120,1126,1131-1132,1138,1143-1144,1157-1158,1160-1161,1169,1174-1175,1181,1186-1187,1195,1200-1201,1207,1212-1213,1498-2283
+games/onmyoji/snippets/battle-auto-loop.hgb
+  s_f4e653c1a95d8d::t_fd00c45ac24fde 11,14,17-18,20,25,27,29-30,32,34,36-43
+games/onmyoji/snippets/bounty-accept.hgb
+  s_f4e653c1a95d8d::t_d00ee9936be153 2,4
+games/onmyoji/snippets/breach-finish.hgb
+  s_f4e653c1a95d8d::t_5a0880a2a3d371 4,6-12
+games/onmyoji/snippets/breach-retreat.hgb
+  s_f4e653c1a95d8d::t_7d3c8fd235e7c0 3-5,7-11
+games/onmyoji/snippets/close-new-shikigami.hgb
+  s_f4e653c1a95d8d::t_9cfda1ca7af371 1-2
+games/onmyoji/snippets/close-reward.hgb
+  s_f4e653c1a95d8d::t_64e3e56173c3d2 2-3
+games/onmyoji/snippets/daily-gift-step.hgb
+  s_f4e653c1a95d8d::t_16b53c5493abf5 4-5,8-9
+games/onmyoji/snippets/enter-duel.hgb
+  s_f4e653c1a95d8d::t_f8f0675c03493e 4-9
+games/onmyoji/snippets/enter-orochi.hgb
+  s_f4e653c1a95d8d::t_7f4e4abb642b6b 4-5
+games/onmyoji/snippets/enter-town.hgb
+  s_f4e653c1a95d8d::t_198b51ba7ebae6 2,4-5,7-14
+games/onmyoji/snippets/exit-subpage-courtyard.hgb
+  s_f4e653c1a95d8d::t_03261af196cddc 2-3,6-7,10-11,13-14
+games/onmyoji/snippets/exit-to-login.hgb
+  s_f4e653c1a95d8d::t_69289e522cdcb4 4,10,13-15
+games/onmyoji/snippets/fb-tap-any-continue.hgb
+  s_f4e653c1a95d8d::t_a4a9932fd2161d 1
+games/onmyoji/snippets/fb-tap-cancel.hgb
+  s_f4e653c1a95d8d::t_15d632e9efd913 1
+games/onmyoji/snippets/fb-tap-chapter-back.hgb
+  s_f4e653c1a95d8d::t_1ded45a5c21922 1
+games/onmyoji/snippets/fb-tap-close-blank.hgb
+  s_f4e653c1a95d8d::t_cd81c06defd6cb 1
+games/onmyoji/snippets/fb-tap-frame-back.hgb
+  s_f4e653c1a95d8d::t_d615ed38db3433 1
+games/onmyoji/snippets/fb-tap-idle.hgb
+  s_f4e653c1a95d8d::t_35e62a461e5da9 1
+games/onmyoji/snippets/fb-tap-lot-close.hgb
+  s_f4e653c1a95d8d::t_f40d6157e77b16 1
+games/onmyoji/snippets/fb-tap-page-back.hgb
+  s_f4e653c1a95d8d::t_59790dc4f6d140 1-2
+games/onmyoji/snippets/fb-tap-pet-treasure.hgb
+  s_f4e653c1a95d8d::t_d0fbe3d2a3ef03 1
+games/onmyoji/snippets/fb-tap-reward-blank.hgb
+  s_f4e653c1a95d8d::t_efad121c2992cc 1
+games/onmyoji/snippets/fb-tap-town-back.hgb
+  s_f4e653c1a95d8d::t_73e2d11fe06cad 1
+games/onmyoji/snippets/flower-claim.hgb
+  s_f4e653c1a95d8d::t_9f5864c7f9487e 2-3,6,8-10,15,17,19,22-23,26
+games/onmyoji/snippets/flower-step.hgb
+  s_f4e653c1a95d8d::t_b04ce18b16ac86 3-4,6-7,9-10
+games/onmyoji/snippets/friendship-claim-body.hgb
+  s_f4e653c1a95d8d::t_0d34f350e6dd6f 2,4-5,9
+games/onmyoji/snippets/gift-claim-body.hgb
+  s_f4e653c1a95d8d::t_768af0e9d26ff7 3-5,7-11,13,15
+games/onmyoji/snippets/guild-step.hgb
+  s_f4e653c1a95d8d::t_6c7fb8b85746c2 5-10,15-16,19-20,22,24
+games/onmyoji/snippets/mail-claim-body.hgb
+  s_f4e653c1a95d8d::t_000b8424563fbf 2,4-7,11
+games/onmyoji/snippets/menu.hgb
+  s_f4e653c1a95d8d::t_0a1f3f9403c627 3-6
+games/onmyoji/snippets/nav-bounty-close.hgb
+  s_f4e653c1a95d8d::t_6e4f2be23a3f15 1
+games/onmyoji/snippets/nav-breach-close.hgb
+  s_f4e653c1a95d8d::t_2041bbbaa87db2 1
+games/onmyoji/snippets/nav-courtyard-bounty.hgb
+  s_f4e653c1a95d8d::t_f75624131ea860 2
+games/onmyoji/snippets/nav-courtyard-explore.hgb
+  s_f4e653c1a95d8d::t_f75d6f2f784e7a 1
+games/onmyoji/snippets/nav-courtyard-flower.hgb
+  s_f4e653c1a95d8d::t_c2d9dddd4eee3e 2
+games/onmyoji/snippets/nav-courtyard-friends.hgb
+  s_f4e653c1a95d8d::t_a8daa1c2ad3df4 2
+games/onmyoji/snippets/nav-courtyard-guild.hgb
+  s_f4e653c1a95d8d::t_e452df993bc56f 2
+games/onmyoji/snippets/nav-courtyard-mail.hgb
+  s_f4e653c1a95d8d::t_4f86885fb804f0 1
+games/onmyoji/snippets/nav-courtyard-shop.hgb
+  s_f4e653c1a95d8d::t_a3868711f94539 2
+games/onmyoji/snippets/nav-explore-back.hgb
+  s_f4e653c1a95d8d::t_cde1d888ab3748 1
+games/onmyoji/snippets/nav-explore-breach.hgb
+  s_f4e653c1a95d8d::t_9baf0096f32c43 1
+games/onmyoji/snippets/nav-flower-back.hgb
+  s_f4e653c1a95d8d::t_ca39118738908f 1
+games/onmyoji/snippets/nav-friends-close.hgb
+  s_f4e653c1a95d8d::t_e38d391a8f319c 1
+games/onmyoji/snippets/nav-guild-back.hgb
+  s_f4e653c1a95d8d::t_6c71bf53419860 1
+games/onmyoji/snippets/nav-guild-realm.hgb
+  s_f4e653c1a95d8d::t_92553b29907e23 1
+games/onmyoji/snippets/nav-home-icon.hgb
+  s_f4e653c1a95d8d::t_87395d4abcaf6d 1
+games/onmyoji/snippets/nav-login-enter.hgb
+  s_f4e653c1a95d8d::t_9ccb590c205112 2-3,5-6,11-12,14-15,17-18
+games/onmyoji/snippets/nav-mail-close.hgb
+  s_f4e653c1a95d8d::t_f0b18dc7f76123 1
+games/onmyoji/snippets/nav-page-back.hgb
+  s_f4e653c1a95d8d::t_1c22828728c973 1
+games/onmyoji/snippets/nav-realm-back.hgb
+  s_f4e653c1a95d8d::t_0aee24360b22c1 1
+games/onmyoji/snippets/nav-realm-training.hgb
+  s_f4e653c1a95d8d::t_8cc42474bf65cd 1
+games/onmyoji/snippets/nav-shop-gift.hgb
+  s_f4e653c1a95d8d::t_d4340f1b9d3de4 2,4-7
+games/onmyoji/snippets/oneclick-step.hgb
+  s_f4e653c1a95d8d::t_d6594f641fc9ad 4-5,7-14,17,19-23,27-28
+games/onmyoji/snippets/realm-card-activate.hgb
+  s_f4e653c1a95d8d::t_705ced1b221856 5-9,11-15,17-21,23-28,30-33
+games/onmyoji/snippets/realm-enter.hgb
+  s_f4e653c1a95d8d::t_339b99ba2794e7 2-3
+games/onmyoji/snippets/realm-go.hgb
+  s_f4e653c1a95d8d::t_b6f68afa3737b5 12-13,15,17
+games/onmyoji/snippets/tap-cancel.hgb
+  s_f4e653c1a95d8d::t_a5076f37704ac7 1
+games/onmyoji/snippets/tap-confirm.hgb
+  s_f4e653c1a95d8d::t_13c4c1212a6e16 1
+games/onmyoji/snippets/tap-reject.hgb
+  s_f4e653c1a95d8d::t_50dca163735cf3 1
+games/onmyoji/snippets/wq-challenge.hgb
+  s_f4e653c1a95d8d::t_66d1ce7ffbcac2 2-3,6,8-13
+games/onmyoji/snippets/wq-claim.hgb
+  s_f4e653c1a95d8d::t_648b47caf286ce 4
+games/onmyoji/snippets/wq-explore.hgb
+  s_f4e653c1a95d8d::t_3031818a986326 3-9,11-12
+games/onmyoji/snippets/wq-list.hgb
+  s_f4e653c1a95d8d::t_badc7d51823d8a 2-4
+games/onmyoji/snippets/wq-pick.hgb
+  s_f4e653c1a95d8d::t_f91ea8907b2423 2-4,7-8,11-12,15-16,19-20,23-24,27-28,31-32,35,38-41
+games/onmyoji/tasks/daily-activities.hgb
+  s_f4e653c1a95d8d::t_3316eb8f2c2c95 229-230,234-235,237,239,241,249,251-252,265,283-284,286,366,378-379,381
+games/onmyoji/tasks/daily-tour.hgb
+  s_f4e653c1a95d8d::t_80d1dc9f8d72f9 136-137,139,161-162,165-166
+games/onmyoji/tasks/duel.hgb
+  s_f4e653c1a95d8d::t_9de944c84443d6 266-267,270-272,274-275,279,325-326,345-346,364-365,384-385,408-409,432-433,453
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_818003f300f7c6 233-234,237,240,246-249,255,300-301
+games/onmyoji/tasks/game-lifecycle.hgb
+  s_f4e653c1a95d8d::t_56afe8d41c3fb4 49-51,66-67,69-76,91-92
+games/onmyoji/tasks/guild-evening.hgb
+  s_f4e653c1a95d8d::t_a25e6af4094508 188-189,212-213,224-225
+games/onmyoji/tasks/realm-breach.hgb
+  s_f4e653c1a95d8d::t_b1831291246338 213-214,216,224-225,230,236,241,245,253-255,257,259-261,263,266-267,271,276-277,281,285-286,289,293-294,297,302-305,312
+games/onmyoji/tasks/shikigami-foster.hgb
+  s_f4e653c1a95d8d::t_43d56b4e2003e8 119-121,123,125-127,133,135,137,139,143,145,147,149,153,155,157,159,161,163-164,167,170-173,180-188,191-195,201,203-206,214-220,222,229-234,236-244,246-252,256,264-266,268-272,274,276,278-280,283,285,287,289-290,292,295-297
+games/onmyoji/tasks/soul-farming.hgb
+  s_f4e653c1a95d8d::t_e4f411e50f2876 246-247,253-254,260-261,267-268,272-273
+games/onmyoji/tasks/spirit-realm.hgb
+  s_f4e653c1a95d8d::t_66132a794ffc23 229-230,244,247,251-252,258,261
+games/onmyoji/tasks/team-farming.hgb
+  s_f4e653c1a95d8d::t_21d5d29afd1c1c 355-356,363-364,402-403,405-408,412,415-416,418-419,421-422,424-425,427-428,431,435-436,440-442,445,448,455,487-488,493,495,497-499,501
+games/onmyoji/tasks/version-event.hgb
+  s_f4e653c1a95d8d::t_20cabfac0e7ddc 199,206,212,217,219,224-225,228-232,235-238,241
+games/onmyoji/tasks/wanted-quests.hgb
+  s_f4e653c1a95d8d::t_7ffd18927d3791 13-15,17,20-21,25-26,28-29,31-32,34
+games/onmyoji/tasks/weekly-challenges.hgb
+  s_f4e653c1a95d8d::t_0fe757bdcec6c9 202-203,234-237
+games/onmyoji/tasks/weekly-routine.hgb
+  s_f4e653c1a95d8d::t_19f6aadbcffd4a 87-88,127-128,132,150-151,160-161
+migration-todo.md
+  s_f4e653c1a95d8d::t_a3c05e2b5aebd0 1-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0868d8e9c6602629d8851fa42ce12330bab1e865",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
