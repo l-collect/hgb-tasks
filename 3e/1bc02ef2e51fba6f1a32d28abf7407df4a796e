@@ -1,0 +1,23 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_cfc0d3bb9b46d1 5321-5358,5781-5787
+games/onmyoji/snippets/mail-claim-body.hgb
+  s_f4e653c1a95d8d::t_6e654ef32a5ad6 2,4,11
+games/onmyoji/snippets/nav-mail-close.hgb
+  s_f4e653c1a95d8d::t_547af4c11f6ffc 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3e1bc02ef2e51fba6f1a32d28abf7407df4a796e",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "unknown"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
