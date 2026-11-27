@@ -1,0 +1,33 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_5542d31e624584 3167,3169-3170
+  s_f4e653c1a95d8d::t_30388fb053c55d 2290-2299,2796,2798,2800,5393-5431,5863-5876
+  s_f4e653c1a95d8d::t_c81d6e15940ae9 966-969,971-972,975,978-979,981,984,2799,2802-2807,5367-5381,5383,5387-5390,5392
+  s_f4e653c1a95d8d::t_642ce28bf17960 399,2797,2801
+games/onmyoji/snippets/guild-step.hgb
+  s_f4e653c1a95d8d::t_5542d31e624584 16
+games/onmyoji/tasks/daily-tour.hgb
+  s_f4e653c1a95d8d::t_30388fb053c55d 140-142,147-148,151-153
+  s_f4e653c1a95d8d::t_e2551b4da0bfa3 139,154
+games/onmyoji/snippets/friendship-claim-body.hgb
+  s_f4e653c1a95d8d::t_c81d6e15940ae9 2,4,9
+games/onmyoji/snippets/nav-friends-close.hgb
+  s_f4e653c1a95d8d::t_1f574dda1886b4 1
+games/onmyoji/snippets/nav-mail-close.hgb
+  s_f4e653c1a95d8d::t_d6e4eee6818d1d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "085a2a7afbfb2804f3d8e351a6a143da622f5b84",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
