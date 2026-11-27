@@ -904,28 +904,28 @@
           "name": "邮箱",
           "text": [
             {
-              "text": "邮箱",
+              "text": "一键已读",
               "minimumConfidence": 0.8,
               "within": [
-                840,
-                70,
+                250,
+                895,
                 240,
-                100
+                80
               ],
               "contains": true,
-              "anchor": "el:ui:中上"
+              "anchor": "el:ui:中中"
             },
             {
               "text": "邮件",
               "minimumConfidence": 0.8,
               "within": [
-                1626,
+                1750,
                 290,
-                120,
+                140,
                 460
               ],
               "contains": true,
-              "anchor": "el:ui:右中"
+              "anchor": "el:ui:中中"
             }
           ],
           "absentText": [
