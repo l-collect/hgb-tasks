@@ -4,7 +4,8 @@
     "id": "onmyoji",
     "name": "阴阳师",
     "androidPackages": [
-      "com.netease.onmyoji"
+      "com.netease.onmyoji",
+      "com.netease.onmyoji.wyzymnqsd_cps"
     ],
     "identityPolicy": "NONE",
     "categories": [
