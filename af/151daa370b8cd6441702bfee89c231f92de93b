@@ -1,0 +1,49 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_d96ce5896e0fec 5340-5361
+  s_f4e653c1a95d8d::t_05bd55e92efc6b 574,586,3286-3289,3291-3292
+  s_f4e653c1a95d8d::t_51e3a508d5fbff 2812-2822
+  s_f4e653c1a95d8d::t_a6e5a8f03ca273 2801-2805,2810-2811
+  s_f4e653c1a95d8d::t_e491e10360566d 5249-5252
+  s_f4e653c1a95d8d::t_9bb3f719f610d2 2352-2355,2357-2358,5915-5920
+  s_f4e653c1a95d8d::t_616969edd40ef6 5332,5334-5337
+  s_f4e653c1a95d8d::t_433457d7693330 5212-5215,5221-5222,5225-5226,5229-5230
+  s_f4e653c1a95d8d::t_d5a19eeadb44fa 568,570
+  s_f4e653c1a95d8d::t_256f6e23cceaf7 1843,1845-1846,1848
+  s_f4e653c1a95d8d::t_6e1b61fa96fdc6 2806-2809
+  s_f4e653c1a95d8d::t_b088c51406a522 565,569,571,577,580-583
+  s_f4e653c1a95d8d::t_1cdfde812fee14 5921
+games/onmyoji/snippets/breach-finish.hgb
+  s_f4e653c1a95d8d::t_c6e0bb5948da64 9
+  s_f4e653c1a95d8d::t_51e3a508d5fbff 8,10,12
+  s_f4e653c1a95d8d::t_a6e5a8f03ca273 11
+  s_f4e653c1a95d8d::t_4494f98aa1b977 4,14
+games/onmyoji/tasks/realm-breach.hgb
+  s_f4e653c1a95d8d::t_433457d7693330 249
+  s_f4e653c1a95d8d::t_256f6e23cceaf7 222,224,232,253
+  s_f4e653c1a95d8d::t_2e1382d5a91f11 210,212-215,217-218
+  s_f4e653c1a95d8d::t_616969edd40ef6 220-221
+  s_f4e653c1a95d8d::t_51e3a508d5fbff 211,216,260,262,264,266-267,269,271
+  s_f4e653c1a95d8d::t_4cdaa58c72b047 270,273
+  s_f4e653c1a95d8d::t_e491e10360566d 275
+  s_f4e653c1a95d8d::t_181297ba79933e 286-287,294-295,301-302
+  s_f4e653c1a95d8d::t_61e7fee2dd94bd 236,242,285,293,300
+  s_f4e653c1a95d8d::t_941c35a64f03d0 288-290,296-297,303-304
+games/onmyoji/snippets/breach-retreat.hgb
+  s_f4e653c1a95d8d::t_b469d9944bf98d 4-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "af151daa370b8cd6441702bfee89c231f92de93b",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
