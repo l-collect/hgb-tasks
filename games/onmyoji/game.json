@@ -1,5 +1,5 @@
 {
-  "formatVersion": 1,
+  "formatVersion": 2,
   "target": {
     "id": "onmyoji",
     "name": "阴阳师",
@@ -33,12 +33,13 @@
                 "text": "已断开游戏服务器",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -54,12 +55,13 @@
                 "text": "协助悬赏封印",
                 "minimumConfidence": 0.8,
                 "within": [
-                  1000,
+                  760,
                   50,
                   440,
                   100
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中上"
               }
             ]
           },
@@ -87,12 +89,13 @@
                 "text": "扩展包下载",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ],
             "absentText": [
@@ -100,23 +103,25 @@
                 "text": "阴阳寮",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               },
               {
                 "text": "商店",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -132,11 +137,12 @@
                 "text": "获得",
                 "minimumConfidence": 0.8,
                 "within": [
-                  650,
+                  410,
                   20,
                   250,
                   320
-                ]
+                ],
+                "anchor": "el:ui:中上"
               }
             ]
           },
@@ -152,12 +158,13 @@
                 "text": "持有御魂过多",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -173,12 +180,13 @@
                 "text": "即将更换",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -194,12 +202,13 @@
                 "text": "重新启动",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -215,12 +224,13 @@
                 "text": "下载更新",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -236,12 +246,13 @@
                 "text": "继续战斗",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -257,12 +268,13 @@
                 "text": "是否提取",
                 "minimumConfidence": 0.8,
                 "within": [
-                  700,
+                  460,
                   280,
                   1000,
                   280
                 ],
-                "contains": true
+                "contains": true,
+                "anchor": "el:ui:中中"
               }
             ]
           },
@@ -283,11 +295,11 @@
       ],
       "colors": {
         "突破列表": [
-          "1000,140#4A3625",
-          "1380,140#463323",
-          "1190,100#745531",
-          "1565,895#493625",
-          "330,700#A19C9A"
+          "760,140#4A3625",
+          "1140,140#463323",
+          "950,100#745531",
+          "1325,895#493625",
+          "90,700#A19C9A"
         ],
         "突破卡-未破": [
           "300,20#DACBBC",
@@ -305,18 +317,18 @@
           "434,92#681727"
         ],
         "准备页返回": [
-          "164,38#D9B791",
-          "188,44#D7B189",
-          "170,44#332C2F",
-          "170,62#CDA376",
-          "146,50#211B21"
+          "48,38#D9B791",
+          "72,44#D7B189",
+          "54,44#332C2F",
+          "54,62#CDA376",
+          "30,50#211B21"
         ],
         "突破列表-暗": [
-          "1000,140#251B12",
-          "1380,140#231911",
-          "1190,100#3A2A18",
-          "1565,895#241B12",
-          "330,700#504E4D"
+          "760,140#251B12",
+          "1140,140#231911",
+          "950,100#3A2A18",
+          "1325,895#241B12",
+          "90,700#504E4D"
         ],
         "进攻按钮": [
           "292,340#F3B25E",
@@ -325,25 +337,25 @@
           "422,385#F3B25E"
         ],
         "再次挑战": [
-          "1540,750#E3D8CB",
-          "1530,760#F9EFE4",
-          "1520,780#FFF5EC",
-          "1510,790#FDFAF4",
-          "1570,720#822516",
-          "1580,700#BD482E"
+          "1300,750#E3D8CB",
+          "1290,760#F9EFE4",
+          "1280,780#FFF5EC",
+          "1270,790#FDFAF4",
+          "1330,720#822516",
+          "1340,700#BD482E"
         ],
         "自动挑战-关": [
-          "1838,1003#6A6A6B",
-          "1856,1003#6E6E6E",
-          "1844,1009#6B6B6C",
-          "1862,1009#676767"
+          "1474,1003#6A6A6B",
+          "1492,1003#6E6E6E",
+          "1480,1009#6B6B6C",
+          "1498,1009#676767"
         ],
         "庭院町中牌": [
-          "1374,369#ADA79F",
-          "1332,390#B5AFBB",
-          "1326,402#B5B5B3",
-          "1332,414#B9AFA3",
-          "1353,444#B3AA93"
+          "1134,369#ADA79F",
+          "1092,390#B5AFBB",
+          "1086,402#B5B5B3",
+          "1092,414#B9AFA3",
+          "1113,444#B3AA93"
         ],
         "追踪栏头像框": [
           "6,-44#4F4338",
@@ -354,11 +366,11 @@
           "40,26#463E34"
         ],
         "章节返回": [
-          "152,18#3E281E",
-          "184,18#3E281E",
-          "166,48#FAF0B5",
-          "160,92#D2B27E",
-          "192,92#D5B784"
+          "36,18#3E281E",
+          "68,18#3E281E",
+          "50,48#FAF0B5",
+          "44,92#D2B27E",
+          "76,92#D5B784"
         ],
         "突破卡-5勋章": [
           "108,0#DACDBD",
@@ -385,11 +397,12 @@
               "template": "mail-icon",
               "minimumScore": 0.9,
               "within": [
-                1900,
+                1536,
                 0,
-                500,
+                384,
                 140
-              ]
+              ],
+              "anchor": "el:ui:右上"
             }
           ],
           "text": [
@@ -397,12 +410,13 @@
               "text": "探索",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 100,
                 700,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ],
           "absentText": [
@@ -410,56 +424,61 @@
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "今日最佳奖励",
               "minimumConfidence": 0.8,
               "within": [
-                980,
+                740,
                 630,
                 440,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             },
             {
               "text": "累计奖励",
               "minimumConfidence": 0.8,
               "within": [
-                920,
+                680,
                 730,
                 200,
                 70
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中下"
             },
             {
               "text": "庭院事务",
               "minimumConfidence": 0.8,
               "within": [
-                620,
+                380,
                 50,
                 400,
                 110
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "点击任意位置继续",
               "minimumConfidence": 0.8,
               "within": [
-                880,
+                640,
                 650,
                 640,
                 140
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             }
           ]
         },
@@ -471,23 +490,25 @@
               "text": "进入游戏",
               "minimumConfidence": 0.75,
               "within": [
-                960,
+                720,
                 820,
                 480,
                 140
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中下"
             },
             {
               "text": "用户协议",
               "minimumConfidence": 0.75,
               "within": [
-                1960,
+                1596,
                 0,
-                440,
+                324,
                 85
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右上"
             }
           ]
         },
@@ -499,23 +520,25 @@
               "text": "主线",
               "minimumConfidence": 0.8,
               "within": [
-                1940,
+                1576,
                 230,
                 180,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右上"
             },
             {
               "text": "结界突破",
               "minimumConfidence": 0.8,
               "within": [
-                320,
+                80,
                 960,
                 480,
                 110
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中下"
             }
           ],
           "absentText": [
@@ -523,12 +546,13 @@
               "text": "悬赏目标",
               "minimumConfidence": 0.8,
               "within": [
-                1180,
+                940,
                 230,
                 500,
                 70
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ]
         },
@@ -540,23 +564,25 @@
               "text": "结界突破",
               "minimumConfidence": 0.8,
               "within": [
-                1040,
+                800,
                 80,
                 300,
                 110
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "刷新",
               "minimumConfidence": 0.8,
               "within": [
-                1680,
+                1316,
                 760,
                 320,
                 130
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右下"
             }
           ],
           "absentText": [
@@ -564,23 +590,25 @@
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "确定",
               "minimumConfidence": 0.8,
               "within": [
-                1200,
+                960,
                 590,
                 320,
                 120
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             }
           ]
         },
@@ -592,23 +620,25 @@
               "text": "封印",
               "minimumConfidence": 0.8,
               "within": [
-                1080,
+                840,
                 60,
                 300,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "刷新",
               "minimumConfidence": 0.8,
               "within": [
-                950,
+                710,
                 890,
                 500,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中下"
             }
           ],
           "absentText": [
@@ -616,23 +646,25 @@
               "text": "悬赏目标",
               "minimumConfidence": 0.8,
               "within": [
-                1180,
+                940,
                 230,
                 500,
                 70
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ]
         },
@@ -644,11 +676,12 @@
               "template": "home-icon",
               "minimumScore": 0.8,
               "within": [
-                220,
+                104,
                 0,
                 160,
                 120
-              ]
+              ],
+              "anchor": "el:ui:左上"
             }
           ],
           "text": [
@@ -656,12 +689,13 @@
               "text": "礼包屋",
               "minimumConfidence": 0.8,
               "within": [
-                1860,
+                1496,
                 960,
                 300,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右下"
             }
           ],
           "absentText": [
@@ -669,45 +703,49 @@
               "text": "取消",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 650,
                 800,
                 120
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             },
             {
               "text": "确定",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 650,
                 800,
                 120
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             },
             {
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "御行达摩的赠礼",
               "minimumConfidence": 0.8,
               "within": [
-                500,
+                260,
                 230,
                 500,
                 130
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ]
         },
@@ -719,11 +757,12 @@
               "template": "home-icon",
               "minimumScore": 0.8,
               "within": [
-                220,
+                104,
                 0,
                 160,
                 120
-              ]
+              ],
+              "anchor": "el:ui:左上"
             }
           ],
           "text": [
@@ -731,23 +770,25 @@
               "text": "礼包屋",
               "minimumConfidence": 0.8,
               "within": [
-                1860,
+                1496,
                 960,
                 300,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右下"
             },
             {
               "text": "每日礼包",
               "minimumConfidence": 0.8,
               "within": [
-                440,
+                200,
                 180,
                 320,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ],
           "absentText": [
@@ -755,45 +796,49 @@
               "text": "取消",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 650,
                 800,
                 120
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             },
             {
               "text": "确定",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 650,
                 800,
                 120
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             },
             {
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "御行达摩的赠礼",
               "minimumConfidence": 0.8,
               "within": [
-                500,
+                260,
                 230,
                 500,
                 130
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ]
         },
@@ -805,23 +850,25 @@
               "text": "花合战",
               "minimumConfidence": 0.8,
               "within": [
-                240,
+                124,
                 20,
                 220,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:左上"
             },
             {
               "text": "奖励",
               "minimumConfidence": 0.8,
               "within": [
-                1980,
+                1616,
                 240,
                 140,
                 190
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右上"
             }
           ],
           "absentText": [
@@ -829,23 +876,25 @@
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "选择",
               "minimumConfidence": 0.8,
               "within": [
-                1080,
+                840,
                 640,
                 240,
                 110
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             }
           ]
         },
@@ -857,23 +906,25 @@
               "text": "邮箱",
               "minimumConfidence": 0.8,
               "within": [
-                1080,
+                840,
                 70,
                 240,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "邮件",
               "minimumConfidence": 0.8,
               "within": [
-                1990,
+                1626,
                 290,
                 120,
                 460
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右中"
             }
           ],
           "absentText": [
@@ -881,23 +932,25 @@
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "全部领取",
               "minimumConfidence": 0.8,
               "within": [
-                980,
+                740,
                 80,
                 420,
                 110
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ]
         },
@@ -909,23 +962,25 @@
               "text": "好友",
               "minimumConfidence": 0.8,
               "within": [
-                1080,
+                840,
                 60,
                 240,
                 90
               ],
-              "contains": false
+              "contains": false,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "好友",
               "minimumConfidence": 0.8,
               "within": [
-                430,
+                314,
                 130,
                 200,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:左上"
             }
           ],
           "absentText": [
@@ -933,12 +988,13 @@
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             }
           ]
         },
@@ -950,11 +1006,12 @@
               "template": "realm-back",
               "minimumScore": 0.85,
               "within": [
-                100,
                 0,
-                220,
+                0,
+                204,
                 130
-              ]
+              ],
+              "anchor": "el:ui:左上"
             }
           ],
           "text": [
@@ -962,12 +1019,13 @@
               "text": "寮信息",
               "minimumConfidence": 0.8,
               "within": [
-                2040,
+                1676,
                 990,
-                280,
+                244,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右下"
             }
           ],
           "absentText": [
@@ -975,23 +1033,25 @@
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                800,
+                560,
                 150,
                 800,
                 320
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "资金领取",
               "minimumConfidence": 0.8,
               "within": [
-                540,
+                300,
                 890,
                 300,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中下"
             }
           ]
         },
@@ -1003,21 +1063,23 @@
               "template": "realm-back",
               "minimumScore": 0.85,
               "within": [
-                100,
                 0,
-                220,
+                0,
+                204,
                 130
-              ]
+              ],
+              "anchor": "el:ui:左上"
             },
             {
               "template": "realm-training",
               "minimumScore": 0.8,
               "within": [
-                1000,
+                760,
                 330,
                 320,
                 400
-              ]
+              ],
+              "anchor": "el:ui:中中"
             }
           ],
           "absentText": [
@@ -1025,56 +1087,61 @@
               "text": "寮信息",
               "minimumConfidence": 0.8,
               "within": [
-                2040,
+                1676,
                 990,
-                280,
+                244,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右下"
             },
             {
               "text": "体力食盒",
               "minimumConfidence": 0.8,
               "within": [
-                1000,
+                760,
                 110,
                 450,
                 140
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "经验酒壶",
               "minimumConfidence": 0.8,
               "within": [
-                1000,
+                760,
                 110,
                 450,
                 140
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "结界卡",
               "minimumConfidence": 0.8,
               "within": [
-                1080,
+                840,
                 50,
                 320,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "获得奖励",
               "minimumConfidence": 0.8,
               "within": [
-                900,
+                660,
                 260,
                 600,
                 200
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中中"
             }
           ]
         },
@@ -1086,11 +1153,12 @@
               "template": "page-back",
               "minimumScore": 0.85,
               "within": [
-                60,
                 0,
-                240,
+                0,
+                184,
                 180
-              ]
+              ],
+              "anchor": "el:ui:左上"
             }
           ],
           "text": [
@@ -1098,23 +1166,25 @@
               "text": "式神育成",
               "minimumConfidence": 0.8,
               "within": [
-                180,
+                64,
                 20,
                 340,
                 110
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:左上"
             },
             {
               "text": "式神录",
               "minimumConfidence": 0.8,
               "within": [
-                2050,
+                1686,
                 900,
                 180,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:右下"
             }
           ],
           "absentText": [
@@ -1122,23 +1192,25 @@
               "text": "进入好友结界寄养式神",
               "minimumConfidence": 0.8,
               "within": [
-                1300,
+                1060,
                 140,
                 520,
                 90
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中上"
             },
             {
               "text": "确定",
               "minimumConfidence": 0.8,
               "within": [
-                1220,
+                980,
                 770,
                 260,
                 100
               ],
-              "contains": true
+              "contains": true,
+              "anchor": "el:ui:中下"
             }
           ]
         }
@@ -1423,476 +1495,792 @@
           "use": "fb-tap-page-back"
         }
       ],
-      "regions": {
-        "探索底栏": [
-          160,
-          960,
-          1650,
-          115
-        ],
-        "底栏觉醒": [
-          172,
-          960,
-          160,
-          115
-        ],
-        "底栏御魂": [
-          315,
-          960,
-          160,
-          115
-        ],
-        "底栏御灵": [
-          602,
-          960,
-          160,
-          115
-        ],
-        "底栏委派": [
-          743,
-          960,
-          160,
-          115
-        ],
-        "底栏秘闻": [
-          888,
-          960,
-          160,
-          115
-        ],
-        "底栏地鬼": [
-          1033,
-          960,
-          160,
-          115
-        ],
-        "底栏英杰": [
-          1317,
-          960,
-          160,
-          115
-        ],
-        "底栏六道": [
-          1462,
-          960,
-          160,
-          115
-        ],
-        "底栏契灵": [
-          1606,
-          960,
-          160,
-          115
-        ],
-        "庭院底栏": [
-          950,
-          960,
-          1250,
-          105
-        ],
-        "庭院图鉴": [
-          242,
-          955,
-          160,
-          100
-        ],
-        "庭院珍旅居": [
-          435,
-          955,
-          160,
-          100
-        ],
-        "庭院纳物库": [
-          629,
-          955,
-          160,
-          100
-        ],
-        "庭院组队": [
-          817,
-          955,
-          160,
-          100
-        ],
-        "庭院阴阳术": [
-          1789,
-          955,
-          160,
-          100
-        ],
-        "庭院式神录": [
-          1981,
-          955,
-          160,
-          100
-        ],
-        "町中灯笼区": [
-          820,
-          200,
-          760,
-          360
-        ],
-        "左上标题": [
-          60,
-          0,
-          460,
-          140
-        ],
-        "顶部居中标题": [
-          880,
-          30,
-          640,
-          150
-        ],
-        "右下挑战区": [
-          1740,
-          740,
-          640,
-          320
-        ],
-        "战斗准备区": [
-          1940,
-          700,
-          440,
-          300
-        ],
-        "战斗左下自动": [
-          0,
-          920,
-          240,
-          160
-        ],
-        "战斗左上退出": [
-          0,
-          0,
-          160,
-          140
-        ],
-        "结算底部继续": [
-          720,
-          900,
-          1660,
-          175
-        ],
-        "获得奖励标题": [
-          800,
-          150,
-          800,
-          320
-        ],
-        "弹窗正文区": [
-          700,
-          300,
-          1000,
-          420
-        ],
-        "弹窗按钮区": [
-          760,
-          540,
-          880,
-          240
-        ],
-        "弹窗确认右侧": [
-          1180,
-          540,
-          460,
-          220
-        ],
-        "突破标题": [
-          1020,
-          75,
-          360,
-          140
-        ],
-        "突破券区": [
-          1900,
-          0,
-          490,
-          100
-        ],
-        "突破刷新区": [
-          1660,
-          750,
-          340,
-          180
-        ],
-        "突破右侧寮签": [
-          2080,
-          280,
-          280,
-          480
-        ],
-        "突破进攻面板": [
-          400,
-          150,
-          1600,
-          900
-        ],
-        "寮突左下次数": [
-          180,
-          780,
-          360,
-          130
-        ],
-        "御魂类型面板": [
-          240,
-          140,
-          1920,
-          800
-        ],
-        "御魂左侧层数": [
-          280,
-          160,
-          540,
-          780
-        ],
-        "御灵左侧层数": [
-          200,
-          180,
-          540,
-          760
-        ],
-        "御灵种类区": [
-          260,
-          180,
-          1880,
-          720
-        ],
-        "地鬼筛选按钮": [
-          2100,
-          50,
-          200,
-          100
-        ],
-        "地鬼右侧页签": [
-          2200,
-          150,
-          180,
-          800
-        ],
-        "地鬼挑战列表": [
-          1720,
-          220,
-          500,
-          800
-        ],
-        "委派任务列表": [
-          1880,
-          160,
-          460,
-          780
-        ],
-        "委派右下按钮": [
-          1740,
-          360,
-          600,
-          640
-        ],
-        "逢魔四次按钮": [
-          1940,
-          760,
-          380,
-          270
-        ],
-        "逢魔集结入口": [
-          40,
-          340,
-          380,
-          460
-        ],
-        "斗技右下战斗": [
-          1920,
-          780,
-          420,
-          260
-        ],
-        "探索章节列表": [
-          1720,
-          160,
-          620,
-          780
-        ],
-        "探索进入按钮": [
-          1440,
-          720,
-          540,
-          260
-        ],
-        "秘闻列表区": [
-          1720,
-          150,
-          620,
-          780
-        ],
-        "秘闻挑战按钮": [
-          1840,
-          780,
-          460,
-          260
-        ],
-        "神社列表区": [
-          240,
-          140,
-          1920,
-          780
-        ],
-        "庭院右侧活动区": [
-          1720,
-          160,
-          640,
-          660
-        ],
-        "宠物快速喂养区": [
-          1400,
-          720,
-          760,
-          340
-        ],
-        "商店底部栏": [
-          800,
-          930,
-          1500,
-          145
-        ],
-        "杂货铺右侧标签": [
-          2000,
-          140,
-          380,
-          820
-        ],
-        "商店商品网格": [
-          360,
-          130,
-          1620,
-          820
-        ],
-        "组队左侧分类": [
-          180,
-          160,
-          380,
-          780
-        ],
-        "组队右下按钮": [
-          1600,
-          820,
-          740,
-          240
-        ],
-        "英杰右侧入口": [
-          1760,
-          380,
-          560,
-          520
-        ],
-        "式神录预设按钮": [
-          540,
-          60,
-          420,
-          160
-        ],
-        "预设底部栏": [
-          1960,
-          910,
-          420,
-          165
-        ],
-        "预设分组列表": [
-          2040,
-          90,
-          340,
-          880
-        ],
-        "预设队伍列表": [
-          1080,
-          180,
-          920,
-          760
-        ],
-        "寮神社": [
-          1640,
-          860,
-          165,
-          210
-        ],
-        "登录进入按钮": [
-          960,
-          820,
-          480,
-          140
-        ],
-        "登录选区按钮": [
-          900,
-          740,
-          600,
-          100
-        ],
-        "登录右侧菜单": [
-          2100,
-          100,
-          290,
-          920
-        ],
-        "用户中心卡片": [
-          400,
-          70,
-          1600,
-          940
-        ],
-        "用户中心切换": [
-          1620,
-          200,
-          340,
-          160
-        ],
-        "设置面板顶部": [
-          920,
-          50,
-          560,
-          120
-        ],
-        "设置左下按钮区": [
-          520,
-          680,
-          480,
-          200
-        ],
-        "逢魔密信标题": [
-          880,
-          50,
-          640,
-          140
-        ],
-        "逢魔密信题目": [
-          880,
-          240,
-          670,
-          155
-        ],
-        "逢魔密信选项一": [
-          875,
-          385,
-          675,
-          115
-        ],
-        "逢魔密信选项二": [
-          875,
-          520,
-          675,
-          115
-        ],
-        "逢魔密信选项三": [
-          875,
-          655,
-          675,
-          115
-        ],
-        "逢魔右侧灯笼区": [
-          2220,
-          280,
-          175,
-          540
-        ]
-      }
+      "ui": {
+        "areas": {
+          "探索底栏": {
+            "layer": "span",
+            "anchor": "中下",
+            "box": [
+              44,
+              960,
+              1402,
+              115
+            ]
+          },
+          "底栏觉醒": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              56,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏御魂": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              199,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏御灵": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              362,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏委派": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              503,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏秘闻": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              648,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏地鬼": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              793,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏英杰": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1077,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏六道": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1222,
+              960,
+              160,
+              115
+            ]
+          },
+          "底栏契灵": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1366,
+              960,
+              160,
+              115
+            ]
+          },
+          "庭院底栏": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              710,
+              960,
+              1210,
+              105
+            ]
+          },
+          "庭院图鉴": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              126,
+              955,
+              160,
+              100
+            ]
+          },
+          "庭院珍旅居": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              319,
+              955,
+              160,
+              100
+            ]
+          },
+          "庭院纳物库": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              389,
+              955,
+              160,
+              100
+            ]
+          },
+          "庭院组队": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              577,
+              955,
+              160,
+              100
+            ]
+          },
+          "庭院阴阳术": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1425,
+              955,
+              160,
+              100
+            ]
+          },
+          "庭院式神录": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1617,
+              955,
+              160,
+              100
+            ]
+          },
+          "町中灯笼区": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              580,
+              200,
+              760,
+              360
+            ]
+          },
+          "左上标题": {
+            "layer": "ui",
+            "anchor": "左上",
+            "box": [
+              0,
+              0,
+              404,
+              140
+            ]
+          },
+          "顶部居中标题": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              640,
+              30,
+              640,
+              150
+            ]
+          },
+          "右下挑战区": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1376,
+              740,
+              544,
+              320
+            ]
+          },
+          "战斗准备区": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1576,
+              700,
+              344,
+              300
+            ]
+          },
+          "战斗左下自动": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              0,
+              920,
+              124,
+              160
+            ]
+          },
+          "战斗左上退出": {
+            "layer": "ui",
+            "anchor": "左上",
+            "box": [
+              0,
+              0,
+              44,
+              140
+            ]
+          },
+          "结算底部继续": {
+            "layer": "span",
+            "anchor": "中下",
+            "box": [
+              604,
+              900,
+              1316,
+              175
+            ]
+          },
+          "获得奖励标题": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              560,
+              150,
+              800,
+              320
+            ]
+          },
+          "弹窗正文区": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              460,
+              300,
+              1000,
+              420
+            ]
+          },
+          "弹窗按钮区": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              520,
+              540,
+              880,
+              240
+            ]
+          },
+          "弹窗确认右侧": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              940,
+              540,
+              460,
+              220
+            ]
+          },
+          "突破标题": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              780,
+              75,
+              360,
+              140
+            ]
+          },
+          "突破券区": {
+            "layer": "ui",
+            "anchor": "右上",
+            "box": [
+              1536,
+              0,
+              384,
+              100
+            ]
+          },
+          "突破刷新区": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1420,
+              750,
+              340,
+              180
+            ]
+          },
+          "突破右侧寮签": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1716,
+              280,
+              204,
+              480
+            ]
+          },
+          "突破进攻面板": {
+            "layer": "span",
+            "anchor": "中中",
+            "box": [
+              284,
+              150,
+              1352,
+              900
+            ]
+          },
+          "寮突左下次数": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              64,
+              780,
+              360,
+              130
+            ]
+          },
+          "御魂类型面板": {
+            "layer": "span",
+            "anchor": "中中",
+            "box": [
+              124,
+              140,
+              1672,
+              800
+            ]
+          },
+          "御魂左侧层数": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              40,
+              160,
+              540,
+              780
+            ]
+          },
+          "御灵左侧层数": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              0,
+              180,
+              500,
+              760
+            ]
+          },
+          "御灵种类区": {
+            "layer": "span",
+            "anchor": "中中",
+            "box": [
+              144,
+              180,
+              1632,
+              720
+            ]
+          },
+          "地鬼筛选按钮": {
+            "layer": "ui",
+            "anchor": "右上",
+            "box": [
+              1736,
+              50,
+              184,
+              100
+            ]
+          },
+          "地鬼右侧页签": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1836,
+              150,
+              84,
+              800
+            ]
+          },
+          "地鬼挑战列表": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1356,
+              220,
+              500,
+              800
+            ]
+          },
+          "委派任务列表": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1516,
+              160,
+              404,
+              780
+            ]
+          },
+          "委派右下按钮": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1376,
+              360,
+              544,
+              640
+            ]
+          },
+          "逢魔四次按钮": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1576,
+              760,
+              344,
+              270
+            ]
+          },
+          "逢魔集结入口": {
+            "layer": "ui",
+            "anchor": "左中",
+            "box": [
+              0,
+              340,
+              304,
+              460
+            ]
+          },
+          "斗技右下战斗": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1556,
+              780,
+              364,
+              260
+            ]
+          },
+          "探索章节列表": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1356,
+              160,
+              564,
+              780
+            ]
+          },
+          "探索进入按钮": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1200,
+              720,
+              540,
+              260
+            ]
+          },
+          "秘闻列表区": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1356,
+              150,
+              564,
+              780
+            ]
+          },
+          "秘闻挑战按钮": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1476,
+              780,
+              444,
+              260
+            ]
+          },
+          "神社列表区": {
+            "layer": "span",
+            "anchor": "中中",
+            "box": [
+              124,
+              140,
+              1672,
+              780
+            ]
+          },
+          "庭院右侧活动区": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1356,
+              160,
+              564,
+              660
+            ]
+          },
+          "宠物快速喂养区": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1160,
+              720,
+              760,
+              340
+            ]
+          },
+          "商店底部栏": {
+            "layer": "span",
+            "anchor": "中下",
+            "box": [
+              684,
+              930,
+              1236,
+              145
+            ]
+          },
+          "杂货铺右侧标签": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1636,
+              140,
+              284,
+              820
+            ]
+          },
+          "商店商品网格": {
+            "layer": "span",
+            "anchor": "中中",
+            "box": [
+              244,
+              130,
+              1372,
+              820
+            ]
+          },
+          "组队左侧分类": {
+            "layer": "ui",
+            "anchor": "左中",
+            "box": [
+              64,
+              160,
+              380,
+              780
+            ]
+          },
+          "组队右下按钮": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1360,
+              820,
+              560,
+              240
+            ]
+          },
+          "英杰右侧入口": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1396,
+              380,
+              524,
+              520
+            ]
+          },
+          "式神录预设按钮": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              300,
+              60,
+              420,
+              160
+            ]
+          },
+          "预设底部栏": {
+            "layer": "ui",
+            "anchor": "右下",
+            "box": [
+              1596,
+              910,
+              324,
+              165
+            ]
+          },
+          "预设分组列表": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1676,
+              90,
+              244,
+              880
+            ]
+          },
+          "预设队伍列表": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              840,
+              180,
+              920,
+              760
+            ]
+          },
+          "寮神社": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              1400,
+              860,
+              165,
+              210
+            ]
+          },
+          "登录进入按钮": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              720,
+              820,
+              480,
+              140
+            ]
+          },
+          "登录选区按钮": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              660,
+              740,
+              600,
+              100
+            ]
+          },
+          "登录右侧菜单": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1736,
+              100,
+              184,
+              920
+            ]
+          },
+          "用户中心卡片": {
+            "layer": "span",
+            "anchor": "中中",
+            "box": [
+              284,
+              70,
+              1352,
+              940
+            ]
+          },
+          "用户中心切换": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              1380,
+              200,
+              340,
+              160
+            ]
+          },
+          "设置面板顶部": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              680,
+              50,
+              560,
+              120
+            ]
+          },
+          "设置左下按钮区": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              280,
+              680,
+              480,
+              200
+            ]
+          },
+          "逢魔密信标题": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              640,
+              50,
+              640,
+              140
+            ]
+          },
+          "逢魔密信题目": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              640,
+              240,
+              670,
+              155
+            ]
+          },
+          "逢魔密信选项一": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              635,
+              385,
+              675,
+              115
+            ]
+          },
+          "逢魔密信选项二": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              635,
+              520,
+              675,
+              115
+            ]
+          },
+          "逢魔密信选项三": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              635,
+              655,
+              675,
+              115
+            ]
+          },
+          "逢魔右侧灯笼区": {
+            "layer": "ui",
+            "anchor": "右中",
+            "box": [
+              1856,
+              280,
+              64,
+              540
+            ]
+          }
+        },
+        "pages": {}
+      },
+      "defaults": {}
     },
     "presetPlans": [
       {

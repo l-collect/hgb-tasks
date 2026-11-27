@@ -1,0 +1,141 @@
+# 迁移待人工处理
+
+- [ ] game.json colors.突破列表: 取色点横跨 1236 像素（330..1566），单一锚点 中 可能不对
+- [ ] game.json colors.突破列表-暗: 取色点横跨 1236 像素（330..1566），单一锚点 中 可能不对
+- [ ] game.json regions.庭院底栏: 框被裁剪 中:950,960,1250,105 → 710,960,1210,105，确认是否合理
+- [ ] game.json regions.左上标题: 框被裁剪 左:60,0,460,140 → 0,0,404,140，确认是否合理
+- [ ] game.json regions.右下挑战区: 框被裁剪 右:1740,740,640,320 → 1376,740,544,320，确认是否合理
+- [ ] game.json regions.战斗准备区: 框被裁剪 右:1940,700,440,300 → 1576,700,344,300，确认是否合理
+- [ ] game.json regions.战斗左下自动: 框被裁剪 左:0,920,240,160 → 0,920,124,160，确认是否合理
+- [ ] game.json regions.战斗左上退出: 框被裁剪 左:0,0,160,140 → 0,0,44,140，确认是否合理
+- [ ] game.json regions.突破券区: 框被裁剪 右:1900,0,490,100 → 1536,0,384,100，确认是否合理
+- [ ] game.json regions.突破右侧寮签: 框被裁剪 右:2080,280,280,480 → 1716,280,204,480，确认是否合理
+- [ ] game.json regions.御灵左侧层数: 框被裁剪 中:200,180,540,760 → 0,180,500,760，确认是否合理
+- [ ] game.json regions.地鬼筛选按钮: 框被裁剪 右:2100,50,200,100 → 1736,50,184,100，确认是否合理
+- [ ] game.json regions.地鬼右侧页签: 框被裁剪 右:2200,150,180,800 → 1836,150,84,800，确认是否合理
+- [ ] game.json regions.委派任务列表: 框被裁剪 右:1880,160,460,780 → 1516,160,404,780，确认是否合理
+- [ ] game.json regions.委派右下按钮: 框被裁剪 右:1740,360,600,640 → 1376,360,544,640，确认是否合理
+- [ ] game.json regions.逢魔四次按钮: 框被裁剪 右:1940,760,380,270 → 1576,760,344,270，确认是否合理
+- [ ] game.json regions.逢魔集结入口: 框被裁剪 左:40,340,380,460 → 0,340,304,460，确认是否合理
+- [ ] game.json regions.斗技右下战斗: 框被裁剪 右:1920,780,420,260 → 1556,780,364,260，确认是否合理
+- [ ] game.json regions.探索章节列表: 框被裁剪 右:1720,160,620,780 → 1356,160,564,780，确认是否合理
+- [ ] game.json regions.秘闻列表区: 框被裁剪 右:1720,150,620,780 → 1356,150,564,780，确认是否合理
+- [ ] game.json regions.秘闻挑战按钮: 框被裁剪 右:1840,780,460,260 → 1476,780,444,260，确认是否合理
+- [ ] game.json regions.庭院右侧活动区: 框被裁剪 右:1720,160,640,660 → 1356,160,564,660，确认是否合理
+- [ ] game.json regions.杂货铺右侧标签: 框被裁剪 右:2000,140,380,820 → 1636,140,284,820，确认是否合理
+- [ ] game.json regions.组队右下按钮: 框被裁剪 中:1600,820,740,240 → 1360,820,560,240，确认是否合理
+- [ ] game.json regions.英杰右侧入口: 框被裁剪 右:1760,380,560,520 → 1396,380,524,520，确认是否合理
+- [ ] game.json regions.预设底部栏: 框被裁剪 右:1960,910,420,165 → 1596,910,324,165，确认是否合理
+- [ ] game.json regions.预设分组列表: 框被裁剪 右:2040,90,340,880 → 1676,90,244,880，确认是否合理
+- [ ] game.json regions.登录右侧菜单: 框被裁剪 右:2100,100,290,920 → 1736,100,184,920，确认是否合理
+- [ ] game.json regions.逢魔右侧灯笼区: 框被裁剪 右:2220,280,175,540 → 1856,280,64,540，确认是否合理
+- [ ] game.json states[0]/present[0]: 框被裁剪 右:1900,0,500,140 → 1536,0,384,140，确认是否合理
+- [ ] game.json states[1]/text[1]: 框被裁剪 右:1960,0,440,85 → 1596,0,324,85，确认是否合理
+- [ ] game.json states[10]/present[0]: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] game.json states[10]/text[0]: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] game.json states[11]/present[0]: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] game.json states[11]/absentText[0]: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] game.json states[12]/present[0]: 框被裁剪 左:60,0,240,180 → 0,0,184,180，确认是否合理
+- [ ] games/onmyoji/tasks/daily-activities.hgb:378: 框被裁剪 左:0,860,960,220 → 0,860,844,220，确认是否合理
+- [ ] games/onmyoji/tasks/daily-activities.hgb:379: 框被裁剪 左:0,860,960,220 → 0,860,844,220，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:266: 框被裁剪 右:1760,150,600,720 → 1396,150,524,720，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:267: 框被裁剪 右:1760,150,600,720 → 1396,150,524,720，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:384: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:385: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:408: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:409: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:432: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/duel.hgb:433: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/game-lifecycle.hgb:73: 框被裁剪 右:1900,0,480,140 → 1536,0,384,140，确认是否合理
+- [ ] games/onmyoji/tasks/game-lifecycle.hgb:74: 框被裁剪 右:1900,0,480,140 → 1536,0,384,140，确认是否合理
+- [ ] games/onmyoji/tasks/guild-evening.hgb:224: 框被裁剪 左:0,20,360,260 → 0,20,244,260，确认是否合理
+- [ ] games/onmyoji/tasks/guild-evening.hgb:225: 框被裁剪 左:0,20,360,260 → 0,20,244,260，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:180: 公式格子 {323+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:181: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:181: 公式格子 {323+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:182: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:182: 公式格子 {323+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:182: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:183: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:183: 公式格子 {323+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:183: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:183: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:184: 公式格子 {323+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:184: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:184: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:184: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:191: 公式格子 {323+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:191: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:191: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:191: 公式格子 {363+202*i} 按 左锚换算，建议改成列表或扫描网格
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:201: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:206: 框被裁剪 左:60,0,240,180 → 0,0,184,180，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:222: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:230: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:230: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:236: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:236: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:246: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:246: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] games/onmyoji/tasks/shikigami-foster.hgb:256: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:246: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:247: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:253: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:254: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:260: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:261: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:267: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:268: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:272: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/soul-farming.hgb:273: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/spirit-realm.hgb:229: 框被裁剪 左:70,400,600,450 → 0,400,554,450，确认是否合理
+- [ ] games/onmyoji/tasks/spirit-realm.hgb:230: 框被裁剪 左:70,400,600,450 → 0,400,554,450，确认是否合理
+- [ ] games/onmyoji/tasks/team-farming.hgb:355: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/team-farming.hgb:356: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/team-farming.hgb:363: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/team-farming.hgb:364: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/tasks/team-farming.hgb:487: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/team-farming.hgb:488: 框被裁剪 左:0,120,420,420 → 0,120,304,420，确认是否合理
+- [ ] games/onmyoji/tasks/version-event.hgb:212: 框被裁剪 右:1900,0,480,120 → 1536,0,384,120，确认是否合理
+- [ ] games/onmyoji/tasks/version-event.hgb:217: 框被裁剪 右:1900,0,480,120 → 1536,0,384,120，确认是否合理
+- [ ] games/onmyoji/tasks/version-event.hgb:219: 框被裁剪 右:1900,0,480,120 → 1536,0,384,120，确认是否合理
+- [ ] games/onmyoji/tasks/version-event.hgb:235: 框被裁剪 左:0,80,320,240 → 0,80,204,240，确认是否合理
+- [ ] games/onmyoji/tasks/version-event.hgb:236: 框被裁剪 左:0,80,320,240 → 0,80,204,240，确认是否合理
+- [ ] games/onmyoji/tasks/weekly-challenges.hgb:234: 框被裁剪 左:0,140,220,380 → 0,140,104,380，确认是否合理
+- [ ] games/onmyoji/tasks/weekly-challenges.hgb:235: 框被裁剪 左:0,140,220,380 → 0,140,104,380，确认是否合理
+- [ ] games/onmyoji/tasks/weekly-routine.hgb:150: 框被裁剪 左:0,820,420,250 → 0,820,304,250，确认是否合理
+- [ ] games/onmyoji/tasks/weekly-routine.hgb:151: 框被裁剪 左:0,820,420,250 → 0,820,304,250，确认是否合理
+- [ ] games/onmyoji/tasks/weekly-routine.hgb:160: 框被裁剪 左:40,220,260,520 → 0,220,184,520，确认是否合理
+- [ ] games/onmyoji/tasks/weekly-routine.hgb:161: 框被裁剪 左:40,220,260,520 → 0,220,184,520，确认是否合理
+- [ ] games/onmyoji/snippets/breach-finish.hgb:10: 框被裁剪 右:1900,960,400,110 → 1536,960,384,110，确认是否合理
+- [ ] games/onmyoji/snippets/breach-finish.hgb:11: 框被裁剪 右:1900,960,400,110 → 1536,960,384,110，确认是否合理
+- [ ] games/onmyoji/snippets/enter-orochi.hgb:4: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/snippets/enter-orochi.hgb:5: 框被裁剪 右:2000,880,360,190 → 1636,880,284,190，确认是否合理
+- [ ] games/onmyoji/snippets/exit-subpage-courtyard.hgb:2: 框被裁剪 左:60,0,260,160 → 0,0,204,160，确认是否合理
+- [ ] games/onmyoji/snippets/exit-subpage-courtyard.hgb:3: 框被裁剪 左:60,0,260,160 → 0,0,204,160，确认是否合理
+- [ ] games/onmyoji/snippets/exit-subpage-courtyard.hgb:10: 框被裁剪 左:60,0,240,150 → 0,0,184,150，确认是否合理
+- [ ] games/onmyoji/snippets/exit-subpage-courtyard.hgb:11: 框被裁剪 左:60,0,240,150 → 0,0,184,150，确认是否合理
+- [ ] games/onmyoji/snippets/exit-to-login.hgb:15: 框被裁剪 右:1960,0,440,100 → 1596,0,324,100，确认是否合理
+- [ ] games/onmyoji/snippets/fb-tap-frame-back.hgb:1: 框被裁剪 左:100,0,180,140 → 0,0,164,140，确认是否合理
+- [ ] games/onmyoji/snippets/fb-tap-page-back.hgb:1: 框被裁剪 左:60,0,240,180 → 0,0,184,180，确认是否合理
+- [ ] games/onmyoji/snippets/fb-tap-page-back.hgb:2: 框被裁剪 左:60,0,240,180 → 0,0,184,180，确认是否合理
+- [ ] games/onmyoji/snippets/guild-step.hgb:5: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] games/onmyoji/snippets/menu.hgb:3: 框被裁剪 中:1000,965,1200,90 → 760,965,1160,90，确认是否合理
+- [ ] games/onmyoji/snippets/menu.hgb:6: 框被裁剪 中:1000,965,1200,90 → 760,965,1160,90，确认是否合理
+- [ ] games/onmyoji/snippets/nav-courtyard-flower.hgb:2: 框被裁剪 中:1000,965,1200,90 → 760,965,1160,90，确认是否合理
+- [ ] games/onmyoji/snippets/nav-courtyard-friends.hgb:2: 框被裁剪 中:1000,965,1200,90 → 760,965,1160,90，确认是否合理
+- [ ] games/onmyoji/snippets/nav-courtyard-mail.hgb:1: 框被裁剪 右:1900,0,500,140 → 1536,0,384,140，确认是否合理
+- [ ] games/onmyoji/snippets/nav-guild-back.hgb:1: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/snippets/nav-guild-realm.hgb:1: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] games/onmyoji/snippets/nav-login-enter.hgb:14: 框被裁剪 右:1900,0,480,140 → 1536,0,384,140，确认是否合理
+- [ ] games/onmyoji/snippets/nav-login-enter.hgb:15: 框被裁剪 右:1900,0,480,140 → 1536,0,384,140，确认是否合理
+- [ ] games/onmyoji/snippets/nav-page-back.hgb:1: 框被裁剪 左:60,0,240,180 → 0,0,184,180，确认是否合理
+- [ ] games/onmyoji/snippets/nav-realm-back.hgb:1: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/snippets/nav-shop-gift.hgb:5: 框被裁剪 右:2040,90,320,800 → 1676,90,244,800，确认是否合理
+- [ ] games/onmyoji/snippets/nav-shop-gift.hgb:6: 框被裁剪 右:2040,90,320,800 → 1676,90,244,800，确认是否合理
+- [ ] games/onmyoji/snippets/oneclick-step.hgb:27: 框被裁剪 左:100,0,180,140 → 0,0,164,140，确认是否合理
+- [ ] games/onmyoji/snippets/realm-enter.hgb:2: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] games/onmyoji/snippets/realm-enter.hgb:3: 框被裁剪 左:100,0,220,130 → 0,0,204,130，确认是否合理
+- [ ] games/onmyoji/snippets/realm-enter.hgb:3: 框被裁剪 右:2040,990,280,90 → 1676,990,244,90，确认是否合理
+- [ ] games/onmyoji/snippets/wq-challenge.hgb:10: 框被裁剪 右:1900,960,400,110 → 1536,960,384,110，确认是否合理
+- [ ] games/onmyoji/snippets/wq-challenge.hgb:11: 框被裁剪 右:1900,960,400,110 → 1536,960,384,110，确认是否合理
