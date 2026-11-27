@@ -396,7 +396,7 @@
           "present": [
             {
               "template": "mail-icon",
-              "minimumScore": 0.9,
+              "minimumScore": 0.85,
               "within": [
                 1536,
                 0,
@@ -963,25 +963,25 @@
               "text": "好友",
               "minimumConfidence": 0.8,
               "within": [
-                840,
-                60,
-                240,
-                90
-              ],
-              "contains": false,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "好友",
-              "minimumConfidence": 0.8,
-              "within": [
-                314,
-                130,
-                200,
-                90
+                1780,
+                230,
+                110,
+                170
               ],
               "contains": true,
-              "anchor": "el:ui:左上"
+              "anchor": "el:ui:中中"
+            },
+            {
+              "text": "送信",
+              "minimumConfidence": 0.8,
+              "within": [
+                1515,
+                885,
+                200,
+                95
+              ],
+              "contains": true,
+              "anchor": "el:ui:中中"
             }
           ],
           "absentText": [
@@ -2287,6 +2287,16 @@
               280,
               80
             ]
+          },
+          "宠物跳过区": {
+            "layer": "ui",
+            "anchor": "右上",
+            "box": [
+              1600,
+              110,
+              240,
+              110
+            ]
           }
         },
         "pages": {
@@ -2783,6 +2793,18 @@
                   220
                 ],
                 "text": "领取"
+              },
+              "面板关闭": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1710,
+                  118,
+                  106,
+                  106
+                ],
+                "template": "panel-close",
+                "minimumScore": 0.8
               }
             }
           },
@@ -3142,10 +3164,10 @@
               },
               "信息": {
                 "layer": "ui",
-                "anchor": "左上",
+                "anchor": "中中",
                 "box": [
-                  314,
-                  110,
+                  190,
+                  120,
                   180,
                   90
                 ],
@@ -5342,18 +5364,71 @@
                   80
                 ],
                 "text": "一键已读"
-              },
-              "关闭": {
+              }
+            }
+          },
+          "好友页": {
+            "elements": {
+              "右页签": {
                 "layer": "ui",
                 "anchor": "中中",
                 "box": [
-                  1710,
-                  118,
-                  106,
-                  106
+                  1780,
+                  230,
+                  110,
+                  170
                 ],
-                "template": "panel-close",
-                "minimumScore": 0.8
+                "text": "好友"
+              },
+              "友情点": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  190,
+                  995,
+                  120,
+                  70
+                ],
+                "text": "情点"
+              }
+            }
+          },
+          "宠物小屋": {
+            "elements": {
+              "宠物菜单": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1735,
+                  892,
+                  128,
+                  128
+                ],
+                "template": "pet-menu",
+                "minimumScore": 0.85
+              },
+              "宠物返回": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  22,
+                  8,
+                  110,
+                  104
+                ],
+                "template": "pet-back",
+                "minimumScore": 0.85
+              },
+              "小屋标题": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  820,
+                  20,
+                  280,
+                  80
+                ],
+                "text": "宠物小屋"
               }
             }
           }
@@ -5784,6 +5859,20 @@
       "assetName": "panel-close.61fb2d4c.png",
       "bytes": 7778,
       "sha256": "61fb2d4cb08b7572b67da86e38bdd2c959892689d900c262eb9babff215080a3",
+      "release": "v3"
+    },
+    {
+      "id": "pet-menu",
+      "assetName": "pet-menu.48aa5054.png",
+      "bytes": 10667,
+      "sha256": "48aa505471186af2bf49696481e75725517fc98bf3bbbaa28e653d3c4769cf91",
+      "release": "v3"
+    },
+    {
+      "id": "pet-back",
+      "assetName": "pet-back.c2d70bf1.png",
+      "bytes": 6608,
+      "sha256": "c2d70bf16fff968c116ffb46e37e46bae959ddb0ec6d80c4f99cb2de63ffb25b",
       "release": "v3"
     }
   ],
