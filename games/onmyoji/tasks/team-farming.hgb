@@ -6,159 +6,157 @@
 设置: [
   {
     "id": "soulPreset",
-    "label": "开战前自动切换御魂预设",
+    "label": "御魂预设",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "御魂预设",
-    "description": "开战前自动前往庭院式神录→预设面板，一键装配指定分组与队伍的御魂预设",
+    "description": "开战前换上这套御魂",
     "recommended": "none",
     "options": [
       {
         "value": "none",
-        "label": "不切换（保持当前身上御魂）"
+        "label": "不换"
       },
       {
         "value": "1-1",
-        "label": "分组 1 · 队伍 1"
+        "label": "1 组 1 队"
       },
       {
         "value": "1-2",
-        "label": "分组 1 · 队伍 2"
+        "label": "1 组 2 队"
       },
       {
         "value": "1-3",
-        "label": "分组 1 · 队伍 3"
+        "label": "1 组 3 队"
       },
       {
         "value": "1-4",
-        "label": "分组 1 · 队伍 4"
+        "label": "1 组 4 队"
       },
       {
         "value": "2-1",
-        "label": "分组 2 · 队伍 1"
+        "label": "2 组 1 队"
       },
       {
         "value": "2-2",
-        "label": "分组 2 · 队伍 2"
+        "label": "2 组 2 队"
       },
       {
         "value": "2-3",
-        "label": "分组 2 · 队伍 3"
+        "label": "2 组 3 队"
       },
       {
         "value": "2-4",
-        "label": "分组 2 · 队伍 4"
+        "label": "2 组 4 队"
       },
       {
         "value": "3-1",
-        "label": "分组 3 · 队伍 1"
+        "label": "3 组 1 队"
       },
       {
         "value": "3-2",
-        "label": "分组 3 · 队伍 2"
+        "label": "3 组 2 队"
       },
       {
         "value": "3-3",
-        "label": "分组 3 · 队伍 3"
+        "label": "3 组 3 队"
       },
       {
         "value": "3-4",
-        "label": "分组 3 · 队伍 4"
+        "label": "3 组 4 队"
       },
       {
         "value": "4-1",
-        "label": "分组 4 · 队伍 1"
+        "label": "4 组 1 队"
       },
       {
         "value": "4-2",
-        "label": "分组 4 · 队伍 2"
+        "label": "4 组 2 队"
       },
       {
         "value": "4-3",
-        "label": "分组 4 · 队伍 3"
+        "label": "4 组 3 队"
       },
       {
         "value": "4-4",
-        "label": "分组 4 · 队伍 4"
+        "label": "4 组 4 队"
       },
       {
         "value": "5-1",
-        "label": "分组 5 · 队伍 1"
+        "label": "5 组 1 队"
       },
       {
         "value": "5-2",
-        "label": "分组 5 · 队伍 2"
+        "label": "5 组 2 队"
       },
       {
         "value": "5-3",
-        "label": "分组 5 · 队伍 3"
+        "label": "5 组 3 队"
       },
       {
         "value": "5-4",
-        "label": "分组 5 · 队伍 4"
+        "label": "5 组 4 队"
       },
       {
         "value": "6-1",
-        "label": "分组 6 · 队伍 1"
+        "label": "6 组 1 队"
       },
       {
         "value": "6-2",
-        "label": "分组 6 · 队伍 2"
+        "label": "6 组 2 队"
       },
       {
         "value": "6-3",
-        "label": "分组 6 · 队伍 3"
+        "label": "6 组 3 队"
       },
       {
         "value": "6-4",
-        "label": "分组 6 · 队伍 4"
+        "label": "6 组 4 队"
       },
       {
         "value": "7-1",
-        "label": "分组 7 · 队伍 1"
+        "label": "7 组 1 队"
       },
       {
         "value": "7-2",
-        "label": "分组 7 · 队伍 2"
+        "label": "7 组 2 队"
       },
       {
         "value": "7-3",
-        "label": "分组 7 · 队伍 3"
+        "label": "7 组 3 队"
       },
       {
         "value": "7-4",
-        "label": "分组 7 · 队伍 4"
+        "label": "7 组 4 队"
       }
     ],
     "stepId": "switch-soul"
   },
   {
     "id": "role",
-    "label": "当前账号组队主次角色",
+    "label": "角色",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "主次角色与联动",
-    "description": "主号选“房主队长”（任务默认即队长）；小号由主号联动唤醒时会自动设为“跟车队员”",
     "recommended": "leader",
     "options": [
       {
         "value": "leader",
-        "label": "房主队长 · 主号（自动建房 + 邀请 1～2 位队友 + 发起挑战）"
+        "label": "队长（主号）"
       },
       {
         "value": "member",
-        "label": "跟车队员 · 次号（回庭院待命 + 自动接邀请与结算）"
+        "label": "队员（小号）"
       }
     ],
     "stepId": "create-room-and-invite"
   },
   {
     "id": "teamMode",
-    "label": "组队人数与匹配模式",
+    "label": "队伍",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "主次角色与联动",
-    "description": "支持 2 人私密队、3 人全自建私密队，或先拉 1 个小号再公开匹配第 3 位路人",
     "recommended": "private2",
     "visibleWhen": {
       "field": "role",
@@ -167,25 +165,25 @@
     "options": [
       {
         "value": "private2",
-        "label": "2 人全自建私密队（1 主 + 1 从，不公开，2 人进房即开）"
+        "label": "2 人私密"
       },
       {
         "value": "private3",
-        "label": "3 人全自建私密队（1 主 + 2 从，不公开，连续邀请 2 位小号凑满 3 人开）"
+        "label": "3 人私密"
       },
       {
         "value": "hybrid3",
-        "label": "2 人自建 + 第 3 位公开匹配野人（邀请 1 位小号并公开匹配路人凑 3 人开）"
+        "label": "2 人 + 路人"
       }
     ],
     "stepId": "create-room-and-invite"
   },
   {
     "id": "partnerAccount",
-    "label": "1 号联动协战小号（留空则自动使用计划或账号绑定的 1 号默认搭子）",
+    "label": "1 号小号",
     "widget": "TEXT",
     "section": "主次角色与联动",
-    "description": "可按需覆盖填写 1 号小号的名称、游戏昵称或编号；留空则使用账号详情页绑定的默认协战搭子",
+    "description": "留空用账号绑定的搭子",
     "visibleWhen": {
       "field": "role",
       "contains": "leader"
@@ -194,10 +192,10 @@
   },
   {
     "id": "partnerAccount2",
-    "label": "2 号联动协战小号（3 人全自建队使用，留空则使用 2 号默认搭子）",
+    "label": "2 号小号",
     "widget": "TEXT",
     "section": "主次角色与联动",
-    "description": "3 人全自建私密队模式下唤醒的第 2 个小号名称、游戏昵称或编号",
+    "description": "3 人私密队用，留空用默认搭子",
     "visibleWhen": {
       "field": "role",
       "contains": "leader"
@@ -206,11 +204,11 @@
   },
   {
     "id": "dungeon",
-    "label": "队长自动建房的目标副本",
+    "label": "副本",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "组队副本与建房",
-    "description": "若队长启动时还在庭院或探索地图，将自动前往该副本创建协战房间并邀请队友；若已在房间内则直接开刷",
+    "description": "队长不在房间时去这里建房",
     "recommended": "orochi11",
     "visibleWhen": {
       "field": "role",
@@ -219,54 +217,54 @@
     "options": [
       {
         "value": "inRoom",
-        "label": "已在协战房间内（不重新建房，直接开刷）"
+        "label": "已在房间"
       },
       {
         "value": "orochi11",
-        "label": "八岐大蛇 · 悲鸣（魂十一 / 魂土）"
+        "label": "八岐 · 魂十一"
       },
       {
         "value": "orochi12",
-        "label": "八岐大蛇 · 神罚（魂十二 / 魂王）"
+        "label": "八岐 · 魂十二"
       },
       {
         "value": "orochi10",
-        "label": "八岐大蛇 · 拾层（魂十）"
+        "label": "八岐 · 魂十"
       },
       {
         "value": "fallenSun",
-        "label": "日轮之陨 · 叁层"
+        "label": "日轮 · 叁层"
       },
       {
         "value": "eternitySea",
-        "label": "永生之海 · 肆层"
+        "label": "永生 · 肆层"
       },
       {
         "value": "evoFire",
-        "label": "觉醒材料 · 业火轮（火麒麟）"
+        "label": "火麒麟"
       },
       {
         "value": "evoWind",
-        "label": "觉醒材料 · 风转符（风麒麟）"
+        "label": "风麒麟"
       },
       {
         "value": "evoWater",
-        "label": "觉醒材料 · 水灵鲤（水麒麟）"
+        "label": "水麒麟"
       },
       {
         "value": "evoThunder",
-        "label": "觉醒材料 · 天雷鼓（雷麒麟）"
+        "label": "雷麒麟"
       }
     ],
     "stepId": "create-room-and-invite"
   },
   {
     "id": "inviteSource",
-    "label": "队长首次建房邀请列表页签",
+    "label": "邀请来源",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "组队副本与建房",
-    "description": "队长建好房间点击“+”号后，从哪个页签点选前 1～2 位协战小号发送邀请",
+    "description": "从哪个页签邀前 1～2 位",
     "recommended": "recent",
     "visibleWhen": {
       "field": "role",
@@ -275,26 +273,26 @@
     "options": [
       {
         "value": "recent",
-        "label": "最近组队页签前 1～2 位（固定大小号搭子推荐）"
+        "label": "最近组队"
       },
       {
         "value": "friend",
-        "label": "好友列表页签前 1～2 位（同区星标好友推荐）"
+        "label": "好友"
       },
       {
         "value": "cross",
-        "label": "跨区好友页签前 1～2 位（跨区大小号推荐）"
+        "label": "跨区好友"
       },
       {
         "value": "guild",
-        "label": "寮友列表页签前 1～2 位（同寮大小号推荐）"
+        "label": "寮友"
       }
     ],
     "stepId": "create-room-and-invite"
   },
   {
     "id": "rounds",
-    "label": "组队刷本局数",
+    "label": "局数",
     "widget": "NUMBER",
     "required": true,
     "unit": "局",
@@ -302,16 +300,14 @@
     "maximum": 100,
     "step": 1,
     "section": "挑战设置",
-    "description": "连续组队挑战多少局",
     "recommended": 30,
     "stepId": "coop-battle-loop"
   },
   {
     "id": "returnHome",
-    "label": "完成后返回庭院",
+    "label": "结束回庭院",
     "widget": "SWITCH",
     "section": "收尾",
-    "description": "组队刷本达到设定局数后是否退回庭院",
     "recommended": false,
     "stepId": "return-courtyard"
   }

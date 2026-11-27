@@ -6,203 +6,201 @@
 设置: [
   {
     "id": "soulPreset",
-    "label": "开战前自动切换御魂预设",
+    "label": "御魂预设",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "御魂预设",
-    "description": "开战前自动前往庭院式神录→预设面板，一键装配指定分组与队伍的御魂预设",
+    "description": "开战前换上这套御魂",
     "recommended": "none",
     "options": [
       {
         "value": "none",
-        "label": "不切换（保持当前身上御魂）"
+        "label": "不换"
       },
       {
         "value": "1-1",
-        "label": "分组 1 · 队伍 1"
+        "label": "1 组 1 队"
       },
       {
         "value": "1-2",
-        "label": "分组 1 · 队伍 2"
+        "label": "1 组 2 队"
       },
       {
         "value": "1-3",
-        "label": "分组 1 · 队伍 3"
+        "label": "1 组 3 队"
       },
       {
         "value": "1-4",
-        "label": "分组 1 · 队伍 4"
+        "label": "1 组 4 队"
       },
       {
         "value": "2-1",
-        "label": "分组 2 · 队伍 1"
+        "label": "2 组 1 队"
       },
       {
         "value": "2-2",
-        "label": "分组 2 · 队伍 2"
+        "label": "2 组 2 队"
       },
       {
         "value": "2-3",
-        "label": "分组 2 · 队伍 3"
+        "label": "2 组 3 队"
       },
       {
         "value": "2-4",
-        "label": "分组 2 · 队伍 4"
+        "label": "2 组 4 队"
       },
       {
         "value": "3-1",
-        "label": "分组 3 · 队伍 1"
+        "label": "3 组 1 队"
       },
       {
         "value": "3-2",
-        "label": "分组 3 · 队伍 2"
+        "label": "3 组 2 队"
       },
       {
         "value": "3-3",
-        "label": "分组 3 · 队伍 3"
+        "label": "3 组 3 队"
       },
       {
         "value": "3-4",
-        "label": "分组 3 · 队伍 4"
+        "label": "3 组 4 队"
       },
       {
         "value": "4-1",
-        "label": "分组 4 · 队伍 1"
+        "label": "4 组 1 队"
       },
       {
         "value": "4-2",
-        "label": "分组 4 · 队伍 2"
+        "label": "4 组 2 队"
       },
       {
         "value": "4-3",
-        "label": "分组 4 · 队伍 3"
+        "label": "4 组 3 队"
       },
       {
         "value": "4-4",
-        "label": "分组 4 · 队伍 4"
+        "label": "4 组 4 队"
       },
       {
         "value": "5-1",
-        "label": "分组 5 · 队伍 1"
+        "label": "5 组 1 队"
       },
       {
         "value": "5-2",
-        "label": "分组 5 · 队伍 2"
+        "label": "5 组 2 队"
       },
       {
         "value": "5-3",
-        "label": "分组 5 · 队伍 3"
+        "label": "5 组 3 队"
       },
       {
         "value": "5-4",
-        "label": "分组 5 · 队伍 4"
+        "label": "5 组 4 队"
       },
       {
         "value": "6-1",
-        "label": "分组 6 · 队伍 1"
+        "label": "6 组 1 队"
       },
       {
         "value": "6-2",
-        "label": "分组 6 · 队伍 2"
+        "label": "6 组 2 队"
       },
       {
         "value": "6-3",
-        "label": "分组 6 · 队伍 3"
+        "label": "6 组 3 队"
       },
       {
         "value": "6-4",
-        "label": "分组 6 · 队伍 4"
+        "label": "6 组 4 队"
       },
       {
         "value": "7-1",
-        "label": "分组 7 · 队伍 1"
+        "label": "7 组 1 队"
       },
       {
         "value": "7-2",
-        "label": "分组 7 · 队伍 2"
+        "label": "7 组 2 队"
       },
       {
         "value": "7-3",
-        "label": "分组 7 · 队伍 3"
+        "label": "7 组 3 队"
       },
       {
         "value": "7-4",
-        "label": "分组 7 · 队伍 4"
+        "label": "7 组 4 队"
       }
     ],
     "stepId": "switch-soul"
   },
   {
     "id": "doChapter",
-    "label": "执行第二十八章（困28）探索",
+    "label": "困 28",
     "widget": "SWITCH",
     "section": "章节探索",
-    "description": "进入第二十八章清理小怪与首领",
+    "description": "清小怪和首领",
     "recommended": true,
     "stepId": "clear-chapter"
   },
   {
     "id": "chapterMode",
-    "label": "章节探索方式",
+    "label": "探索方式",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "章节探索",
-    "description": "游戏内置自动挑战（需樱饼）省心稳定；无樱饼时可选手动滑屏寻怪",
     "recommended": "autoChallenge",
     "options": [
       {
         "value": "autoChallenge",
-        "label": "优先开启章节内“自动挑战”（推荐）"
+        "label": "自动挑战（要樱饼）"
       },
       {
         "value": "manualSwipe",
-        "label": "手动滑屏寻怪与挑战首领"
+        "label": "手动找怪"
       }
     ],
     "stepId": "clear-chapter"
   },
   {
     "id": "doExpYoukai",
-    "label": "挑战经验妖怪（每日 2 次组队经验车）",
+    "label": "经验妖怪",
     "widget": "SWITCH",
     "section": "妖气与宝船",
-    "description": "通过组队界面自动创建/加入经验妖怪房间完成每日 2 次挑战",
+    "description": "每日 2 次",
     "recommended": false,
     "stepId": "hunt-exp-youkai"
   },
   {
     "id": "doGoldYoukai",
-    "label": "挑战金币妖怪（每日 2 次组队金币车）",
+    "label": "金币妖怪",
     "widget": "SWITCH",
     "section": "妖气与宝船",
-    "description": "通过组队界面自动创建/加入金币妖怪房间完成每日 2 次挑战",
+    "description": "每日 2 次",
     "recommended": false,
     "stepId": "hunt-gold-youkai"
   },
   {
     "id": "doTakoNian",
-    "label": "顺带挑战探索地图上的石距或年兽",
+    "label": "石距 / 年兽",
     "widget": "SWITCH",
     "section": "妖气与宝船",
-    "description": "当探索地图底部出现石距或年兽副本图标时自动点开组队挑战",
+    "description": "地图上出现就打",
     "recommended": true,
     "stepId": "hunt-tako-nian"
   },
   {
     "id": "claimMapChest",
-    "label": "探索后领取左侧小纸人地图宝箱",
+    "label": "地图宝箱",
     "widget": "SWITCH",
     "section": "章节探索",
-    "description": "打完探索章节退回大地图时，若左侧出现探索宝箱则自动点开领取",
+    "description": "退回地图时领",
     "recommended": true,
     "stepId": "claim-chest"
   },
   {
     "id": "returnHome",
-    "label": "完成后返回庭院",
+    "label": "结束回庭院",
     "widget": "SWITCH",
     "section": "收尾",
-    "description": "探索结束后自动退回庭院",
     "recommended": true,
     "stepId": "return-courtyard"
   }

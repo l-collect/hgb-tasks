@@ -6,185 +6,183 @@
 设置: [
   {
     "id": "soulPreset",
-    "label": "开战前自动切换御魂预设",
+    "label": "御魂预设",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "御魂预设",
-    "description": "开战前自动前往庭院式神录→预设面板，一键装配指定分组与队伍的御魂预设",
+    "description": "开战前换上这套御魂",
     "recommended": "none",
     "options": [
       {
         "value": "none",
-        "label": "不切换（保持当前身上御魂）"
+        "label": "不换"
       },
       {
         "value": "1-1",
-        "label": "分组 1 · 队伍 1"
+        "label": "1 组 1 队"
       },
       {
         "value": "1-2",
-        "label": "分组 1 · 队伍 2"
+        "label": "1 组 2 队"
       },
       {
         "value": "1-3",
-        "label": "分组 1 · 队伍 3"
+        "label": "1 组 3 队"
       },
       {
         "value": "1-4",
-        "label": "分组 1 · 队伍 4"
+        "label": "1 组 4 队"
       },
       {
         "value": "2-1",
-        "label": "分组 2 · 队伍 1"
+        "label": "2 组 1 队"
       },
       {
         "value": "2-2",
-        "label": "分组 2 · 队伍 2"
+        "label": "2 组 2 队"
       },
       {
         "value": "2-3",
-        "label": "分组 2 · 队伍 3"
+        "label": "2 组 3 队"
       },
       {
         "value": "2-4",
-        "label": "分组 2 · 队伍 4"
+        "label": "2 组 4 队"
       },
       {
         "value": "3-1",
-        "label": "分组 3 · 队伍 1"
+        "label": "3 组 1 队"
       },
       {
         "value": "3-2",
-        "label": "分组 3 · 队伍 2"
+        "label": "3 组 2 队"
       },
       {
         "value": "3-3",
-        "label": "分组 3 · 队伍 3"
+        "label": "3 组 3 队"
       },
       {
         "value": "3-4",
-        "label": "分组 3 · 队伍 4"
+        "label": "3 组 4 队"
       },
       {
         "value": "4-1",
-        "label": "分组 4 · 队伍 1"
+        "label": "4 组 1 队"
       },
       {
         "value": "4-2",
-        "label": "分组 4 · 队伍 2"
+        "label": "4 组 2 队"
       },
       {
         "value": "4-3",
-        "label": "分组 4 · 队伍 3"
+        "label": "4 组 3 队"
       },
       {
         "value": "4-4",
-        "label": "分组 4 · 队伍 4"
+        "label": "4 组 4 队"
       },
       {
         "value": "5-1",
-        "label": "分组 5 · 队伍 1"
+        "label": "5 组 1 队"
       },
       {
         "value": "5-2",
-        "label": "分组 5 · 队伍 2"
+        "label": "5 组 2 队"
       },
       {
         "value": "5-3",
-        "label": "分组 5 · 队伍 3"
+        "label": "5 组 3 队"
       },
       {
         "value": "5-4",
-        "label": "分组 5 · 队伍 4"
+        "label": "5 组 4 队"
       },
       {
         "value": "6-1",
-        "label": "分组 6 · 队伍 1"
+        "label": "6 组 1 队"
       },
       {
         "value": "6-2",
-        "label": "分组 6 · 队伍 2"
+        "label": "6 组 2 队"
       },
       {
         "value": "6-3",
-        "label": "分组 6 · 队伍 3"
+        "label": "6 组 3 队"
       },
       {
         "value": "6-4",
-        "label": "分组 6 · 队伍 4"
+        "label": "6 组 4 队"
       },
       {
         "value": "7-1",
-        "label": "分组 7 · 队伍 1"
+        "label": "7 组 1 队"
       },
       {
         "value": "7-2",
-        "label": "分组 7 · 队伍 2"
+        "label": "7 组 2 队"
       },
       {
         "value": "7-3",
-        "label": "分组 7 · 队伍 3"
+        "label": "7 组 3 队"
       },
       {
         "value": "7-4",
-        "label": "分组 7 · 队伍 4"
+        "label": "7 组 4 队"
       }
     ],
     "stepId": "switch-soul"
   },
   {
     "id": "doSecret",
-    "label": "通关每周秘闻挑战（竞速/百战 1～10 层）",
+    "label": "秘闻",
     "widget": "SWITCH",
     "section": "每周秘闻",
-    "description": "前往秘闻副本自动定位本周开放的“秘闻挑战”并从一层打到十层拿满勾玉",
+    "description": "打本周秘闻 1～10 层",
     "recommended": true,
     "stepId": "clear-secret"
   },
   {
     "id": "maxLayers",
-    "label": "秘闻单次连续挑战层数",
+    "label": "层数",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "每周秘闻",
-    "description": "单次执行最多连续通关多少层",
     "recommended": "10",
     "options": [
       {
         "value": "5",
-        "label": "连续打 5 层"
+        "label": "5 层"
       },
       {
         "value": "10",
-        "label": "一次打满 10 层（推荐）"
+        "label": "10 层"
       }
     ],
     "stepId": "clear-secret"
   },
   {
     "id": "doTrueOrochi",
-    "label": "挑战真·八岐大蛇（每周 2 次高收益御魂周常）",
+    "label": "真蛇",
     "widget": "SWITCH",
     "section": "真蛇与六道",
-    "description": "在探索大地图左侧识别出“真·八岐大蛇”入口时，自动单人创建队伍并挑战十层真蛇",
+    "description": "地图上有入口就打十层",
     "recommended": true,
     "stepId": "clear-true-orochi"
   },
   {
     "id": "doSixRealms",
-    "label": "挑战六道之门 · 月之海",
+    "label": "六道之门",
     "widget": "SWITCH",
     "section": "真蛇与六道",
-    "description": "从探索底栏进入六道之门·月之海进行周常挑战",
+    "description": "月之海周常",
     "recommended": false,
     "stepId": "clear-six-realms"
   },
   {
     "id": "returnHome",
-    "label": "完成后返回庭院",
+    "label": "结束回庭院",
     "widget": "SWITCH",
     "section": "收尾",
-    "description": "周常挑战结束后自动退回庭院",
     "recommended": true,
     "stepId": "return-courtyard"
   }

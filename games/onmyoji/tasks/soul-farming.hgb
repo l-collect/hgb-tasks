@@ -6,199 +6,198 @@
 设置: [
   {
     "id": "soulPreset",
-    "label": "开战前自动切换御魂预设",
+    "label": "御魂预设",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "御魂预设",
-    "description": "开战前自动前往庭院式神录→预设面板，一键装配指定分组与队伍的御魂预设",
+    "description": "开战前换上这套御魂",
     "recommended": "none",
     "options": [
       {
         "value": "none",
-        "label": "不切换（保持当前身上御魂）"
+        "label": "不换"
       },
       {
         "value": "1-1",
-        "label": "分组 1 · 队伍 1"
+        "label": "1 组 1 队"
       },
       {
         "value": "1-2",
-        "label": "分组 1 · 队伍 2"
+        "label": "1 组 2 队"
       },
       {
         "value": "1-3",
-        "label": "分组 1 · 队伍 3"
+        "label": "1 组 3 队"
       },
       {
         "value": "1-4",
-        "label": "分组 1 · 队伍 4"
+        "label": "1 组 4 队"
       },
       {
         "value": "2-1",
-        "label": "分组 2 · 队伍 1"
+        "label": "2 组 1 队"
       },
       {
         "value": "2-2",
-        "label": "分组 2 · 队伍 2"
+        "label": "2 组 2 队"
       },
       {
         "value": "2-3",
-        "label": "分组 2 · 队伍 3"
+        "label": "2 组 3 队"
       },
       {
         "value": "2-4",
-        "label": "分组 2 · 队伍 4"
+        "label": "2 组 4 队"
       },
       {
         "value": "3-1",
-        "label": "分组 3 · 队伍 1"
+        "label": "3 组 1 队"
       },
       {
         "value": "3-2",
-        "label": "分组 3 · 队伍 2"
+        "label": "3 组 2 队"
       },
       {
         "value": "3-3",
-        "label": "分组 3 · 队伍 3"
+        "label": "3 组 3 队"
       },
       {
         "value": "3-4",
-        "label": "分组 3 · 队伍 4"
+        "label": "3 组 4 队"
       },
       {
         "value": "4-1",
-        "label": "分组 4 · 队伍 1"
+        "label": "4 组 1 队"
       },
       {
         "value": "4-2",
-        "label": "分组 4 · 队伍 2"
+        "label": "4 组 2 队"
       },
       {
         "value": "4-3",
-        "label": "分组 4 · 队伍 3"
+        "label": "4 组 3 队"
       },
       {
         "value": "4-4",
-        "label": "分组 4 · 队伍 4"
+        "label": "4 组 4 队"
       },
       {
         "value": "5-1",
-        "label": "分组 5 · 队伍 1"
+        "label": "5 组 1 队"
       },
       {
         "value": "5-2",
-        "label": "分组 5 · 队伍 2"
+        "label": "5 组 2 队"
       },
       {
         "value": "5-3",
-        "label": "分组 5 · 队伍 3"
+        "label": "5 组 3 队"
       },
       {
         "value": "5-4",
-        "label": "分组 5 · 队伍 4"
+        "label": "5 组 4 队"
       },
       {
         "value": "6-1",
-        "label": "分组 6 · 队伍 1"
+        "label": "6 组 1 队"
       },
       {
         "value": "6-2",
-        "label": "分组 6 · 队伍 2"
+        "label": "6 组 2 队"
       },
       {
         "value": "6-3",
-        "label": "分组 6 · 队伍 3"
+        "label": "6 组 3 队"
       },
       {
         "value": "6-4",
-        "label": "分组 6 · 队伍 4"
+        "label": "6 组 4 队"
       },
       {
         "value": "7-1",
-        "label": "分组 7 · 队伍 1"
+        "label": "7 组 1 队"
       },
       {
         "value": "7-2",
-        "label": "分组 7 · 队伍 2"
+        "label": "7 组 2 队"
       },
       {
         "value": "7-3",
-        "label": "分组 7 · 队伍 3"
+        "label": "7 组 3 队"
       },
       {
         "value": "7-4",
-        "label": "分组 7 · 队伍 4"
+        "label": "7 组 4 队"
       }
     ],
     "stepId": "switch-soul"
   },
   {
     "id": "dungeon",
-    "label": "副本与层数",
+    "label": "副本",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "副本选择",
-    "description": "选择要刷取的御魂或觉醒副本类型",
     "recommended": "orochi11",
     "options": [
       {
         "value": "orochiCurrent",
-        "label": "八岐大蛇 · 保持当前选中层"
+        "label": "八岐 · 当前层"
       },
       {
         "value": "orochi10",
-        "label": "八岐大蛇 · 拾层（魂十）"
+        "label": "八岐 · 魂十"
       },
       {
         "value": "orochi11",
-        "label": "八岐大蛇 · 悲鸣（魂十一 / 魂土）"
+        "label": "八岐 · 魂十一"
       },
       {
         "value": "orochi12",
-        "label": "八岐大蛇 · 神罚（魂十二 / 魂王）"
+        "label": "八岐 · 魂十二"
       },
       {
         "value": "sougenbiChi",
-        "label": "业原火 · 痴之阵"
+        "label": "业原火 · 痴"
       },
       {
         "value": "sougenbiChen",
-        "label": "业原火 · 嗔之阵"
+        "label": "业原火 · 嗔"
       },
       {
         "value": "sougenbiTan",
-        "label": "业原火 · 贪之阵"
+        "label": "业原火 · 贪"
       },
       {
         "value": "fallenSun",
-        "label": "日轮之陨 · 叁层"
+        "label": "日轮 · 叁层"
       },
       {
         "value": "eternitySea",
-        "label": "永生之海 · 肆层"
+        "label": "永生 · 肆层"
       },
       {
         "value": "evoFire",
-        "label": "觉醒材料 · 业火轮（火麒麟）"
+        "label": "火麒麟"
       },
       {
         "value": "evoWind",
-        "label": "觉醒材料 · 风转符（风麒麟）"
+        "label": "风麒麟"
       },
       {
         "value": "evoWater",
-        "label": "觉醒材料 · 水灵鲤（水麒麟）"
+        "label": "水麒麟"
       },
       {
         "value": "evoThunder",
-        "label": "觉醒材料 · 天雷鼓（雷麒麟）"
+        "label": "雷麒麟"
       }
     ],
     "stepId": "select-dungeon"
   },
   {
     "id": "rounds",
-    "label": "连续挑战局数",
+    "label": "局数",
     "widget": "NUMBER",
     "required": true,
     "unit": "局",
@@ -206,16 +205,14 @@
     "maximum": 100,
     "step": 1,
     "section": "挑战设置",
-    "description": "单次任务连续刷取多少局",
     "recommended": 10,
     "stepId": "farm-loop"
   },
   {
     "id": "returnHome",
-    "label": "完成后返回庭院",
+    "label": "结束回庭院",
     "widget": "SWITCH",
     "section": "收尾",
-    "description": "刷完设定局数后自动退回庭院",
     "recommended": true,
     "stepId": "return-courtyard"
   }

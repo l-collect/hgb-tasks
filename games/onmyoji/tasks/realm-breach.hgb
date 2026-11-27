@@ -6,194 +6,193 @@
 设置: [
   {
     "id": "soulPreset",
-    "label": "开战前自动切换御魂预设",
+    "label": "御魂预设",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "御魂预设",
-    "description": "开战前自动前往庭院式神录→预设面板，一键装配指定分组与队伍的御魂预设",
+    "description": "开战前换上这套御魂",
     "recommended": "none",
     "options": [
       {
         "value": "none",
-        "label": "不切换（保持当前身上御魂）"
+        "label": "不换"
       },
       {
         "value": "1-1",
-        "label": "分组 1 · 队伍 1"
+        "label": "1 组 1 队"
       },
       {
         "value": "1-2",
-        "label": "分组 1 · 队伍 2"
+        "label": "1 组 2 队"
       },
       {
         "value": "1-3",
-        "label": "分组 1 · 队伍 3"
+        "label": "1 组 3 队"
       },
       {
         "value": "1-4",
-        "label": "分组 1 · 队伍 4"
+        "label": "1 组 4 队"
       },
       {
         "value": "2-1",
-        "label": "分组 2 · 队伍 1"
+        "label": "2 组 1 队"
       },
       {
         "value": "2-2",
-        "label": "分组 2 · 队伍 2"
+        "label": "2 组 2 队"
       },
       {
         "value": "2-3",
-        "label": "分组 2 · 队伍 3"
+        "label": "2 组 3 队"
       },
       {
         "value": "2-4",
-        "label": "分组 2 · 队伍 4"
+        "label": "2 组 4 队"
       },
       {
         "value": "3-1",
-        "label": "分组 3 · 队伍 1"
+        "label": "3 组 1 队"
       },
       {
         "value": "3-2",
-        "label": "分组 3 · 队伍 2"
+        "label": "3 组 2 队"
       },
       {
         "value": "3-3",
-        "label": "分组 3 · 队伍 3"
+        "label": "3 组 3 队"
       },
       {
         "value": "3-4",
-        "label": "分组 3 · 队伍 4"
+        "label": "3 组 4 队"
       },
       {
         "value": "4-1",
-        "label": "分组 4 · 队伍 1"
+        "label": "4 组 1 队"
       },
       {
         "value": "4-2",
-        "label": "分组 4 · 队伍 2"
+        "label": "4 组 2 队"
       },
       {
         "value": "4-3",
-        "label": "分组 4 · 队伍 3"
+        "label": "4 组 3 队"
       },
       {
         "value": "4-4",
-        "label": "分组 4 · 队伍 4"
+        "label": "4 组 4 队"
       },
       {
         "value": "5-1",
-        "label": "分组 5 · 队伍 1"
+        "label": "5 组 1 队"
       },
       {
         "value": "5-2",
-        "label": "分组 5 · 队伍 2"
+        "label": "5 组 2 队"
       },
       {
         "value": "5-3",
-        "label": "分组 5 · 队伍 3"
+        "label": "5 组 3 队"
       },
       {
         "value": "5-4",
-        "label": "分组 5 · 队伍 4"
+        "label": "5 组 4 队"
       },
       {
         "value": "6-1",
-        "label": "分组 6 · 队伍 1"
+        "label": "6 组 1 队"
       },
       {
         "value": "6-2",
-        "label": "分组 6 · 队伍 2"
+        "label": "6 组 2 队"
       },
       {
         "value": "6-3",
-        "label": "分组 6 · 队伍 3"
+        "label": "6 组 3 队"
       },
       {
         "value": "6-4",
-        "label": "分组 6 · 队伍 4"
+        "label": "6 组 4 队"
       },
       {
         "value": "7-1",
-        "label": "分组 7 · 队伍 1"
+        "label": "7 组 1 队"
       },
       {
         "value": "7-2",
-        "label": "分组 7 · 队伍 2"
+        "label": "7 组 2 队"
       },
       {
         "value": "7-3",
-        "label": "分组 7 · 队伍 3"
+        "label": "7 组 3 队"
       },
       {
         "value": "7-4",
-        "label": "分组 7 · 队伍 4"
+        "label": "7 组 4 队"
       }
     ],
     "stepId": "switch-soul"
   },
   {
     "id": "doGuildBreach",
-    "label": "优先攻打阴阳寮突破",
+    "label": "寮突破",
     "widget": "SWITCH",
     "section": "阴阳寮突破",
-    "description": "开启后先切换至右侧“阴阳寮”页签清完可用的寮突破次数，再切回个人突破",
+    "description": "先打完寮突破再打个人",
     "recommended": true,
     "stepId": "guild-breach"
   },
   {
     "id": "guildScroll",
-    "label": "寮突破当前屏打完自动上滑翻页",
+    "label": "寮突破翻页",
     "widget": "SWITCH",
     "section": "阴阳寮突破",
-    "description": "当视野内 4 张寮结界卡均已攻破时自动上滑寻找下一屏目标",
+    "description": "本屏打完上滑找下一屏",
     "recommended": true,
     "stepId": "guild-breach"
   },
   {
     "id": "doPersonalBreach",
-    "label": "攻打个人结界突破",
+    "label": "个人突破",
     "widget": "SWITCH",
     "section": "个人突破",
-    "description": "使用 3×3 九宫格矢量化扫描攻打个人结界突破，直到突破券用完",
+    "description": "打到突破券用完",
     "recommended": true,
     "stepId": "personal-breach"
   },
   {
     "id": "strategy",
-    "label": "个人突破策略",
+    "label": "打法",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "个人突破",
-    "description": "退四打九在第 9 张卡先退出认输 4 次再真打，拿满 3/6/9 奖励的同时压低突破等级",
+    "description": "退四打九：拿满奖励、压低等级",
     "recommended": "retreat4",
     "options": [
       {
         "value": "retreat4",
-        "label": "退四打九（第 9 格先认输 4 次再打）"
+        "label": "退四打九"
       },
       {
         "value": "clearAll",
-        "label": "正常全清（9 格全部直接打完）"
+        "label": "全部打完"
       }
     ],
     "stepId": "personal-breach"
   },
   {
     "id": "autoRefresh",
-    "label": "个人突破无未破卡时自动刷新",
+    "label": "自动刷新",
     "widget": "SWITCH",
     "section": "个人突破",
-    "description": "当前页已无未破结界且刷新按钮可用时自动点刷新",
+    "description": "没有可打的卡时刷新",
     "recommended": true,
     "stepId": "personal-breach"
   },
   {
     "id": "returnHome",
-    "label": "完成后返回庭院",
+    "label": "结束回庭院",
     "widget": "SWITCH",
     "section": "收尾",
-    "description": "突破结束后自动关闭突破页并退回庭院",
     "recommended": true,
     "stepId": "return-courtyard"
   }

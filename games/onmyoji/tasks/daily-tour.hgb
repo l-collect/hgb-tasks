@@ -6,34 +6,34 @@
 设置: [
   {
     "id": "doDailyGift",
-    "label": "领取商店每日免费礼包",
+    "label": "每日礼包",
     "widget": "SWITCH",
     "section": "庭院日常",
-    "description": "当底部商店图标有红点时前往礼包屋日常页领取免费礼包",
+    "description": "商店有红点才去领",
     "recommended": true,
     "stepId": "daily-gift"
   },
   {
     "id": "doFlower",
-    "label": "领取花合战经验与奖励",
+    "label": "花合战",
     "widget": "SWITCH",
     "section": "庭院日常",
-    "description": "当花合战图标有红点时前往任务页与奖励页一键领取",
+    "description": "有红点才去领经验和奖励",
     "recommended": true,
     "stepId": "flower"
   },
   {
     "id": "flowerChoice",
-    "label": "花札三选一礼盒",
+    "label": "花札礼盒",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "花合战",
-    "description": "领取花合战奖励遇到三选一礼盒时选哪一项",
+    "description": "三选一时选哪个",
     "recommended": "none",
     "options": [
       {
         "value": "none",
-        "label": "不选，停下来由我处理"
+        "label": "停下等我选"
       },
       {
         "value": "soul",
@@ -45,62 +45,61 @@
       },
       {
         "value": "stamina",
-        "label": "玩法体力"
+        "label": "体力"
       }
     ],
     "stepId": "flower"
   },
   {
     "id": "doOneclick",
-    "label": "庭院事务一键完成",
+    "label": "庭院事务",
     "widget": "SWITCH",
     "section": "庭院日常",
-    "description": "点击庭院小纸人头顶事务图标一键完成日常并解签",
+    "description": "一键完成并解签",
     "recommended": true,
     "stepId": "oneclick"
   },
   {
     "id": "doMail",
-    "label": "领取邮箱全部附件",
+    "label": "邮件",
     "widget": "SWITCH",
     "section": "庭院日常",
-    "description": "前往庭院右上角邮箱一键领取全部邮件奖励",
+    "description": "一键领全部附件",
     "recommended": true,
     "stepId": "mail"
   },
   {
     "id": "doFriendship",
-    "label": "好友收送友情点",
+    "label": "友情点",
     "widget": "SWITCH",
     "section": "庭院日常",
-    "description": "前往好友列表一键收取与赠送友情点",
+    "description": "一键收送",
     "recommended": true,
     "stepId": "friendship"
   },
   {
     "id": "doPets",
-    "label": "宠物小屋快速喂养与后院放置食材",
+    "label": "宠物小屋",
     "widget": "SWITCH",
     "section": "宠物与寮日常",
-    "description": "从庭院进入宠物小屋执行“快速喂养”领协战御魂，并在宠物后院放置排骨/鲜鱼食材",
+    "description": "快速喂养，后院放食材",
     "recommended": true,
     "stepId": "pets-feed"
   },
   {
     "id": "doGuildFunds",
-    "label": "领取阴阳寮每日资金",
+    "label": "寮资金",
     "widget": "SWITCH",
     "section": "宠物与寮日常",
-    "description": "前往阴阳寮信息页领取每日寮资金补给",
     "recommended": true,
     "stepId": "guild"
   },
   {
     "id": "doGuildMissions",
-    "label": "阴阳寮集体任务（寮30）提交觉醒或御灵材料",
+    "label": "寮集体任务",
     "widget": "SWITCH",
     "section": "宠物与寮日常",
-    "description": "前往阴阳寮神社→集体任务，自动检测并提交觉醒/御灵材料完成每日 30 次寮任务",
+    "description": "提交觉醒或御灵材料",
     "recommended": false,
     "stepId": "guild-missions"
   }

@@ -6,55 +6,54 @@
 设置: [
   {
     "id": "buyMallWeekly",
-    "label": "杂货铺每周采购（勋章/荣誉/魅力买黑蛋、蓝票、御灵钥）",
+    "label": "杂货铺",
     "widget": "SWITCH",
     "section": "每周商店采购",
-    "description": "前往商店→杂货铺，依次在特殊、荣誉、勋章、魅力页签兑换御行达摩、神秘的符咒与御灵境之钥",
+    "description": "用勋章、荣誉、魅力换黑蛋、蓝票、御灵钥",
     "recommended": true,
     "stepId": "mall-weekly"
   },
   {
     "id": "buyGuildShop",
-    "label": "阴阳寮功勋商店采购（六星御魂/功勋礼包/皮肤券）",
+    "label": "寮功勋商店",
     "widget": "SWITCH",
     "section": "每周商店采购",
-    "description": "前往阴阳寮→神社→功勋商店，自动购买每周限购的高价值物资",
+    "description": "买每周限购物资",
     "recommended": true,
     "stepId": "guild-shop"
   },
   {
     "id": "buyTravelShop",
-    "label": "珍旅居千物宝库每周采购（蓝票/黑蛋/樱饼）",
+    "label": "千物宝库",
     "widget": "SWITCH",
     "section": "每周商店采购",
-    "description": "前往珍旅居→千物宝库兑换每周神秘的符咒与达摩物资",
+    "description": "换蓝票、黑蛋、樱饼",
     "recommended": false,
     "stepId": "travel-shop"
   },
   {
     "id": "shareCollection",
-    "label": "式神图鉴每周分享（免费领 1 张神秘的符咒）",
+    "label": "图鉴分享",
     "widget": "SWITCH",
     "section": "每周福利与整理",
-    "description": "前往图鉴→式神图鉴点击分享按钮，免费获取每周 1 张蓝票",
+    "description": "每周领 1 张蓝票",
     "recommended": true,
     "stepId": "share-collection"
   },
   {
     "id": "tidySouls",
-    "label": "御魂贪吃鬼自动喂食与弃置御魂奉纳",
+    "label": "整理御魂",
     "widget": "SWITCH",
     "section": "每周福利与整理",
-    "description": "前往式神录→御魂→更换→整理，喂食贪吃鬼清理低星御魂并奉纳已弃置御魂换取金币与吉运达摩",
+    "description": "喂贪吃鬼，奉纳弃置御魂",
     "recommended": true,
     "stepId": "tidy-souls"
   },
   {
     "id": "returnHome",
-    "label": "全部完成后返回庭院",
+    "label": "结束回庭院",
     "widget": "SWITCH",
     "section": "收尾",
-    "description": "采购与整理完成后自动回到庭院",
     "recommended": true,
     "stepId": "return-courtyard"
   }

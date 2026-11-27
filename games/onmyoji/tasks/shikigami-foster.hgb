@@ -10,38 +10,38 @@
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "寄养",
-    "description": "在好友的结界卡里先挑哪一种；同一种按好友列表的顺序",
+    "description": "先挑哪种卡，同种按好友顺序",
     "recommended": "jade",
     "options": [
       {
         "value": "jade",
-        "label": "勾玉优先（太鼓）"
+        "label": "太鼓"
       },
       {
         "value": "stamina",
-        "label": "体力优先（斗鱼）"
+        "label": "斗鱼"
       },
       {
         "value": "exp",
-        "label": "经验优先（伞室内）"
+        "label": "伞室内"
       }
     ],
     "stepId": "foster"
   },
   {
     "id": "collectRealm",
-    "label": "收取结界奖励",
+    "label": "收结界奖励",
     "widget": "SWITCH",
-    "description": "领自己结界里攒的经验和体力",
+    "description": "经验和体力",
     "recommended": true,
     "section": "寄养",
     "stepId": "realm-rewards"
   },
   {
     "id": "replaceMaxed",
-    "label": "更换满级式神",
+    "label": "换满级式神",
     "widget": "SWITCH",
-    "description": "把自己结界育成位上的满级式神换成 1 级白达摩",
+    "description": "换成 1 级白达摩",
     "recommended": true,
     "section": "寄养",
     "stepId": "replace-maxed"
@@ -50,18 +50,18 @@
     "id": "placeCard",
     "label": "放结界卡",
     "widget": "SWITCH",
-    "description": "自己结界里没有生效的卡时放一张",
+    "description": "没有生效的卡时放",
     "recommended": true,
     "section": "结界卡",
     "stepId": "place-card"
   },
   {
     "id": "cardKind",
-    "label": "放哪种卡",
+    "label": "卡种",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "结界卡",
-    "description": "同种里放星级最高的一张",
+    "description": "放星级最高的",
     "recommended": "jade",
     "options": [
       {
@@ -81,11 +81,11 @@
   },
   {
     "id": "publicSpots",
-    "label": "公开的位置",
+    "label": "公开位置",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "结界卡",
-    "description": "公开的位置所有好友都能寄养",
+    "description": "公开的位置好友都能寄养",
     "recommended": "both",
     "options": [
       {
@@ -94,11 +94,11 @@
       },
       {
         "value": "first",
-        "label": "只公开位置一"
+        "label": "只公开一号位"
       },
       {
         "value": "second",
-        "label": "只公开位置二"
+        "label": "只公开二号位"
       },
       {
         "value": "none",

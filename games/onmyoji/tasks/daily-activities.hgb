@@ -6,207 +6,206 @@
 设置: [
   {
     "id": "soulPreset",
-    "label": "开战前自动切换御魂预设",
+    "label": "御魂预设",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "御魂预设",
-    "description": "开战前自动前往庭院式神录→预设面板，一键装配指定分组与队伍的御魂预设",
+    "description": "开战前换上这套御魂",
     "recommended": "none",
     "options": [
       {
         "value": "none",
-        "label": "不切换（保持当前身上御魂）"
+        "label": "不换"
       },
       {
         "value": "1-1",
-        "label": "分组 1 · 队伍 1"
+        "label": "1 组 1 队"
       },
       {
         "value": "1-2",
-        "label": "分组 1 · 队伍 2"
+        "label": "1 组 2 队"
       },
       {
         "value": "1-3",
-        "label": "分组 1 · 队伍 3"
+        "label": "1 组 3 队"
       },
       {
         "value": "1-4",
-        "label": "分组 1 · 队伍 4"
+        "label": "1 组 4 队"
       },
       {
         "value": "2-1",
-        "label": "分组 2 · 队伍 1"
+        "label": "2 组 1 队"
       },
       {
         "value": "2-2",
-        "label": "分组 2 · 队伍 2"
+        "label": "2 组 2 队"
       },
       {
         "value": "2-3",
-        "label": "分组 2 · 队伍 3"
+        "label": "2 组 3 队"
       },
       {
         "value": "2-4",
-        "label": "分组 2 · 队伍 4"
+        "label": "2 组 4 队"
       },
       {
         "value": "3-1",
-        "label": "分组 3 · 队伍 1"
+        "label": "3 组 1 队"
       },
       {
         "value": "3-2",
-        "label": "分组 3 · 队伍 2"
+        "label": "3 组 2 队"
       },
       {
         "value": "3-3",
-        "label": "分组 3 · 队伍 3"
+        "label": "3 组 3 队"
       },
       {
         "value": "3-4",
-        "label": "分组 3 · 队伍 4"
+        "label": "3 组 4 队"
       },
       {
         "value": "4-1",
-        "label": "分组 4 · 队伍 1"
+        "label": "4 组 1 队"
       },
       {
         "value": "4-2",
-        "label": "分组 4 · 队伍 2"
+        "label": "4 组 2 队"
       },
       {
         "value": "4-3",
-        "label": "分组 4 · 队伍 3"
+        "label": "4 组 3 队"
       },
       {
         "value": "4-4",
-        "label": "分组 4 · 队伍 4"
+        "label": "4 组 4 队"
       },
       {
         "value": "5-1",
-        "label": "分组 5 · 队伍 1"
+        "label": "5 组 1 队"
       },
       {
         "value": "5-2",
-        "label": "分组 5 · 队伍 2"
+        "label": "5 组 2 队"
       },
       {
         "value": "5-3",
-        "label": "分组 5 · 队伍 3"
+        "label": "5 组 3 队"
       },
       {
         "value": "5-4",
-        "label": "分组 5 · 队伍 4"
+        "label": "5 组 4 队"
       },
       {
         "value": "6-1",
-        "label": "分组 6 · 队伍 1"
+        "label": "6 组 1 队"
       },
       {
         "value": "6-2",
-        "label": "分组 6 · 队伍 2"
+        "label": "6 组 2 队"
       },
       {
         "value": "6-3",
-        "label": "分组 6 · 队伍 3"
+        "label": "6 组 3 队"
       },
       {
         "value": "6-4",
-        "label": "分组 6 · 队伍 4"
+        "label": "6 组 4 队"
       },
       {
         "value": "7-1",
-        "label": "分组 7 · 队伍 1"
+        "label": "7 组 1 队"
       },
       {
         "value": "7-2",
-        "label": "分组 7 · 队伍 2"
+        "label": "7 组 2 队"
       },
       {
         "value": "7-3",
-        "label": "分组 7 · 队伍 3"
+        "label": "7 组 3 队"
       },
       {
         "value": "7-4",
-        "label": "分组 7 · 队伍 4"
+        "label": "7 组 4 队"
       }
     ],
     "stepId": "switch-soul"
   },
   {
     "id": "doDemon",
-    "label": "执行逢魔之时（现世逢魔 4 次）",
+    "label": "现世逢魔",
     "widget": "SWITCH",
     "section": "逢魔之时",
-    "description": "每日 17:00 后前往逢魔之时连点 4 次现世逢魔并领取达摩宝箱",
+    "description": "17:00 后打 4 次，领达摩宝箱",
     "recommended": true,
     "stepId": "demon-four"
   },
   {
     "id": "joinDemonBoss",
-    "label": "参与逢魔首领集结挑战",
+    "label": "逢魔首领",
     "widget": "SWITCH",
     "section": "逢魔之时",
-    "description": "完成 4 次现世逢魔后自动寻找左侧首领入口并加入集结战斗",
+    "description": "打完 4 次后加入首领集结",
     "recommended": true,
     "stepId": "demon-boss"
   },
   {
     "id": "doAreaBoss",
-    "label": "执行地域鬼王日常挑战",
+    "label": "地域鬼王",
     "widget": "SWITCH",
     "section": "地域鬼王",
-    "description": "前往地域鬼王打开右上筛选切至热门列表完成每日鬼王挑战",
+    "description": "打热门榜上的鬼王",
     "recommended": true,
     "stepId": "area-boss"
   },
   {
     "id": "areaBossCount",
-    "label": "地域鬼王挑战只数",
+    "label": "鬼王只数",
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "地域鬼王",
-    "description": "按当前世界声望解锁上限选择挑战 1～3 只热门鬼王",
+    "description": "按声望解锁的上限选",
     "recommended": "1",
     "options": [
       {
         "value": "1",
-        "label": "挑战 1 只（默认保底）"
+        "label": "1 只"
       },
       {
         "value": "2",
-        "label": "挑战 2 只"
+        "label": "2 只"
       },
       {
         "value": "3",
-        "label": "挑战 3 只（满额声望）"
+        "label": "3 只"
       }
     ],
     "stepId": "area-boss"
   },
   {
     "id": "doDelegation",
-    "label": "执行式神委派收获与派发",
+    "label": "式神委派",
     "widget": "SWITCH",
     "section": "式神委派",
-    "description": "前往式神委派收获已达成任务，并挑选弥助的画、樱饼配方、猫老大等委派一键出发",
+    "description": "收完成的委派，再派新的",
     "recommended": true,
     "stepId": "delegation"
   },
   {
     "id": "doHyakkiyakou",
-    "label": "执行町中百鬼夜行（每日砸豆完成日常）",
+    "label": "百鬼夜行",
     "widget": "SWITCH",
     "section": "百鬼夜行",
-    "description": "前往町中百鬼夜行，自动选鬼王、进入游行连续撒豆收集式神碎片",
+    "description": "撒豆收集式神碎片",
     "recommended": false,
     "stepId": "hyakkiyakou"
   },
   {
     "id": "returnHome",
-    "label": "全部完成后返回庭院",
+    "label": "结束回庭院",
     "widget": "SWITCH",
     "section": "收尾",
-    "description": "日常活动结束后自动退回庭院",
     "recommended": true,
     "stepId": "return-courtyard"
   }
