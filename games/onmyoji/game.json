@@ -562,28 +562,28 @@
           "name": "结界突破",
           "text": [
             {
-              "text": "结界突破",
+              "text": "阴阳寮",
               "minimumConfidence": 0.8,
               "within": [
-                800,
-                80,
-                300,
-                110
+                1790,
+                550,
+                110,
+                150
               ],
               "contains": true,
-              "anchor": "el:ui:中上"
+              "anchor": "el:ui:中中"
             },
             {
-              "text": "刷新",
+              "text": "队伍预设",
               "minimumConfidence": 0.8,
               "within": [
-                1316,
-                760,
-                320,
-                130
+                1730,
+                840,
+                190,
+                80
               ],
               "contains": true,
-              "anchor": "el:ui:右下"
+              "anchor": "el:ui:中中"
             }
           ],
           "absentText": [
@@ -1840,12 +1840,12 @@
           },
           "寮突左下次数": {
             "layer": "ui",
-            "anchor": "左下",
+            "anchor": "中中",
             "box": [
-              64,
-              780,
+              200,
+              830,
               360,
-              130
+              80
             ]
           },
           "御魂类型面板": {
@@ -2349,20 +2349,13 @@
                 "layer": "ui",
                 "anchor": "左上",
                 "box": [
-                  30,
-                  38,
-                  43,
-                  25
+                  14,
+                  12,
+                  100,
+                  84
                 ],
-                "color": {
-                  "points": [
-                    "18,0#D9B791",
-                    "42,6#D7B189",
-                    "24,6#332C2F",
-                    "24,24#CDA376",
-                    "0,12#211B21"
-                  ]
-                }
+                "template": "prep-back",
+                "minimumScore": 0.9
               },
               "确定": {
                 "layer": "ui",
@@ -2805,6 +2798,28 @@
                 ],
                 "template": "panel-close",
                 "minimumScore": 0.8
+              },
+              "点击屏幕继续": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  780,
+                  1010,
+                  340,
+                  70
+                ],
+                "text": "点击屏幕继续"
+              },
+              "再次挑战字": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1180,
+                  800,
+                  240,
+                  90
+                ],
+                "text": "再次挑战"
               }
             }
           },
@@ -3268,12 +3283,13 @@
                 "layer": "ui",
                 "anchor": "左下",
                 "box": [
-                  264,
-                  960,
-                  280,
-                  110
+                  320,
+                  1000,
+                  200,
+                  70
                 ],
-                "text": "结界突破"
+                "text": "结界突破",
+                "exact": true
               },
               "好友·中上2": {
                 "layer": "ui",
@@ -5193,25 +5209,25 @@
                 "layer": "ui",
                 "anchor": "中中",
                 "box": [
-                  640,
-                  180,
-                  850,
-                  360
+                  636,
+                  200,
+                  904,
+                  365
                 ],
                 "grid": {
                   "cols": 2,
                   "rows": 2,
                   "step": [
-                    490,
-                    210
+                    504,
+                    205
                   ],
                   "cell": [
-                    360,
-                    150
+                    400,
+                    160
                   ],
                   "tap": [
-                    180,
-                    75
+                    200,
+                    80
                   ],
                   "item": {
                     "color": {
@@ -5230,10 +5246,10 @@
                 "layer": "ui",
                 "anchor": "右上",
                 "box": [
-                  1566,
-                  10,
-                  170,
-                  70
+                  1700,
+                  8,
+                  210,
+                  64
                 ],
                 "text": "0/30",
                 "exact": true
@@ -5313,14 +5329,36 @@
               },
               "刷新": {
                 "layer": "ui",
-                "anchor": "右下",
+                "anchor": "中中",
                 "box": [
-                  1316,
-                  760,
-                  320,
-                  130
+                  1430,
+                  840,
+                  280,
+                  110
                 ],
                 "text": "刷新"
+              },
+              "个人页签": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1790,
+                  360,
+                  110,
+                  170
+                ],
+                "text": "个人"
+              },
+              "寮页签": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1790,
+                  550,
+                  110,
+                  150
+                ],
+                "text": "阴阳寮"
               }
             }
           },
@@ -5873,6 +5911,13 @@
       "assetName": "pet-back.c2d70bf1.png",
       "bytes": 6608,
       "sha256": "c2d70bf16fff968c116ffb46e37e46bae959ddb0ec6d80c4f99cb2de63ffb25b",
+      "release": "v3"
+    },
+    {
+      "id": "prep-back",
+      "assetName": "prep-back.ef0d3fad.png",
+      "bytes": 2441,
+      "sha256": "ef0d3fadd00a0725d9dbddda3603204e68f67957a276e4e1d4b855603f286d5a",
       "release": "v3"
     }
   ],
