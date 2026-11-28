@@ -241,6 +241,28 @@
           "after": "restartGame"
         },
         {
+          "id": "engine-update-optional",
+          "name": "引擎可选更新提示",
+          "state": {
+            "id": "engine-update-optional",
+            "text": [
+              {
+                "text": "引擎版本",
+                "minimumConfidence": 0.8,
+                "within": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "tap-defer-update"
+        },
+        {
           "id": "continue-battle-prompt",
           "name": "重登后继续上次战斗询问",
           "state": {
@@ -6083,6 +6105,7 @@
     "enter-secret",
     "exit-subpage-courtyard",
     "battle-auto-loop",
-    "fb-tap-panel-close"
+    "fb-tap-panel-close",
+    "tap-defer-update"
   ]
 }
