@@ -1,0 +1,27 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_c743eadd969725 2446-2475,6517-6563,7248-7251
+games/onmyoji/snippets/team-enter-dungeon.hgb
+  s_f4e653c1a95d8d::t_dcf269a604a2a7 1-43
+games/onmyoji/snippets/team-invite-tab.hgb
+  s_f4e653c1a95d8d::t_a109ff162f7808 1-15
+games/onmyoji/snippets/team-room-start.hgb
+  s_f4e653c1a95d8d::t_11b76bbe74a82a 1-4
+games/onmyoji/tasks/team-farming.hgb
+  s_f4e653c1a95d8d::t_03eae07842bb02 4,141,151-154,157,184,196,208-257,265,309,317,341-402,415-461,478-479,481-558,560-613,615-624,626-652
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bb9d6c9fd1648e9975c392ec8260ae45330fc9ef",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
