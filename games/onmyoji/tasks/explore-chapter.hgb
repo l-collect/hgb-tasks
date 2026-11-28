@@ -147,8 +147,13 @@
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "章节探索",
-    "recommended": "autoChallenge",
+    "recommended": "expFirst",
+    "description": "经验怪优先：每轮只打带经验标记的小怪，打完退出重进，练狗粮最快；自动挑战：交给游戏清整章（含首领），要樱饼",
     "options": [
+      {
+        "value": "expFirst",
+        "label": "经验怪优先（练狗粮）"
+      },
       {
         "value": "autoChallenge",
         "label": "自动挑战（要樱饼）"
@@ -158,6 +163,64 @@
         "label": "手动找怪"
       }
     ],
+    "stepId": "clear-chapter"
+  },
+  {
+    "id": "chapterRounds",
+    "label": "刷几轮",
+    "widget": "NUMBER",
+    "required": true,
+    "unit": "轮",
+    "minimum": 1,
+    "maximum": 50,
+    "step": 1,
+    "section": "章节探索",
+    "description": "进一次章节算一轮；体力不足会提前结束",
+    "recommended": 5,
+    "stepId": "clear-chapter"
+  },
+  {
+    "id": "buffExp100",
+    "label": "开经验 +100%",
+    "widget": "SWITCH",
+    "section": "加成",
+    "description": "开打前在“加成”里打开（有这张卡才开）",
+    "recommended": true,
+    "stepId": "clear-chapter"
+  },
+  {
+    "id": "buffExp50",
+    "label": "开经验 +50%",
+    "widget": "SWITCH",
+    "section": "加成",
+    "recommended": true,
+    "stepId": "clear-chapter"
+  },
+  {
+    "id": "buffGold100",
+    "label": "开金币 +100%",
+    "widget": "SWITCH",
+    "section": "加成",
+    "description": "练狗粮主要看经验，金币卡留给刷御魂",
+    "recommended": false,
+    "stepId": "clear-chapter"
+  },
+  {
+    "id": "buffOffAfter",
+    "label": "打完关加成",
+    "widget": "SWITCH",
+    "section": "加成",
+    "description": "加成开着才计时，打完关掉省时长",
+    "recommended": true,
+    "stepId": "clear-chapter"
+  },
+  {
+    "id": "autoRotation",
+    "label": "狗粮自动轮换",
+    "widget": "SWITCH",
+    "section": "章节探索",
+    "description": "确保游戏的“自动轮换”开着，狗粮满级自动换下；候补狗粮请先在游戏里放好",
+    "recommended": true,
     "stepId": "clear-chapter"
   },
   {
@@ -220,9 +283,43 @@
 [条件] doChapter = true
 [超时] 300000ms
 
+去 探索地图
 如果 "第二十八章"@探索章节列表 最多 5秒
   点 "第二十八章"@探索章节列表
 分情况
+  expFirst 设置.chapterMode = "expFirst"
+    反复 最多 {chapterRounds} 次
+      如果 "第二十八章"@探索章节列表 最多 3秒
+        点 "第二十八章"@探索章节列表
+      如果 未分页.困难 最多 4秒
+        点 未分页.困难
+      如果 未分页.探索 最多 6秒
+        点 未分页.探索
+      等 未分页.自动挑战 最多 20秒
+      如果 未分页.自动挑战-开 最多 2秒
+        点 未分页.自动挑战-开
+      如果 设置.autoRotation = true
+        如果 没 未分页.自动轮换-开
+          点 未分页.自动轮换 偏 -45,-35
+      用 buff-on
+      # 只打带经验标记的小怪：认到就点它头上的战斗图标，认不到就往右拖一屏
+      反复 最多 10 次
+        如果 未分页.经验怪 最多 3秒
+          点 未分页.经验怪图标
+          等 1.5秒
+          # 怪在走动，可能点空：确认已离开场景（看不到“自动挑战”）才进战斗，否则回到开头重找
+          如果 没 未分页.自动挑战 最多 4秒
+            用 battle-auto-loop
+        否则
+          拖 未分页.自动挑战 偏 -200,-450 到 -850,0 用时 0.6秒
+      如果 设置.buffOffAfter = true
+        用 buff-off
+      点 未分页.场景返回 偏 0,12
+      如果 "确认"@弹窗确认右侧 最多 4秒
+        点 "确认"@弹窗确认右侧
+      如果 "确定"@弹窗确认右侧 最多 2秒
+        点 "确定"@弹窗确认右侧
+      等 探索地图 或 未分页.探索 最多 12秒
   autoChallenge 设置.chapterMode = "autoChallenge"
     用 wq-explore
   manualSwipe 设置.chapterMode = "manualSwipe"
@@ -252,7 +349,8 @@
         点 "确定"@弹窗确认右侧
     如果 "探索"@探索进入按钮 最多 4.5秒
       点 公共.章节返回 偏 0,12
-等 探索地图 最多 15秒
+去 探索地图
+等 探索地图 最多 10秒
 结果 "已完成探索章节清理"
 
 === hunt-exp-youkai: 组队挑战经验妖怪 ===

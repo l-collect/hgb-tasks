@@ -1239,6 +1239,66 @@
               "anchor": "el:ui:中下"
             }
           ]
+        },
+        {
+          "id": "chapter-scene",
+          "name": "章节场景",
+          "text": [
+            {
+              "text": "自动挑战",
+              "minimumConfidence": 0.8,
+              "within": [
+                1620,
+                960,
+                190,
+                80
+              ],
+              "contains": true,
+              "anchor": "el:ui:右下"
+            },
+            {
+              "text": "固定阵容",
+              "minimumConfidence": 0.8,
+              "within": [
+                1390,
+                965,
+                170,
+                70
+              ],
+              "contains": true,
+              "anchor": "el:ui:右下"
+            }
+          ]
+        },
+        {
+          "id": "chapter-entry",
+          "name": "章节入口",
+          "text": [
+            {
+              "text": "探索",
+              "minimumConfidence": 0.8,
+              "within": [
+                1590,
+                840,
+                220,
+                190
+              ],
+              "contains": true,
+              "anchor": "el:ui:右下"
+            },
+            {
+              "text": "组队",
+              "minimumConfidence": 0.8,
+              "within": [
+                1316,
+                860,
+                240,
+                140
+              ],
+              "contains": true,
+              "anchor": "el:ui:右下"
+            }
+          ]
         }
       ],
       "pages": [
@@ -1317,6 +1377,18 @@
           "name": "式神育成",
           "state": "realm-training",
           "priority": 20
+        },
+        {
+          "id": "chapter-scene",
+          "name": "章节场景",
+          "state": "chapter-scene",
+          "priority": 10
+        },
+        {
+          "id": "chapter-entry",
+          "name": "章节入口",
+          "state": "chapter-entry",
+          "priority": 10
         }
       ],
       "routes": [
@@ -1462,6 +1534,18 @@
           "from": "realm-training",
           "to": "realm",
           "use": "nav-page-back"
+        },
+        {
+          "id": "rt-chapter-explore",
+          "from": "chapter-scene",
+          "to": "explore",
+          "use": "nav-chapter-back"
+        },
+        {
+          "id": "rt-entry-explore",
+          "from": "chapter-entry",
+          "to": "explore",
+          "use": "nav-entry-back"
         }
       ],
       "fallbacks": [
@@ -2890,10 +2974,10 @@
                 "layer": "ui",
                 "anchor": "右下",
                 "box": [
-                  1316,
-                  860,
-                  240,
-                  140
+                  1590,
+                  840,
+                  220,
+                  190
                 ],
                 "text": "探索"
               },
@@ -2901,7 +2985,7 @@
                 "layer": "ui",
                 "anchor": "右下",
                 "box": [
-                  1496,
+                  1620,
                   960,
                   190,
                   80
@@ -3574,17 +3658,17 @@
                 "layer": "ui",
                 "anchor": "右下",
                 "box": [
-                  1474,
+                  1598,
                   1003,
                   25,
                   7
                 ],
                 "color": {
                   "points": [
-                    "0,0#6A6A6B",
-                    "18,0#6E6E6E",
-                    "6,6#6B6B6C",
-                    "24,6#676767"
+                    "0,0#706F70",
+                    "18,0#676767",
+                    "6,6#424767",
+                    "24,6#251F34"
                   ],
                   "tolerance": 30
                 }
@@ -4620,6 +4704,255 @@
                   100
                 ],
                 "text": "星级"
+              },
+              "经验怪": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  0,
+                  160,
+                  1920,
+                  720
+                ],
+                "template": "explore-exp-up",
+                "minimumScore": 0.75,
+                "pick": "left"
+              },
+              "自动挑战-开": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1598,
+                  1003,
+                  25,
+                  7
+                ],
+                "color": {
+                  "points": [
+                    "0,0#F1F0F1",
+                    "18,0#E8E8E8"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "自动轮换-开": {
+                "layer": "ui",
+                "anchor": "左下",
+                "box": [
+                  185,
+                  995,
+                  11,
+                  11
+                ],
+                "color": {
+                  "points": [
+                    "0,0#404DA9",
+                    "10,10#3A47A9"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "困难": {
+                "layer": "ui",
+                "anchor": "左中",
+                "box": [
+                  20,
+                  440,
+                  220,
+                  110
+                ],
+                "text": "困难"
+              },
+              "加成": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  900,
+                  0,
+                  120,
+                  130
+                ],
+                "template": "buff-lantern",
+                "minimumScore": 0.8
+              },
+              "经验100-关": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1170,
+                  413,
+                  110,
+                  40
+                ],
+                "color": {
+                  "points": [
+                    "5,5#B50C26",
+                    "100,5#CE2210",
+                    "5,35#B51C25"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "经验100-开": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1170,
+                  413,
+                  110,
+                  40
+                ],
+                "color": {
+                  "points": [
+                    "5,5#E79200",
+                    "100,5#EFB200",
+                    "5,35#E7A304"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "经验50-关": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1170,
+                  312,
+                  110,
+                  40
+                ],
+                "color": {
+                  "points": [
+                    "5,5#B50C26",
+                    "100,5#CE2210",
+                    "5,35#B51E26"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "经验50-开": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1170,
+                  312,
+                  110,
+                  40
+                ],
+                "color": {
+                  "points": [
+                    "5,5#E79200",
+                    "100,5#EFB200",
+                    "5,35#E7A304"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "自动轮换": {
+                "layer": "ui",
+                "anchor": "左下",
+                "box": [
+                  230,
+                  970,
+                  160,
+                  70
+                ],
+                "text": "自动轮换"
+              },
+              "经验怪图标": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  0,
+                  160,
+                  1920,
+                  720
+                ],
+                "template": "battle-sword",
+                "minimumScore": 0.8,
+                "pick": "near:explore-exp-up"
+              },
+              "场景返回": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  36,
+                  18,
+                  41,
+                  75
+                ],
+                "color": {
+                  "points": [
+                    "0,0#3E281E",
+                    "32,0#3E281E",
+                    "26,37#FAEFB4",
+                    "8,74#D2B27E",
+                    "40,74#D5B784"
+                  ]
+                }
+              },
+              "入口返回": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  50,
+                  48,
+                  13,
+                  8
+                ],
+                "color": {
+                  "points": [
+                    "0,0#F7ECAE",
+                    "12,7#F2DB9A"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "加成永久": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1160,
+                  550,
+                  130,
+                  56
+                ],
+                "text": "永久"
+              },
+              "金币100-关": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1170,
+                  211,
+                  110,
+                  40
+                ],
+                "color": {
+                  "points": [
+                    "5,5#B50C26",
+                    "100,5#CE2310",
+                    "5,35#B51623"
+                  ],
+                  "tolerance": 30
+                }
+              },
+              "金币100-开": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1170,
+                  211,
+                  110,
+                  40
+                ],
+                "color": {
+                  "points": [
+                    "5,5#E79200",
+                    "100,5#EFB200",
+                    "5,35#E7A304"
+                  ],
+                  "tolerance": 30
+                }
               }
             }
           },
@@ -6009,6 +6342,27 @@
       "bytes": 19888,
       "sha256": "51fc608a5bd415e80e68bd67ac35b9cbe6e10d33848653fac3abc62a12c6a250",
       "release": "v3"
+    },
+    {
+      "id": "explore-exp-up",
+      "assetName": "explore-exp-up.a91dedf9.png",
+      "bytes": 5817,
+      "sha256": "a91dedf92b7931e22e2cd9f1f82af041e8527490668801b0e58e31926339bb02",
+      "release": "v3"
+    },
+    {
+      "id": "buff-lantern",
+      "assetName": "buff-lantern.5862ee15.png",
+      "bytes": 12484,
+      "sha256": "5862ee1509f2b24a3871ff2f6ce25936a9be10270dc02849f0435262e1b1d5d8",
+      "release": "v3"
+    },
+    {
+      "id": "battle-sword",
+      "assetName": "battle-sword.269acce8.png",
+      "bytes": 18097,
+      "sha256": "269acce8a19fb25f87c416df6e76ec17123c6f1a62042475c9966b7430149f55",
+      "release": "v3"
     }
   ],
   "taskOrder": [
@@ -6106,6 +6460,10 @@
     "exit-subpage-courtyard",
     "battle-auto-loop",
     "fb-tap-panel-close",
-    "tap-defer-update"
+    "tap-defer-update",
+    "nav-chapter-back",
+    "nav-entry-back",
+    "buff-on",
+    "buff-off"
   ]
 }
