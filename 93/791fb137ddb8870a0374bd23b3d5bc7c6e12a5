@@ -1,0 +1,28 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_6782a16a973a79 5246-5448
+  s_f4e653c1a95d8d::t_32fc65a5567551 6569-6575
+games/onmyoji/snippets/buff-on.hgb
+  s_f4e653c1a95d8d::t_57dc78c1494915 20
+  s_f4e653c1a95d8d::t_6782a16a973a79 1-19,21
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_57dc78c1494915 189,197,206-224,233,295-297,432-435
+games/onmyoji/snippets/buff-off.hgb
+  s_f4e653c1a95d8d::t_6782a16a973a79 1-19,21
+  s_f4e653c1a95d8d::t_57dc78c1494915 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "93791fb137ddb8870a0374bd23b3d5bc7c6e12a5",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
