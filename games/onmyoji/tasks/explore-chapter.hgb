@@ -186,7 +186,7 @@
     "section": "加成",
     "description": "开打前在“加成”里打开（有这张卡才开）",
     "recommended": true,
-    "stepId": "clear-chapter"
+    "stepId": "buff-on"
   },
   {
     "id": "buffExp50",
@@ -194,7 +194,7 @@
     "widget": "SWITCH",
     "section": "加成",
     "recommended": true,
-    "stepId": "clear-chapter"
+    "stepId": "buff-on"
   },
   {
     "id": "buffGold100",
@@ -203,7 +203,25 @@
     "section": "加成",
     "description": "练狗粮主要看经验，金币卡留给刷御魂",
     "recommended": false,
-    "stepId": "clear-chapter"
+    "stepId": "buff-on"
+  },
+  {
+    "id": "buffSoul",
+    "label": "开御魂材料加成",
+    "widget": "SWITCH",
+    "section": "加成",
+    "description": "八岐大蛇额外御魂材料，刷御魂时用",
+    "recommended": false,
+    "stepId": "buff-on"
+  },
+  {
+    "id": "buffAwaken",
+    "label": "开觉醒材料加成",
+    "widget": "SWITCH",
+    "section": "加成",
+    "description": "觉醒副本额外材料，刷觉醒时用",
+    "recommended": false,
+    "stepId": "buff-on"
   },
   {
     "id": "buffOffAfter",
@@ -212,7 +230,7 @@
     "section": "加成",
     "description": "加成开着才计时，打完关掉省时长",
     "recommended": true,
-    "stepId": "clear-chapter"
+    "stepId": "buff-off"
   },
   {
     "id": "autoRotation",
@@ -274,6 +292,9 @@
 [超时] 90000ms
 [片段] switch-soul-preset
 
+=== buff-on: 在庭院打开设定的加成 ===
+[片段] buff-on
+
 === enter-explore: 前往探索大地图 ===
 
 去 探索地图
@@ -301,7 +322,6 @@
       如果 设置.autoRotation = true
         如果 没 未分页.自动轮换-开
           点 未分页.自动轮换 偏 -45,-35
-      用 buff-on
       # 只打带经验标记的小怪：认到就点它头上的战斗图标，认不到就往右拖一屏
       反复 最多 10 次
         如果 未分页.经验怪 最多 3秒
@@ -312,8 +332,6 @@
             用 battle-auto-loop
         否则
           拖 未分页.自动挑战 偏 -200,-450 到 -850,0 用时 0.6秒
-      如果 设置.buffOffAfter = true
-        用 buff-off
       点 未分页.场景返回 偏 0,12
       如果 "确认"@弹窗确认右侧 最多 4秒
         点 "确认"@弹窗确认右侧
@@ -411,3 +429,7 @@
 === return-courtyard: 回到庭院 ===
 [条件] returnHome = true
 [片段] go-courtyard
+
+=== buff-off: 回庭院关掉本次打开的加成 ===
+[条件] buffOffAfter = true
+[片段] buff-off
