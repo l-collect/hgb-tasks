@@ -3006,6 +3006,19 @@
                 "template": "battle-loss-drum",
                 "minimumScore": 0.9,
                 "note": "失败结算左侧的灰紫色鼓；胜利结算是红鼓（得分约 0.75，低于门槛）"
+              },
+              "胜局鼓": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  480,
+                  40,
+                  500,
+                  380
+                ],
+                "template": "battle-win-drum",
+                "minimumScore": 0.9,
+                "note": "胜利结算的红鼓（章节、秘闻都是这面鼓）；失败的灰紫鼓对它约 0.76，低于门槛"
               }
             }
           },
@@ -4782,8 +4795,9 @@
                   720
                 ],
                 "template": "explore-exp-up",
-                "minimumScore": 0.75,
-                "pick": "left"
+                "minimumScore": 0.65,
+                "pick": "left",
+                "note": "怪物脚下 EXP UP 卷轴的“EX”字样（只取卷轴上半，被怪挡住一半也认得出：半遮约 0.78，场景里别处 ≤0.55）；首领身上也可能带"
               },
               "自动挑战-开": {
                 "layer": "ui",
@@ -4936,7 +4950,8 @@
                 ],
                 "template": "battle-sword",
                 "minimumScore": 0.8,
-                "pick": "near:explore-exp-up"
+                "pick": "near:explore-exp-up",
+                "note": "带经验卷轴的怪头上的战斗图标（普通怪蓝柄，约 1.0）；首领的红柄图标对这个模板只有约 0.53，不会被选中"
               },
               "场景返回": {
                 "layer": "ui",
@@ -5033,6 +5048,21 @@
                 "text": "召唤",
                 "danger": "spend",
                 "note": "超鬼王活动里召唤鬼王，消耗活动道具"
+              },
+              "战斗图标": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  0,
+                  160,
+                  1920,
+                  720
+                ],
+                "template": "battle-sword",
+                "minimumScore": 0.8,
+                "pick": "left",
+                "danger": "none",
+                "note": "章节场景里普通怪头上的蓝柄战斗图标（约 1.0）；首领的红柄图标约 0.53，低于门槛，不会被选中"
               }
             }
           },
@@ -6921,9 +6951,9 @@
     },
     {
       "id": "explore-exp-up",
-      "assetName": "explore-exp-up.a91dedf9.png",
-      "bytes": 5817,
-      "sha256": "a91dedf92b7931e22e2cd9f1f82af041e8527490668801b0e58e31926339bb02",
+      "assetName": "explore-exp-up.44834742.png",
+      "bytes": 1832,
+      "sha256": "44834742b8c09e441ce9fcb7d2aa926669dd27ce5c8d26f8f426b517aa7236e2",
       "release": "v3"
     },
     {
@@ -7029,6 +7059,13 @@
       "assetName": "battle-loss-drum.06f5b0b0.png",
       "bytes": 32215,
       "sha256": "06f5b0b0dd316ae5fb2e16930ef10ec2aa6df08014b4afad2609294f7a72c0b1",
+      "release": "v3"
+    },
+    {
+      "id": "battle-win-drum",
+      "assetName": "battle-win-drum.79b801ff.png",
+      "bytes": 19258,
+      "sha256": "79b801ff89d20ce612daed5cc2b5a8d5e5b504933d5411f2a2fe8e065b8cd3b3",
       "release": "v3"
     }
   ],
