@@ -1550,10 +1550,10 @@
             "layer": "ui",
             "anchor": "中下",
             "box": [
-              503,
-              960,
-              160,
-              115
+              632,
+              1000,
+              140,
+              70
             ]
           },
           "底栏秘闻": {
@@ -1900,28 +1900,28 @@
             "layer": "ui",
             "anchor": "右上",
             "box": [
-              1736,
-              50,
-              184,
-              100
+              1640,
+              72,
+              120,
+              66
             ]
           },
           "地鬼右侧页签": {
             "layer": "ui",
             "anchor": "右中",
             "box": [
-              1836,
+              1770,
               150,
-              84,
-              800
+              100,
+              880
             ]
           },
           "地鬼挑战列表": {
             "layer": "ui",
             "anchor": "右中",
             "box": [
-              1356,
-              220,
+              1270,
+              250,
               500,
               800
             ]
@@ -2304,6 +2304,16 @@
               110,
               240,
               110
+            ]
+          },
+          "委派剧情跳过": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              860,
+              740,
+              360,
+              130
             ]
           }
         },
@@ -2800,9 +2810,9 @@
                 "anchor": "中中",
                 "box": [
                   1450,
-                  70,
-                  440,
-                  280
+                  10,
+                  460,
+                  340
                 ],
                 "template": "close-x",
                 "minimumScore": 0.85,
@@ -5129,6 +5139,19 @@
                   340
                 ],
                 "text": "挑战"
+              },
+              "地鬼挑战": {
+                "layer": "ui",
+                "anchor": "右中",
+                "box": [
+                  1580,
+                  260,
+                  190,
+                  800
+                ],
+                "template": "areaboss-challenge",
+                "minimumScore": 0.8,
+                "pick": "top"
               }
             }
           },
@@ -5956,6 +5979,13 @@
       "assetName": "close-x.58de581f.png",
       "bytes": 5154,
       "sha256": "58de581fb043022db08e48d0e029c8afcf766865d6de6f673d060027d7db6a8a",
+      "release": "v3"
+    },
+    {
+      "id": "areaboss-challenge",
+      "assetName": "areaboss-challenge.51fc608a.png",
+      "bytes": 19888,
+      "sha256": "51fc608a5bd415e80e68bd67ac35b9cbe6e10d33848653fac3abc62a12c6a250",
       "release": "v3"
     }
   ],
