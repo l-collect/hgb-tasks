@@ -1486,6 +1486,11 @@
           "use": "fb-tap-chapter-back"
         },
         {
+          "id": "fb-panel-close",
+          "name": "关闭面板右上角红叉",
+          "use": "fb-tap-panel-close"
+        },
+        {
           "id": "fb-frame-back",
           "name": "关闭事务等方框页",
           "use": "fb-tap-frame-back"
@@ -3409,9 +3414,9 @@
               },
               "自动邀请": {
                 "layer": "ui",
-                "anchor": "右下",
+                "anchor": "中中",
                 "box": [
-                  1416,
+                  1540,
                   720,
                   200,
                   90
@@ -4557,6 +4562,28 @@
                   720
                 ],
                 "text": "秘闻挑战"
+              },
+              "星级升序": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  280,
+                  130,
+                  260,
+                  100
+                ],
+                "text": "星级升序"
+              },
+              "星级排序": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  280,
+                  130,
+                  260,
+                  100
+                ],
+                "text": "星级"
               }
             }
           },
@@ -6014,6 +6041,7 @@
     "enter-delegation",
     "enter-secret",
     "exit-subpage-courtyard",
-    "battle-auto-loop"
+    "battle-auto-loop",
+    "fb-tap-panel-close"
   ]
 }

@@ -61,7 +61,7 @@
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "结界卡",
-    "description": "放星级最高的",
+    "description": "同种卡按“挑卡星级”挑第一张",
     "recommended": "jade",
     "options": [
       {
@@ -75,6 +75,26 @@
       {
         "value": "exp",
         "label": "伞室内"
+      }
+    ],
+    "stepId": "place-card"
+  },
+  {
+    "id": "cardOrder",
+    "label": "挑卡星级",
+    "widget": "SINGLE_CHOICE",
+    "required": true,
+    "section": "结界卡",
+    "description": "同种卡里先放高星还是低星",
+    "recommended": "high",
+    "options": [
+      {
+        "value": "high",
+        "label": "高星优先"
+      },
+      {
+        "value": "low",
+        "label": "低星优先"
       }
     ],
     "stepId": "place-card"
@@ -383,7 +403,7 @@
     已放未激活 未分页.结界卡 且 未分页.结界寄养 且 没 未分页.卸下
       用 realm-card-activate
     空槽 未分页.结界卡 且 没 未分页.卸下 且 没 未分页.结界寄养
-      点 未分页.星级降序 偏 224,-48 大小 50,50  # 筛选
+      点 未分页.星级排序 偏 224,-48 大小 50,50  # 筛选
       等 未分页.特殊变异
       分情况
         jade 设置.cardKind = jade
@@ -392,9 +412,18 @@
           点 未分页.斗鱼
         exp 设置.cardKind = exp
           点 未分页.伞室
+      分情况  # 排序：列表第一张就是要放的卡
+        低星 设置.cardOrder = low
+          如果 未分页.星级降序 最多 3秒
+            点 未分页.星级降序
+          等 未分页.星级升序 最多 5秒
+        高星 设置.cardOrder = high
+          如果 未分页.星级升序 最多 3秒
+            点 未分页.星级升序
+          等 未分页.星级降序 最多 5秒
       分情况
         有卡 未分页.小时
-          点 未分页.星级降序 偏 124,108 大小 50,50  # 第一张卡
+          点 未分页.星级排序 偏 124,108 大小 50,50  # 第一张卡
           用 realm-card-activate
         没卡 未分页.结界卡 且 没 未分页.小时
           结果 "没有这种结界卡，没放卡"
