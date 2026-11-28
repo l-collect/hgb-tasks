@@ -1,0 +1,63 @@
+games/onmyoji/tasks/team-farming.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 503
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 353,361,369,376,383,390
+games/onmyoji/snippets/enter-goryou.hgb
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 3
+games/onmyoji/snippets/enter-orochi.hgb
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 3
+games/onmyoji/tasks/version-event.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 257
+games/onmyoji/tasks/daily-activities.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 385
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 5795-5948,6949-7024
+  s_f4e653c1a95d8d::t_2cefd59b8f9f0c 266-286
+  s_f4e653c1a95d8d::t_dadffb58bde1b7 2996-3008,7025-7032
+  s_f4e653c1a95d8d::t_0228761e387799 1671,1691,1711,1721,1731
+  s_f4e653c1a95d8d::t_4c75d15b182796 2954-2955,2958-2960,2985-2995
+  s_f4e653c1a95d8d::t_5e16ce2a5bccc3 265
+games/onmyoji/snippets/enter-areaboss.hgb
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 3
+games/onmyoji/tasks/duel.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 456
+games/onmyoji/tasks/realm-breach.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 321
+games/onmyoji/snippets/phase-battle.hgb
+  s_f4e653c1a95d8d::t_dadffb58bde1b7 10,13-14,17,23
+  s_f4e653c1a95d8d::t_4c75d15b182796 11-12
+games/onmyoji/snippets/enter-delegation.hgb
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 3
+games/onmyoji/tasks/weekly-challenges.hgb
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 249,302-303
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 313
+games/onmyoji/tasks/guild-evening.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 247
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 455
+games/onmyoji/tasks/spirit-realm.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 267
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 220,224,228,233
+games/onmyoji/tasks/soul-farming.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 320
+  s_f4e653c1a95d8d::t_e8fe3969b0814a 245,252,259,266,271,276,283,290,297
+games/onmyoji/tasks/shikigami-foster.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 436
+games/onmyoji/tasks/weekly-routine.hgb
+  s_f4e653c1a95d8d::t_cf3c7f35cc746a 148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8cd148ff8ba47b59340ee9fec134835fb8149f3b",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
