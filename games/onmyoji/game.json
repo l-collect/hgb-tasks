@@ -2796,13 +2796,14 @@
                 "layer": "ui",
                 "anchor": "中中",
                 "box": [
-                  1710,
-                  118,
-                  106,
-                  106
+                  1450,
+                  70,
+                  440,
+                  280
                 ],
-                "template": "panel-close",
-                "minimumScore": 0.8
+                "template": "close-x",
+                "minimumScore": 0.85,
+                "pick": "top"
               },
               "点击屏幕继续": {
                 "layer": "ui",
@@ -5945,6 +5946,13 @@
       "assetName": "prep-back.ef0d3fad.png",
       "bytes": 2441,
       "sha256": "ef0d3fadd00a0725d9dbddda3603204e68f67957a276e4e1d4b855603f286d5a",
+      "release": "v3"
+    },
+    {
+      "id": "close-x",
+      "assetName": "close-x.58de581f.png",
+      "bytes": 5154,
+      "sha256": "58de581fb043022db08e48d0e029c8afcf766865d6de6f673d060027d7db6a8a",
       "release": "v3"
     }
   ],
