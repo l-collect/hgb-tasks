@@ -6164,6 +6164,94 @@
                 "note": "宠物小屋的快速喂养只消耗宠物口粮，不涉及御魂和式神"
               }
             }
+          },
+          "秘闻列表": {
+            "is": [
+              "秘闻进入"
+            ],
+            "elements": {
+              "秘闻列表标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  230,
+                  30,
+                  230,
+                  80
+                ],
+                "text": "秘闻副本"
+              },
+              "秘闻进入": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1720,
+                  920,
+                  170,
+                  100
+                ],
+                "text": "进入",
+                "danger": "none",
+                "note": "进入本周秘闻副本的层页，不消耗东西"
+              }
+            }
+          },
+          "秘闻层页": {
+            "is": [
+              "秘闻总耗时"
+            ],
+            "elements": {
+              "秘闻总耗时": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  400,
+                  970,
+                  330,
+                  65
+                ],
+                "text": "总耗时"
+              },
+              "秘闻尚未通关": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  400,
+                  970,
+                  330,
+                  65
+                ],
+                "text": "尚未通关"
+              },
+              "秘闻层挑战": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1660,
+                  830,
+                  160,
+                  95
+                ],
+                "text": "挑战",
+                "danger": "none",
+                "note": "挑战当前层，消耗寿司（体力）属日常打本；寿司不够由流程的 结束 体力不足 处理"
+              }
+            }
+          },
+          "秘闻结算": {
+            "elements": {
+              "本次通关时间": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1210,
+                  650,
+                  280,
+                  60
+                ],
+                "text": "本次通关时间"
+              }
+            }
           }
         }
       },
@@ -6749,7 +6837,6 @@
     "enter-goryou",
     "enter-areaboss",
     "enter-delegation",
-    "enter-secret",
     "exit-subpage-courtyard",
     "battle-auto-loop",
     "fb-tap-panel-close",
@@ -6757,6 +6844,7 @@
     "nav-chapter-back",
     "nav-entry-back",
     "buff-on",
-    "buff-off"
+    "buff-off",
+    "phase-battle"
   ]
 }
