@@ -453,5 +453,6 @@
 结果 "已完成本轮自动斗技"
 
 === return-courtyard: 回到庭院 ===
+[重入] 重跑
 [条件] returnHome = true
 [片段] exit-subpage-courtyard

@@ -145,5 +145,6 @@
 去 庭院
 
 === return-courtyard: 回到庭院 ===
+[重入] 重跑
 [条件] returnHome = true
 [片段] go-courtyard

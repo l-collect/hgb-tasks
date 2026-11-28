@@ -254,5 +254,6 @@
 结果 "已完成版本与限时活动执行"
 
 === return-courtyard: 回到庭院 ===
+[重入] 重跑
 [条件] returnHome = true
 [片段] exit-subpage-courtyard

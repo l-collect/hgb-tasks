@@ -318,5 +318,6 @@
 等 未分页.突破列表 最多 10秒
 
 === return-courtyard: 关闭突破页并回到庭院 ===
+[重入] 重跑
 [条件] returnHome = true
 [片段] go-courtyard

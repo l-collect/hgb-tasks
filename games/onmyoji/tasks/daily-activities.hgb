@@ -382,5 +382,6 @@
 等 未分页.秘卷书童 或 "百鬼夜行"@左上标题 最多 15秒
 
 === return-courtyard: 回到庭院 ===
+[重入] 重跑
 [条件] returnHome = true
 [片段] exit-subpage-courtyard

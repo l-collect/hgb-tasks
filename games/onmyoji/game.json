@@ -263,6 +263,28 @@
           "use": "tap-defer-update"
         },
         {
+          "id": "buff-idle-off",
+          "name": "加成闲置自动关闭提示",
+          "state": {
+            "id": "buff-idle-off",
+            "text": [
+              {
+                "text": "未使用加成",
+                "minimumConfidence": 0.8,
+                "within": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "tap-cancel-dialog"
+        },
+        {
           "id": "continue-battle-prompt",
           "name": "重登后继续上次战斗询问",
           "state": {
@@ -1646,7 +1668,7 @@
             "layer": "ui",
             "anchor": "中下",
             "box": [
-              362,
+              405,
               960,
               160,
               115
@@ -1666,7 +1688,7 @@
             "layer": "ui",
             "anchor": "中下",
             "box": [
-              648,
+              771,
               960,
               160,
               115
@@ -1686,7 +1708,7 @@
             "layer": "ui",
             "anchor": "中下",
             "box": [
-              1077,
+              1200,
               960,
               160,
               115
@@ -1696,7 +1718,7 @@
             "layer": "ui",
             "anchor": "中下",
             "box": [
-              1222,
+              1345,
               960,
               160,
               115
@@ -1706,7 +1728,7 @@
             "layer": "ui",
             "anchor": "中下",
             "box": [
-              1366,
+              1488,
               960,
               160,
               115
@@ -2929,11 +2951,13 @@
                 "anchor": "中下",
                 "box": [
                   780,
-                  1010,
-                  340,
+                  1000,
+                  360,
                   70
                 ],
-                "text": "点击屏幕继续"
+                "text": "点击屏幕继续",
+                "danger": "none",
+                "note": "败局结算底部提示，点它只继续"
               },
               "再次挑战字": {
                 "layer": "ui",
@@ -2958,6 +2982,30 @@
                 "text": "购买",
                 "danger": "spend",
                 "note": "弹窗里的“购买”（体力不足、商店确认购买）"
+              },
+              "败局提示": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  560,
+                  580,
+                  800,
+                  100
+                ],
+                "text": "提升自己战斗力"
+              },
+              "败局鼓": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  480,
+                  100,
+                  500,
+                  330
+                ],
+                "template": "battle-loss-drum",
+                "minimumScore": 0.9,
+                "note": "失败结算左侧的灰紫色鼓；胜利结算是红鼓（得分约 0.75，低于门槛）"
               }
             }
           },
@@ -5744,6 +5792,160 @@
                 "template": "areaboss-challenge",
                 "minimumScore": 0.8,
                 "pick": "top"
+              },
+              "觉醒图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-awaken",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "御魂图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-soul",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "结界突破图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-breach",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "御灵图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-goryou",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "委派图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-delegation",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "秘闻图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-secret",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "地鬼图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-areaboss",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "妖气图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-youkai",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "英杰图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-heroic",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "六道图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-sixrealms",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
+              },
+              "契灵图标": {
+                "layer": "span",
+                "anchor": "中下",
+                "box": [
+                  0,
+                  920,
+                  1920,
+                  160
+                ],
+                "template": "bar-spirit",
+                "minimumScore": 0.8,
+                "danger": "none",
+                "note": "探索地图底栏入口"
               }
             }
           },
@@ -6743,6 +6945,90 @@
       "assetName": "buff-lantern-court.2d212a80.png",
       "bytes": 11528,
       "sha256": "2d212a805d69d33761f5a2e65a1abcea4b17adbd01c1a7e4c52b36c49ee39f9e",
+      "release": "v3"
+    },
+    {
+      "id": "bar-awaken",
+      "assetName": "bar-awaken.7baf1d23.png",
+      "bytes": 13815,
+      "sha256": "7baf1d23bd004373ca500279e5a95f0362dc2b6b14c49238e689e3a18169b83e",
+      "release": "v3"
+    },
+    {
+      "id": "bar-soul",
+      "assetName": "bar-soul.492e96a9.png",
+      "bytes": 13698,
+      "sha256": "492e96a9ab6a9b3873afd2ebccd43399eaff083e5a53e275f5d0090995d2f77c",
+      "release": "v3"
+    },
+    {
+      "id": "bar-breach",
+      "assetName": "bar-breach.8a61a22c.png",
+      "bytes": 14738,
+      "sha256": "8a61a22cae0cc92e9f440e225f165853c448038e9d32967c7c36f6b3ebab0dd2",
+      "release": "v3"
+    },
+    {
+      "id": "bar-goryou",
+      "assetName": "bar-goryou.1ba7dbff.png",
+      "bytes": 14413,
+      "sha256": "1ba7dbff24dddfb140d0949c2d896c48ce6758b2fd98383c35713799a64057f5",
+      "release": "v3"
+    },
+    {
+      "id": "bar-delegation",
+      "assetName": "bar-delegation.bf4b1678.png",
+      "bytes": 13321,
+      "sha256": "bf4b167809a545fd52ee46d61c121416975f3c9353e7eca4cdcf2964db0915d3",
+      "release": "v3"
+    },
+    {
+      "id": "bar-secret",
+      "assetName": "bar-secret.21f9f828.png",
+      "bytes": 15038,
+      "sha256": "21f9f828b459083bc0ff88e461fbe2822b7e386e4b8d068a7e7a248bb99c412f",
+      "release": "v3"
+    },
+    {
+      "id": "bar-areaboss",
+      "assetName": "bar-areaboss.05f092dd.png",
+      "bytes": 13695,
+      "sha256": "05f092dd72f1cf017af4afae1dfebe4715954e9928d03690d07b790ece0a8d78",
+      "release": "v3"
+    },
+    {
+      "id": "bar-youkai",
+      "assetName": "bar-youkai.740957e8.png",
+      "bytes": 14277,
+      "sha256": "740957e899484bff801d3be2e7877c3b904f4dc529025e57416d282ba0ac2e87",
+      "release": "v3"
+    },
+    {
+      "id": "bar-heroic",
+      "assetName": "bar-heroic.e6b5bb3d.png",
+      "bytes": 13689,
+      "sha256": "e6b5bb3d1f52d4d97c335ee9f79730e7051b59f3f2db67096075810eb0326f13",
+      "release": "v3"
+    },
+    {
+      "id": "bar-sixrealms",
+      "assetName": "bar-sixrealms.1b6567ee.png",
+      "bytes": 14562,
+      "sha256": "1b6567ee57e4f922e10a262fd160fe92ab5c8b6c0a4c3e23d12ecbaff72f6b44",
+      "release": "v3"
+    },
+    {
+      "id": "bar-spirit",
+      "assetName": "bar-spirit.b0cc8307.png",
+      "bytes": 14654,
+      "sha256": "b0cc830739fdfeb3077ba2585a86f12cb695fe1551c8edc2ca49e44d7099a489",
+      "release": "v3"
+    },
+    {
+      "id": "battle-loss-drum",
+      "assetName": "battle-loss-drum.06f5b0b0.png",
+      "bytes": 32215,
+      "sha256": "06f5b0b0dd316ae5fb2e16930ef10ec2aa6df08014b4afad2609294f7a72c0b1",
       "release": "v3"
     }
   ],

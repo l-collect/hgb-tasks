@@ -452,6 +452,7 @@
 等 探索地图 最多 10秒
 
 === return-courtyard: 回到庭院 ===
+[重入] 重跑
 [条件] returnHome = true
 [片段] go-courtyard
 
