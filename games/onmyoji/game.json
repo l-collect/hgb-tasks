@@ -44,7 +44,8 @@
               }
             ]
           },
-          "use": "tap-confirm"
+          "use": "tap-confirm",
+          "after": "restartStep"
         },
         {
           "id": "bounty-invite",
@@ -213,7 +214,8 @@
               }
             ]
           },
-          "use": "tap-confirm"
+          "use": "tap-confirm",
+          "after": "restartGame"
         },
         {
           "id": "client-update-download",
@@ -235,7 +237,8 @@
               }
             ]
           },
-          "use": "tap-confirm-right"
+          "use": "tap-confirm-right",
+          "after": "restartGame"
         },
         {
           "id": "continue-battle-prompt",
