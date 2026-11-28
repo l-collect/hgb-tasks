@@ -1,0 +1,28 @@
+games/onmyoji/snippets/fb-tap-panel-close.hgb
+  s_f4e653c1a95d8d::t_bbaa405f489118 1
+games/onmyoji/tasks/shikigami-foster.hgb
+  s_f4e653c1a95d8d::t_f3079fe841e325 64
+  s_f4e653c1a95d8d::t_a204076e668b6f 83-101,406,415-423,426
+  s_f4e653c1a95d8d::t_4c6635cb745be7 82
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_a204076e668b6f 4565-4586
+  s_f4e653c1a95d8d::t_bbaa405f489118 1489-1492,6044-6045
+  s_f4e653c1a95d8d::t_c339c792febc68 3417,3419
+  s_f4e653c1a95d8d::t_0b3ea127f1232d 1488
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "17eb212da96e2b44526b9480a257342b592433d3",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
