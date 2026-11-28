@@ -1,0 +1,49 @@
+games/onmyoji/snippets/buff-on.hgb
+  s_f4e653c1a95d8d::t_37f162f9329720 1-15
+games/onmyoji/snippets/buff-off.hgb
+  s_f4e653c1a95d8d::t_37f162f9329720 1-15
+games/onmyoji/snippets/nav-entry-back.hgb
+  s_f4e653c1a95d8d::t_2324f38d2e6fb4 1
+games/onmyoji/snippets/nav-chapter-back.hgb
+  s_f4e653c1a95d8d::t_66f84c505a39d1 1,3-4
+  s_f4e653c1a95d8d::t_5aeb3429c3922b 2
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_7aa399a6d73c8a 4707-4848,6345-6357
+  s_f4e653c1a95d8d::t_1685eed3e1350d 4909-4919
+  s_f4e653c1a95d8d::t_37f162f9329720 4920-4955,6465-6467
+  s_f4e653c1a95d8d::t_5aeb3429c3922b 4873-4890,4908
+  s_f4e653c1a95d8d::t_176affd832f7ca 2977-2980
+  s_f4e653c1a95d8d::t_6b280ea823c46d 1260,1263-1266
+  s_f4e653c1a95d8d::t_22ce7ff16b8fd6 4860-4872,6358-6365
+  s_f4e653c1a95d8d::t_66f84c505a39d1 1242-1259,1261-1262,1267-1271,1380-1384,1391,1537-1542,4849-4859,6463
+  s_f4e653c1a95d8d::t_2324f38d2e6fb4 1272-1301,1385-1390,1543-1548,4891-4907,6464
+  s_f4e653c1a95d8d::t_a5b7a142f067ca 2988,3661,3668-3671
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_8502ea6f99803b 309-312
+  s_f4e653c1a95d8d::t_a5b7a142f067ca 286
+  s_f4e653c1a95d8d::t_e312c4ffab86b2 301-302
+  s_f4e653c1a95d8d::t_3db3b30bdac09a 292-293
+  s_f4e653c1a95d8d::t_6b280ea823c46d 303
+  s_f4e653c1a95d8d::t_2324f38d2e6fb4 322,352
+  s_f4e653c1a95d8d::t_5aeb3429c3922b 317
+  s_f4e653c1a95d8d::t_32a8c87f45a19c 353
+  s_f4e653c1a95d8d::t_26cbbfcbff6750 150-151,153-156,168-182,185,188-191,194,213-225,290-291,294-300,305-307,313-314,318-321
+  s_f4e653c1a95d8d::t_22ce7ff16b8fd6 308
+  s_f4e653c1a95d8d::t_37f162f9329720 183-184,186-187,192-193,195-212,304,315-316
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fc52ec2f262d34dd3307a490a0c128506126674f",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
