@@ -295,28 +295,6 @@
               "use": "tap-cancel-dialog"
             }
           ]
-        },
-        {
-          "id": "tap-blank-close",
-          "name": "点击空白处关闭（奖励、分享等遮罩）",
-          "state": {
-            "id": "tap-blank-close",
-            "text": [
-              {
-                "text": "点击空白处关闭",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  940,
-                  1000,
-                  140
-                ],
-                "contains": true,
-                "anchor": "el:ui:中下"
-              }
-            ]
-          },
-          "use": "fb-tap-close-blank"
         }
       ],
       "colors": {
