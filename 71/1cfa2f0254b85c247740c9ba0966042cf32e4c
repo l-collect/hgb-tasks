@@ -1,0 +1,19 @@
+games/onmyoji/tasks/daily-tour.hgb
+  s_f4e653c1a95d8d::t_0e60dc7b0fe129 109,113,118,123,128,133,138,165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "711cfa2f0254b85c247740c9ba0966042cf32e4c",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "unknown"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
