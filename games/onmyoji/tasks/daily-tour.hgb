@@ -106,29 +106,36 @@
 ]
 
 === enter: 前往庭院 ===
+[重入] 重跑
 [片段] go-courtyard
 
 === daily-gift: 每日礼包（商店有红点才去） ===
+[重入] 重跑
 [条件] doDailyGift = true
 [片段] daily-gift-step
 
 === flower: 花合战（有红点才去） ===
+[重入] 重跑
 [条件] doFlower = true
 [片段] flower-step
 
 === oneclick: 庭院事务一键完成 ===
+[重入] 重跑
 [条件] doOneclick = true
 [片段] oneclick-step
 
 === mail: 领取邮件附件 ===
+[重入] 重跑
 [条件] doMail = true
 [片段] mail-step
 
 === friendship: 收送友情点 ===
+[重入] 重跑
 [条件] doFriendship = true
 [片段] friendship-step
 
 === pets-feed: 宠物小屋快速喂养与后院食材 ===
+[重入] 重跑
 [条件] doPets = true
 
 去 庭院
@@ -155,6 +162,7 @@
 去 庭院
 
 === guild: 领取阴阳寮资金 ===
+[重入] 重跑
 [条件] doGuildFunds = true
 [片段] guild-step
 
