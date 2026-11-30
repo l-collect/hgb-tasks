@@ -3627,7 +3627,7 @@
               },
               "lantern-public": {
                 "layer": "ui",
-                "anchor": "中下",
+                "anchor": "中中",
                 "box": [
                   885,
                   860,
@@ -3649,7 +3649,7 @@
               },
               "lantern-public·中下": {
                 "layer": "ui",
-                "anchor": "中下",
+                "anchor": "中中",
                 "box": [
                   1108,
                   860,
@@ -3660,7 +3660,7 @@
               },
               "lantern-private": {
                 "layer": "ui",
-                "anchor": "中下",
+                "anchor": "中中",
                 "box": [
                   1108,
                   860,
@@ -3671,7 +3671,7 @@
               },
               "lantern-private·中下": {
                 "layer": "ui",
-                "anchor": "中下",
+                "anchor": "中中",
                 "box": [
                   885,
                   860,
