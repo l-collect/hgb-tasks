@@ -172,6 +172,22 @@
     "stepId": "enter-spirit"
   },
   {
+    "id": "goryouSpirit",
+    "label": "御灵",
+    "widget": "SINGLE_CHOICE",
+    "required": true,
+    "section": "玩法选择",
+    "description": "玩法选御灵时打哪一个",
+    "recommended": "dragon",
+    "options": [
+      { "value": "dragon", "label": "暗神龙" },
+      { "value": "fox", "label": "暗白藏主" },
+      { "value": "panther", "label": "暗黑豹" },
+      { "value": "peacock", "label": "暗孔雀" }
+    ],
+    "stepId": "enter-spirit"
+  },
+  {
     "id": "rounds",
     "label": "次数",
     "widget": "NUMBER",
@@ -205,8 +221,10 @@
 分情况
   goryou3 设置.mode = "goryou3"
     用 enter-goryou
-    如果 "叁层"@御灵左侧层数 最多 5秒
+    如果 "叁层"@御灵左侧层数 最多 8秒
       点 "叁层"@御灵左侧层数
+    否则
+      结果 "没进到御灵的层数页"
   goryou2 设置.mode = "goryou2"
     用 enter-goryou
     如果 "贰层"@御灵左侧层数 最多 5秒

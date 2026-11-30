@@ -6633,6 +6633,58 @@
                 "note": "协战房间队长的“挑战”，开打消耗体力属日常刷本；体力不足由流程的 结束 体力不足 处理（框沿用 右下挑战区，未实测）"
               }
             }
+          },
+          "御灵之境": {
+            "elements": {
+              "暗神龙": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  344,
+                  160,
+                  157,
+                  335
+                ],
+                "template": "goryou-dragon",
+                "note": "御灵之境卡片上的名字书法；21:9 实测，卡片随居中面板排布（与上游 16:9 偏移一致）"
+              },
+              "暗白藏主": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  810,
+                  90,
+                  161,
+                  406
+                ],
+                "template": "goryou-fox",
+                "note": "御灵之境卡片上的名字书法；21:9 实测，卡片随居中面板排布（与上游 16:9 偏移一致）"
+              },
+              "暗黑豹": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1255,
+                  120,
+                  157,
+                  345
+                ],
+                "template": "goryou-panther",
+                "note": "御灵之境卡片上的名字书法；21:9 实测，卡片随居中面板排布（与上游 16:9 偏移一致）"
+              },
+              "暗孔雀": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1699,
+                  110,
+                  160,
+                  355
+                ],
+                "template": "goryou-peacock",
+                "note": "御灵之境卡片上的名字书法；21:9 实测，卡片随居中面板排布（与上游 16:9 偏移一致）"
+              }
+            }
           }
         }
       },
@@ -7215,6 +7267,34 @@
       "assetName": "battle-win-drum.79b801ff.png",
       "bytes": 19258,
       "sha256": "79b801ff89d20ce612daed5cc2b5a8d5e5b504933d5411f2a2fe8e065b8cd3b3",
+      "release": "v3"
+    },
+    {
+      "id": "goryou-dragon",
+      "assetName": "goryou-dragon.20eecc82.png",
+      "bytes": 52347,
+      "sha256": "20eecc82093253f8d7968e677d487f325e2ead99be9131ae9a7562e99169b04c",
+      "release": "v3"
+    },
+    {
+      "id": "goryou-fox",
+      "assetName": "goryou-fox.dee868a1.png",
+      "bytes": 67115,
+      "sha256": "dee868a1bd471f76bc7fc71dfa75231d92a6ccbae8efe03848f24f75c6f24094",
+      "release": "v3"
+    },
+    {
+      "id": "goryou-panther",
+      "assetName": "goryou-panther.b9b6d21b.png",
+      "bytes": 50277,
+      "sha256": "b9b6d21be32b04d58cce17722ee0b00148bb36b213f903488d7a416320f38c2d",
+      "release": "v3"
+    },
+    {
+      "id": "goryou-peacock",
+      "assetName": "goryou-peacock.52b7a406.png",
+      "bytes": 51177,
+      "sha256": "52b7a406a67d5d001e3f5103091c910bd72a276c8e65b0ced123aa0f0688ae57",
       "release": "v3"
     }
   ],
