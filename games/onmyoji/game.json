@@ -1104,6 +1104,63 @@
           ]
         },
         {
+          "id": "guild-shrine",
+          "name": "阴阳寮神社",
+          "present": [
+            {
+              "template": "realm-back",
+              "minimumScore": 0.85,
+              "within": [
+                0,
+                0,
+                204,
+                130
+              ],
+              "anchor": "el:ui:左上"
+            }
+          ],
+          "text": [
+            {
+              "text": "功勋商店",
+              "minimumConfidence": 0.8,
+              "within": [
+                124,
+                140,
+                1672,
+                780
+              ],
+              "contains": true,
+              "anchor": "el:ui:中中"
+            },
+            {
+              "text": "集体任务",
+              "minimumConfidence": 0.8,
+              "within": [
+                124,
+                140,
+                1672,
+                780
+              ],
+              "contains": true,
+              "anchor": "el:ui:中中"
+            }
+          ],
+          "absentText": [
+            {
+              "text": "获得奖励",
+              "minimumConfidence": 0.8,
+              "within": [
+                560,
+                150,
+                800,
+                320
+              ],
+              "contains": true,
+              "anchor": "el:ui:中上"
+            }
+          ]
+        },
+        {
           "id": "realm",
           "name": "结界",
           "present": [
@@ -1389,6 +1446,12 @@
           "priority": 10
         },
         {
+          "id": "guild-shrine",
+          "name": "阴阳寮神社",
+          "state": "guild-shrine",
+          "priority": 10
+        },
+        {
           "id": "realm",
           "name": "结界",
           "state": "realm",
@@ -1531,6 +1594,12 @@
           "id": "rt-guild-courtyard",
           "from": "guild",
           "to": "courtyard",
+          "use": "nav-guild-back"
+        },
+        {
+          "id": "rt-shrine-guild",
+          "from": "guild-shrine",
+          "to": "guild",
           "use": "nav-guild-back"
         },
         {
@@ -3283,9 +3352,17 @@
               },
               "红点·中下": {
                 "layer": "bar",
-                "bar": [57, 1741],
+                "bar": [
+                  57,
+                  1741
+                ],
                 "anchor": "中下",
-                "box": [1211, 886, 44, 44],
+                "box": [
+                  1211,
+                  886,
+                  44,
+                  44
+                ],
                 "redDot": true,
                 "note": "庭院底栏是一条左右贴边拉伸的长条，图标在条内等距；21:9 下按比例摊开（S4 实测）"
               },
@@ -5105,9 +5182,17 @@
               },
               "红点": {
                 "layer": "bar",
-                "bar": [57, 1741],
+                "bar": [
+                  57,
+                  1741
+                ],
                 "anchor": "中下",
-                "box": [1043, 886, 44, 44],
+                "box": [
+                  1043,
+                  886,
+                  44,
+                  44
+                ],
                 "redDot": true,
                 "note": "庭院底栏是一条左右贴边拉伸的长条，图标在条内等距；21:9 下按比例摊开（S4 实测）"
               },
