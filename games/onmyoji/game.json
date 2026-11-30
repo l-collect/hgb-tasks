@@ -910,13 +910,13 @@
               "text": "奖励",
               "minimumConfidence": 0.8,
               "within": [
-                1616,
-                240,
-                140,
-                190
+                1770,
+                270,
+                110,
+                150
               ],
               "contains": true,
-              "anchor": "el:ui:右上"
+              "anchor": "el:ui:中中"
             }
           ],
           "absentText": [
@@ -3293,12 +3293,12 @@
               },
               "奖励": {
                 "layer": "ui",
-                "anchor": "右上",
+                "anchor": "中中",
                 "box": [
-                  1616,
-                  240,
-                  140,
-                  190
+                  1770,
+                  270,
+                  110,
+                  150
                 ],
                 "text": "奖励"
               },
