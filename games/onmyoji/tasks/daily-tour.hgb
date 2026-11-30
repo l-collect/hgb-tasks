@@ -28,8 +28,8 @@
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "花合战",
-    "description": "三选一时选哪个",
-    "recommended": "none",
+    "description": "三选一时选哪个（默认选体力：无人值守不停下等人）",
+    "recommended": "stamina",
     "options": [
       {
         "value": "none",
@@ -104,6 +104,16 @@
     "stepId": "guild-missions"
   }
 ]
+
+扩展: {
+  "configMigrations": [
+    {
+      "field": "flowerChoice",
+      "from": "none",
+      "to": "stamina"
+    }
+  ]
+}
 
 === enter: 前往庭院 ===
 [重入] 重跑
