@@ -674,7 +674,7 @@
                 90
               ],
               "contains": true,
-              "anchor": "el:ui:中上"
+              "anchor": "el:ui:中中"
             },
             {
               "text": "刷新",
@@ -686,7 +686,7 @@
                 90
               ],
               "contains": true,
-              "anchor": "el:ui:中下"
+              "anchor": "el:ui:中中"
             }
           ],
           "absentText": [
