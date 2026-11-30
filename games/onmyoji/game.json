@@ -464,7 +464,7 @@
                 320
               ],
               "contains": true,
-              "anchor": "el:ui:中上"
+              "anchor": "el:scene"
             }
           ],
           "absentText": [
@@ -514,7 +514,7 @@
                 110
               ],
               "contains": true,
-              "anchor": "el:ui:中上"
+              "anchor": "el:ui:中中"
             },
             {
               "text": "点击任意位置继续",
@@ -586,7 +586,7 @@
                 110
               ],
               "contains": true,
-              "anchor": "el:ui:中下"
+              "anchor": "el:ui:左下"
             }
           ],
           "absentText": [
@@ -600,7 +600,7 @@
                 70
               ],
               "contains": true,
-              "anchor": "el:ui:中上"
+              "anchor": "el:ui:中中"
             }
           ]
         },
@@ -700,7 +700,7 @@
                 70
               ],
               "contains": true,
-              "anchor": "el:ui:中上"
+              "anchor": "el:ui:中中"
             },
             {
               "text": "获得奖励",
@@ -743,7 +743,7 @@
                 100
               ],
               "contains": true,
-              "anchor": "el:ui:右下"
+              "anchor": "el:ui:中下"
             }
           ],
           "absentText": [
@@ -824,7 +824,7 @@
                 100
               ],
               "contains": true,
-              "anchor": "el:ui:右下"
+              "anchor": "el:ui:中下"
             },
             {
               "text": "每日礼包",
@@ -1099,7 +1099,7 @@
                 100
               ],
               "contains": true,
-              "anchor": "el:ui:中下"
+              "anchor": "el:ui:中中"
             }
           ]
         },
@@ -1127,7 +1127,7 @@
                 320,
                 400
               ],
-              "anchor": "el:ui:中中"
+              "anchor": "el:scene"
             }
           ],
           "absentText": [
@@ -1306,7 +1306,7 @@
                 190
               ],
               "contains": true,
-              "anchor": "el:ui:右下"
+              "anchor": "el:ui:中中"
             },
             {
               "text": "组队",
@@ -1318,7 +1318,7 @@
                 140
               ],
               "contains": true,
-              "anchor": "el:ui:右下"
+              "anchor": "el:ui:中中"
             }
           ]
         }
