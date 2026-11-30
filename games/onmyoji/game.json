@@ -3118,6 +3118,18 @@
                 "template": "battle-win-drum",
                 "minimumScore": 0.9,
                 "note": "胜利结算的红鼓（章节、秘闻都是这面鼓）；失败的灰紫鼓对它约 0.76，低于门槛"
+              },
+              "准备鼓暗": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1560,
+                  720,
+                  360,
+                  320
+                ],
+                "template": "prep-drum-dim",
+                "note": "备战页右下的准备鼓，字是暗红色、OCR 常读不出（21:9 御灵实测）；与“准备”文字互为补充"
               }
             }
           },
@@ -7295,6 +7307,13 @@
       "assetName": "goryou-peacock.52b7a406.png",
       "bytes": 51177,
       "sha256": "52b7a406a67d5d001e3f5103091c910bd72a276c8e65b0ced123aa0f0688ae57",
+      "release": "v3"
+    },
+    {
+      "id": "prep-drum-dim",
+      "assetName": "prep-drum-dim.f0788418.png",
+      "bytes": 14096,
+      "sha256": "f0788418bda35f906a41fdf8492608fb2cc900c92d35d0c8c98ec8f6722fc29e",
       "release": "v3"
     }
   ],
