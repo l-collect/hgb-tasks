@@ -204,6 +204,7 @@
 [片段] switch-soul-preset
 
 === guild-breach: 阴阳寮突破（2×2 网格扫描与翻页） ===
+[重入] 重跑
 [条件] doGuildBreach = true
 [超时] 300000ms
 
