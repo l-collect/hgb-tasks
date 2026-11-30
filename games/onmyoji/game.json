@@ -3623,7 +3623,7 @@
                   800
                 ],
                 "template": "daily-lantern",
-                "minimumScore": 0.8
+                "minimumScore": 0.7
               },
               "lantern-public": {
                 "layer": "ui",
