@@ -1,5 +1,5 @@
 # 从庭院进好友收友情点
-等 庭院
+去 庭院  # 崩溃后从头重跑时可能停在别的页面：导航回庭院而不是原地等
 用 nav-courtyard-friends
 等 好友
 用 friendship-claim-body
