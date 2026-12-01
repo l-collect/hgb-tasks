@@ -291,7 +291,29 @@
             "id": "continue-battle-prompt",
             "text": [
               {
-                "text": "继续战斗",
+                "text": "刚才的战斗",
+                "minimumConfidence": 0.8,
+                "within": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "tap-cancel"
+        },
+        {
+          "id": "buff-reopen-prompt",
+          "name": "询问是否重开被自动关闭的加成",
+          "state": {
+            "id": "buff-reopen-prompt",
+            "text": [
+              {
+                "text": "之前被自动",
                 "minimumConfidence": 0.8,
                 "within": [
                   460,
@@ -2097,10 +2119,10 @@
             "layer": "ui",
             "anchor": "右上",
             "box": [
-              1640,
-              72,
-              120,
-              66
+              1590,
+              40,
+              220,
+              130
             ]
           },
           "地鬼右侧页签": {
@@ -2571,6 +2593,16 @@
               560,
               920,
               420
+            ]
+          },
+          "地鬼挑战区": {
+            "layer": "ui",
+            "anchor": "中中",
+            "box": [
+              1600,
+              750,
+              260,
+              170
             ]
           }
         },
@@ -3249,15 +3281,16 @@
                 "exact": true
               },
               "秘卷书童": {
-                "layer": "ui",
+                "layer": "span",
                 "anchor": "中中",
                 "box": [
-                  940,
-                  340,
-                  340,
-                  120
+                  0,
+                  300,
+                  1920,
+                  240
                 ],
-                "text": "秘卷书童"
+                "text": "秘卷书童",
+                "note": "町中常驻标签；町中随镜头横向滚动（4:3 实测 x≈565–690），横跨整行找"
               },
               "frame-back": {
                 "layer": "ui",
@@ -5721,15 +5754,16 @@
                 "text": "掉落日历"
               },
               "逢魔之时": {
-                "layer": "ui",
+                "layer": "span",
                 "anchor": "中上",
                 "box": [
-                  890,
-                  170,
-                  150,
-                  160
+                  0,
+                  120,
+                  1920,
+                  280
                 ],
-                "text": "逢魔之时"
+                "text": "逢魔之时",
+                "note": "町中顶部一排活动灯笼里的“逢魔之时”；町中是随镜头滚动的 2D 场景，灯笼横向位置不固定（4:3 实测在 x≈520，16:9 在中间），所以横跨整行找"
               },
               "密信": {
                 "layer": "ui",
@@ -7370,37 +7404,37 @@
     },
     {
       "id": "goryou-dragon",
-      "assetName": "goryou-dragon.20eecc82.png",
-      "bytes": 52347,
-      "sha256": "20eecc82093253f8d7968e677d487f325e2ead99be9131ae9a7562e99169b04c",
+      "assetName": "goryou-dragon.cd284558.png",
+      "bytes": 46580,
+      "sha256": "cd28455809ad431019516e8a9ee23673c7b8d13e82c509685511f8f8eb0fe47c",
       "release": "v3"
     },
     {
       "id": "goryou-fox",
-      "assetName": "goryou-fox.dee868a1.png",
-      "bytes": 67115,
-      "sha256": "dee868a1bd471f76bc7fc71dfa75231d92a6ccbae8efe03848f24f75c6f24094",
+      "assetName": "goryou-fox.7aa87ec5.png",
+      "bytes": 59784,
+      "sha256": "7aa87ec56bf0b7755b141f0465f448d2abf08847e470d516a29d1ef44ea8eec3",
       "release": "v3"
     },
     {
       "id": "goryou-panther",
-      "assetName": "goryou-panther.b9b6d21b.png",
-      "bytes": 50277,
-      "sha256": "b9b6d21be32b04d58cce17722ee0b00148bb36b213f903488d7a416320f38c2d",
+      "assetName": "goryou-panther.4bdf885c.png",
+      "bytes": 45212,
+      "sha256": "4bdf885c7ecb4dde1d28911ef655c8c32a05e6dd976e96c9d223f8dae55a740e",
       "release": "v3"
     },
     {
       "id": "goryou-peacock",
-      "assetName": "goryou-peacock.52b7a406.png",
-      "bytes": 51177,
-      "sha256": "52b7a406a67d5d001e3f5103091c910bd72a276c8e65b0ced123aa0f0688ae57",
+      "assetName": "goryou-peacock.6b821288.png",
+      "bytes": 45008,
+      "sha256": "6b821288a230e8c5db352a95d1fdca4305fe4d8b781f5c293600e850b808569c",
       "release": "v3"
     },
     {
       "id": "prep-drum-dim",
-      "assetName": "prep-drum-dim.f0788418.png",
-      "bytes": 14096,
-      "sha256": "f0788418bda35f906a41fdf8492608fb2cc900c92d35d0c8c98ec8f6722fc29e",
+      "assetName": "prep-drum-dim.12411907.png",
+      "bytes": 12669,
+      "sha256": "12411907de39f92bf4740c96820641b3248b82703f49a1dc6e7601522f1bae4a",
       "release": "v3"
     }
   ],
