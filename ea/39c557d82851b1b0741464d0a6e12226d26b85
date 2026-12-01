@@ -1,0 +1,29 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_1a40cc6dca1dfb 310-316
+  s_f4e653c1a95d8d::t_eb4e7a33ff3c04 305-306,2597-2606
+  s_f4e653c1a95d8d::t_28efeefc3ed5b8 3284,3287-3290,3292-3293,5757,5760,5762
+  s_f4e653c1a95d8d::t_5d6eaf926d1107 7407-7409,7414-7416,7421-7423,7428-7430,7435-7437
+  s_f4e653c1a95d8d::t_a00be726312e6c 294
+  s_f4e653c1a95d8d::t_bb1ac055f23277 2122-2125
+  s_f4e653c1a95d8d::t_6694b98bf416b8 295-304,307-309,5761,5763,5765-5766
+games/onmyoji/tasks/daily-activities.hgb
+  s_f4e653c1a95d8d::t_e923c615d179a4 272,293,354
+  s_f4e653c1a95d8d::t_eb4e7a33ff3c04 305-306,308,322-323,325,340-341,343
+  s_f4e653c1a95d8d::t_28efeefc3ed5b8 220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ea39c557d82851b1b0741464d0a6e12226d26b85",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
