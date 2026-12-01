@@ -1,0 +1,21 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_05568f3b1bc87d 2565-2574
+games/onmyoji/tasks/daily-activities.hgb
+  s_f4e653c1a95d8d::t_6ec81a3d32151e 230-231,234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "902da248571743843af2dc36652aec5b49896930",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "unknown"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
