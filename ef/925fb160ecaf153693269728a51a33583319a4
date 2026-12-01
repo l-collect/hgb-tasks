@@ -1,0 +1,27 @@
+games/onmyoji/snippets/duel-enter-mode.hgb
+  s_f4e653c1a95d8d::t_355114d48c0131 1-23
+games/onmyoji/snippets/enter-shrine.hgb
+  s_f4e653c1a95d8d::t_2863d57c0e5561 1-5
+games/onmyoji/tasks/duel.hgb
+  s_f4e653c1a95d8d::t_078a6fd6bf17f5 258,263-266
+games/onmyoji/tasks/game-lifecycle.hgb
+  s_f4e653c1a95d8d::t_72e5284e96d7ef 86-89
+games/onmyoji/tasks/guild-evening.hgb
+  s_f4e653c1a95d8d::t_5ec3e78f06f5b3 188,193-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ef925fb160ecaf153693269728a51a33583319a4",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
