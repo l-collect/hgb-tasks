@@ -4794,8 +4794,11 @@
                 "exact": true
               },
               "realm-food-bubble": {
-                "layer": "ui",
-                "anchor": "中中",
+                "layer": "scene-ui",
+                "pivot": [
+                  1262,
+                  721
+                ],
                 "box": [
                   1140,
                   560,
@@ -5474,15 +5477,16 @@
                 "text": "町中模式设置"
               },
               "庭院·中中": {
-                "layer": "ui",
+                "layer": "span",
                 "anchor": "中中",
                 "box": [
-                  1480,
+                  0,
                   300,
-                  200,
-                  190
+                  1920,
+                  240
                 ],
-                "text": "庭院"
+                "text": "庭院",
+                "note": "町中右侧路牌“庭院”（竖排）；町中随镜头横向滚动（4:3 实测 x≈1085–1115，原中中框 1110 起切掉左半），横跨整行找"
               },
               "探索·中上": {
                 "layer": "scene",
@@ -5528,8 +5532,11 @@
                 "text": "用户协议"
               },
               "affairs-icon": {
-                "layer": "span",
-                "anchor": "中下",
+                "layer": "scene-ui",
+                "pivot": [
+                  1194,
+                  671
+                ],
                 "box": [
                   0,
                   480,
@@ -5539,8 +5546,11 @@
                 "template": "affairs-icon"
               },
               "affairs-icon·中下": {
-                "layer": "span",
-                "anchor": "中下",
+                "layer": "scene-ui",
+                "pivot": [
+                  1194,
+                  671
+                ],
                 "box": [
                   0,
                   480,
