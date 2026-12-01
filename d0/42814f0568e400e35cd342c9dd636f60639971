@@ -1,0 +1,24 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_347b9c25cb241d 1448-1450,1452-1481,1483-1496,1599-1601,1603-1607,1609-1610,1780-1791
+  s_f4e653c1a95d8d::t_684a624617b1c6 1451,1482,1602,1608
+games/onmyoji/tasks/daily-activities.hgb
+  s_f4e653c1a95d8d::t_02b68ab7f3b3ee 394-398
+games/onmyoji/snippets/enter-town.hgb
+  s_f4e653c1a95d8d::t_5bbec988764877 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d042814f0568e400e35cd342c9dd636f60639971",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
