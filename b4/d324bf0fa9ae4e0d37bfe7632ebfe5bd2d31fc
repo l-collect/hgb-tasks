@@ -1,0 +1,23 @@
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_cb8a3af28dd675 429
+  s_f4e653c1a95d8d::t_7a6bc22cb279d8 353
+  s_f4e653c1a95d8d::t_db48ba112b1967 372,426-427,430,435
+games/onmyoji/snippets/explore-enter-hard.hgb
+  s_f4e653c1a95d8d::t_db48ba112b1967 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b4d324bf0fa9ae4e0d37bfe7632ebfe5bd2d31fc",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
