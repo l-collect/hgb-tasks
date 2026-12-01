@@ -361,6 +361,28 @@
               "use": "tap-cancel-dialog"
             }
           ]
+        },
+        {
+          "id": "illustration-obtained",
+          "name": "获得插画",
+          "state": {
+            "id": "illustration-obtained",
+            "text": [
+              {
+                "text": "获得插画",
+                "minimumConfidence": 0.8,
+                "within": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "contains": true,
+                "anchor": "el:ui:中上"
+              }
+            ]
+          },
+          "use": "fb-tap-panel-close"
         }
       ],
       "colors": {
