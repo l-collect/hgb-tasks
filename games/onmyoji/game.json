@@ -1400,6 +1400,51 @@
               "anchor": "el:ui:中中"
             }
           ]
+        },
+        {
+          "id": "area-boss",
+          "name": "地域鬼王",
+          "present": [
+            {
+              "template": "realm-back",
+              "minimumScore": 0.85,
+              "within": [
+                0,
+                0,
+                204,
+                130
+              ],
+              "anchor": "el:ui:左上"
+            }
+          ],
+          "text": [
+            {
+              "text": "筛选",
+              "minimumConfidence": 0.8,
+              "within": [
+                1590,
+                40,
+                220,
+                130
+              ],
+              "contains": true,
+              "anchor": "el:ui:右上"
+            }
+          ],
+          "absentText": [
+            {
+              "text": "获得奖励",
+              "minimumConfidence": 0.8,
+              "within": [
+                560,
+                150,
+                800,
+                320
+              ],
+              "contains": true,
+              "anchor": "el:ui:中上"
+            }
+          ]
         }
       ],
       "pages": [
@@ -1495,6 +1540,12 @@
           "id": "chapter-entry",
           "name": "章节入口",
           "state": "chapter-entry",
+          "priority": 10
+        },
+        {
+          "id": "area-boss",
+          "name": "地域鬼王",
+          "state": "area-boss",
           "priority": 10
         }
       ],
@@ -1659,6 +1710,12 @@
           "from": "chapter-entry",
           "to": "explore",
           "use": "nav-entry-back"
+        },
+        {
+          "id": "rt-areaboss-explore",
+          "from": "area-boss",
+          "to": "explore",
+          "use": "nav-guild-back"
         }
       ],
       "fallbacks": [
@@ -2157,12 +2214,12 @@
           },
           "委派右下按钮": {
             "layer": "ui",
-            "anchor": "右中",
+            "anchor": "右下",
             "box": [
               1376,
               360,
               544,
-              640
+              720
             ]
           },
           "逢魔四次按钮": {
@@ -2592,7 +2649,7 @@
               1000,
               560,
               920,
-              420
+              520
             ]
           },
           "地鬼挑战区": {
