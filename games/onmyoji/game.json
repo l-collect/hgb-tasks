@@ -1445,6 +1445,55 @@
               "anchor": "el:ui:中上"
             }
           ]
+        },
+        {
+          "id": "demon",
+          "name": "逢魔页",
+          "present": [
+            {
+              "template": "realm-back",
+              "minimumScore": 0.85,
+              "within": [
+                0,
+                0,
+                204,
+                130
+              ],
+              "anchor": "el:ui:左上"
+            }
+          ],
+          "text": [
+            {
+              "text": "现世逢魔",
+              "minimumConfidence": 0.8,
+              "within": [
+                1000,
+                560,
+                920,
+                520
+              ],
+              "contains": true,
+              "anchor": "el:ui:右下"
+            }
+          ]
+        },
+        {
+          "id": "town",
+          "name": "町中页",
+          "text": [
+            {
+              "text": "秘卷书童",
+              "minimumConfidence": 0.8,
+              "within": [
+                0,
+                300,
+                1920,
+                240
+              ],
+              "contains": true,
+              "anchor": "el:span:中中"
+            }
+          ]
         }
       ],
       "pages": [
@@ -1546,6 +1595,18 @@
           "id": "area-boss",
           "name": "地域鬼王",
           "state": "area-boss",
+          "priority": 10
+        },
+        {
+          "id": "demon",
+          "name": "逢魔页",
+          "state": "demon",
+          "priority": 10
+        },
+        {
+          "id": "town",
+          "name": "町中页",
+          "state": "town",
           "priority": 10
         }
       ],
@@ -1716,6 +1777,18 @@
           "from": "area-boss",
           "to": "explore",
           "use": "nav-guild-back"
+        },
+        {
+          "id": "rt-demon-town",
+          "from": "demon",
+          "to": "town",
+          "use": "nav-guild-back"
+        },
+        {
+          "id": "rt-town-courtyard",
+          "from": "town",
+          "to": "courtyard",
+          "use": "fb-tap-town-back"
         }
       ],
       "fallbacks": [
