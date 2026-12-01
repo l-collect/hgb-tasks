@@ -1,0 +1,21 @@
+games/onmyoji/snippets/buff-off.hgb
+  s_f4e653c1a95d8d::t_ef00494addbfb3 20
+games/onmyoji/snippets/buff-on.hgb
+  s_f4e653c1a95d8d::t_ef00494addbfb3 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c3ad8b960935e3ee3d20097a9dceac8fa4d10439",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "unknown"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
