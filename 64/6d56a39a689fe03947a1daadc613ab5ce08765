@@ -1,0 +1,22 @@
+games/onmyoji/snippets/battle-auto-loop.hgb
+  s_f4e653c1a95d8d::t_0aacf11743d302 13-15
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_0aacf11743d302 2759-2767
+  s_f4e653c1a95d8d::t_046d0d288425f5 2768
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "646d56a39a689fe03947a1daadc613ab5ce08765",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
