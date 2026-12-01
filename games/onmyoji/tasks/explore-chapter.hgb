@@ -346,6 +346,7 @@
 [片段] switch-soul-preset
 
 === buff-on: 在庭院打开设定的加成 ===
+[重入] 重跑
 [片段] buff-on
 
 === enter-explore: 前往探索大地图 ===
@@ -500,5 +501,6 @@
 [片段] go-courtyard
 
 === buff-off: 回庭院关掉本次打开的加成 ===
+[重入] 重跑
 [条件] buffOffAfter = true
 [片段] buff-off
