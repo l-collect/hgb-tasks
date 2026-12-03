@@ -1,0 +1,29 @@
+games/onmyoji/snippets/phase-battle.hgb
+  s_f4e653c1a95d8d::t_04b5d5ccbea45f 31-38
+games/onmyoji/tasks/duel.hgb
+  s_f4e653c1a95d8d::t_7bc13cd9a9d621 308,364
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_d620843ec17634 380
+games/onmyoji/tasks/soul-farming.hgb
+  s_f4e653c1a95d8d::t_32832cd5e67dfa 280
+games/onmyoji/tasks/spirit-realm.hgb
+  s_f4e653c1a95d8d::t_32d046a6f3e15b 283
+games/onmyoji/tasks/team-farming.hgb
+  s_f4e653c1a95d8d::t_d48f12133823e2 513
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cd680fbb67867dec29ec9fee026fcd40fc10cc10",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
