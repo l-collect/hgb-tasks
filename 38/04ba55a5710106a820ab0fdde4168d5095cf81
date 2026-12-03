@@ -1,0 +1,51 @@
+games/onmyoji/snippets/enter-duel.hgb
+  s_f4e653c1a95d8d::t_9540eadd0962c0 6,8
+games/onmyoji/snippets/enter-town.hgb
+  s_f4e653c1a95d8d::t_9db17c3eac2578 9,12
+games/onmyoji/snippets/exit-subpage-courtyard.hgb
+  s_f4e653c1a95d8d::t_60ac022f3c14ab 13
+games/onmyoji/snippets/exit-to-login.hgb
+  s_f4e653c1a95d8d::t_1a77a62c27eef8 13
+games/onmyoji/snippets/flower-claim.hgb
+  s_f4e653c1a95d8d::t_8fda5add5e01eb 2
+games/onmyoji/snippets/nav-login-enter.hgb
+  s_f4e653c1a95d8d::t_fccabd8d1a1331 11,14,17
+games/onmyoji/snippets/switch-soul-preset.hgb
+  s_f4e653c1a95d8d::t_127151879a50ff 128,130
+games/onmyoji/snippets/wq-explore.hgb
+  s_f4e653c1a95d8d::t_17a21e59606e90 7
+games/onmyoji/tasks/daily-activities.hgb
+  s_f4e653c1a95d8d::t_6076a601a6596d 256,282,362
+games/onmyoji/tasks/daily-tour.hgb
+  s_f4e653c1a95d8d::t_e1137810f57632 164,166,191
+games/onmyoji/tasks/duel.hgb
+  s_f4e653c1a95d8d::t_5bf37f5379f43f 312,332,351
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_48ba7938ab9b92 482
+games/onmyoji/tasks/game-lifecycle.hgb
+  s_f4e653c1a95d8d::t_378cb7813f829c 92,94
+games/onmyoji/tasks/shikigami-foster.hgb
+  s_f4e653c1a95d8d::t_9cb05189dc2572 398
+games/onmyoji/tasks/version-event.hgb
+  s_f4e653c1a95d8d::t_33332f66133ba2 238,249,251
+games/onmyoji/tasks/weekly-challenges.hgb
+  s_f4e653c1a95d8d::t_e0476379bc521c 281,285
+games/onmyoji/tasks/weekly-routine.hgb
+  s_f4e653c1a95d8d::t_19da0384591008 72,76,78,91,96,98,103,105,120,124,126,143,145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3804ba55a5710106a820ab0fdde4168d5095cf81",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
