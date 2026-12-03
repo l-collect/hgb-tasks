@@ -1,0 +1,27 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_1f5c5dec68daa0 2132,2869-2872,2874-2875,2925,3512,6160-6163,6165-6167,6171,6173-6176,6178-6180,6184,6186-6189,6191-6193,8037-8042
+games/onmyoji/snippets/battle-auto-loop.hgb
+  s_f4e653c1a95d8d::t_f3175b869528a6 31,43
+games/onmyoji/snippets/phase-battle.hgb
+  s_f4e653c1a95d8d::t_d43ae450c95b6b 21
+games/onmyoji/snippets/wq-challenge.hgb
+  s_f4e653c1a95d8d::t_b53ec1a3f36ebe 9
+games/onmyoji/tasks/wanted-quests.hgb
+  s_f4e653c1a95d8d::t_c9cad441922e40 26,29,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2e65b760d8247385291dbbfec297841e3abb7743",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "unknown"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
