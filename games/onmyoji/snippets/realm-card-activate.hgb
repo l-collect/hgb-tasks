@@ -2,27 +2,27 @@
 # 从这里起不关面板、不点取消或卸下（会吞卡）；灯笼认不出就整步停下
 分情况
   both 设置.publicSpots = both
-    如果 没 未分页.lantern-public 最多 8秒
+    如果 没 未分页.lantern-public
       点 未分页.自动邀请 偏 -729,90
-    如果 没 未分页.lantern-public·中下 最多 8秒
+    如果 没 未分页.lantern-public·中下
       点 未分页.自动邀请 偏 -506,90
     等 未分页.lantern-public 且 未分页.lantern-public·中下
   first 设置.publicSpots = first
-    如果 没 未分页.lantern-public 最多 8秒
+    如果 没 未分页.lantern-public
       点 未分页.自动邀请 偏 -729,90
-    如果 未分页.lantern-public·中下 最多 8秒
+    如果 未分页.lantern-public·中下
       点 未分页.自动邀请 偏 -506,90
     等 未分页.lantern-public 且 未分页.lantern-private
   second 设置.publicSpots = second
-    如果 未分页.lantern-public 最多 8秒
+    如果 未分页.lantern-public
       点 未分页.自动邀请 偏 -729,90
-    如果 没 未分页.lantern-public·中下 最多 8秒
+    如果 没 未分页.lantern-public·中下
       点 未分页.自动邀请 偏 -506,90
     等 未分页.lantern-private·中下 且 未分页.lantern-public·中下
   none 设置.publicSpots = none
-    如果 未分页.lantern-public 最多 8秒
+    如果 未分页.lantern-public
       点 未分页.自动邀请 偏 -729,90
-    如果 未分页.lantern-public·中下 最多 8秒
+    如果 未分页.lantern-public·中下
       点 未分页.自动邀请 偏 -506,90
     等 未分页.lantern-private·中下 且 未分页.lantern-private
 点 未分页.自动邀请 偏 -24,78 大小 50,50  # 激活
