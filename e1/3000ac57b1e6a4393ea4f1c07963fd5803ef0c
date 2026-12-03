@@ -1,0 +1,23 @@
+games/onmyoji/game.json
+  s_f59ed05a9f77a5::t_f6285254fcbbe9 6886-6899,8055
+games/onmyoji/snippets/team-lobby.hgb
+  s_f59ed05a9f77a5::t_4109e7441cb794 1-5
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f59ed05a9f77a5::t_d8cf7d17ae584f 292,301,305-346,486,488-530,532-533,535-568,572,574-616,618-619,621-654
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e13000ac57b1e6a4393ea4f1c07963fd5803ef0c",
+  "prompts": {},
+  "sessions": {
+    "s_f59ed05a9f77a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54869432-1ae5-45d9-90a1-c98a101651ee",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
