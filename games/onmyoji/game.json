@@ -2766,6 +2766,16 @@
               1920,
               120
             ]
+          },
+          "麒麟名": {
+            "layer": "ui",
+            "anchor": "右上",
+            "box": [
+              1320,
+              110,
+              430,
+              190
+            ]
           }
         },
         "pages": {
@@ -6996,6 +7006,66 @@
                 "note": "领完委派奖励弹出的“顺利达成”结算层里的小标题（标题本身是书法字读不出；21:9 实测 x≈1241,y≈614）；点它关闭结算层"
               }
             }
+          },
+          "觉醒之塔": {
+            "elements": {
+              "火麒麟牌": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  326,
+                  102,
+                  220,
+                  220
+                ],
+                "template": "kirin-fire",
+                "minimumScore": 0.85,
+                "danger": "none",
+                "note": "觉醒之塔牌子上的书法字：四块牌子整组居中、等比缩放。模板取自 4:3 存图放大"
+              },
+              "风麒麟牌": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  778,
+                  89,
+                  220,
+                  220
+                ],
+                "template": "kirin-wind",
+                "minimumScore": 0.85,
+                "danger": "none",
+                "note": "觉醒之塔牌子上的书法字：四块牌子整组居中、等比缩放。模板取自 4:3 存图放大"
+              },
+              "水麒麟牌": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1242,
+                  95,
+                  220,
+                  220
+                ],
+                "template": "kirin-water",
+                "minimumScore": 0.85,
+                "danger": "none",
+                "note": "觉醒之塔牌子上的书法字：四块牌子整组居中、等比缩放。模板取自 4:3 存图放大"
+              },
+              "雷麒麟牌": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1682,
+                  86,
+                  220,
+                  220
+                ],
+                "template": "kirin-thunder",
+                "minimumScore": 0.85,
+                "danger": "none",
+                "note": "觉醒之塔牌子上的书法字：四块牌子整组居中、等比缩放。模板取自 4:3 存图放大"
+              }
+            }
           }
         }
       },
@@ -7586,6 +7656,30 @@
       "assetName": "prep-drum-dim.12411907.png",
       "bytes": 12669,
       "sha256": "12411907de39f92bf4740c96820641b3248b82703f49a1dc6e7601522f1bae4a"
+    },
+    {
+      "id": "kirin-fire",
+      "assetName": "kirin-fire.5c9e513b.png",
+      "bytes": 20742,
+      "sha256": "5c9e513bb38e2197feed7de32ff1ce274c70c78c6b88ec0b7f720b3a3c342030"
+    },
+    {
+      "id": "kirin-wind",
+      "assetName": "kirin-wind.9720707f.png",
+      "bytes": 23764,
+      "sha256": "9720707f2e9076d945308d753934ad4769a64db85c5877ceb6b439d173e9e4d2"
+    },
+    {
+      "id": "kirin-water",
+      "assetName": "kirin-water.710ac454.png",
+      "bytes": 18723,
+      "sha256": "710ac45459048d7b412ecbf589dac22d56976167c507ffcec3ff739d0b3b30d5"
+    },
+    {
+      "id": "kirin-thunder",
+      "assetName": "kirin-thunder.44bfef3a.png",
+      "bytes": 18760,
+      "sha256": "44bfef3a6ccbf98646a5936b92eb70fd2a3d3c62d477317ee265312fd3448cbd"
     }
   ],
   "taskOrder": [
