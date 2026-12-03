@@ -309,6 +309,62 @@
     "stepId": "farm"
   },
   {
+    "id": "evoLayer",
+    "label": "觉醒层数",
+    "widget": "SINGLE_CHOICE",
+    "required": true,
+    "section": "组队副本与建房",
+    "description": "只对火、风、水、雷麒麟生效",
+    "recommended": "10",
+    "options": [
+      {
+        "value": "current",
+        "label": "不换层"
+      },
+      {
+        "value": "1",
+        "label": "壹层"
+      },
+      {
+        "value": "2",
+        "label": "贰层"
+      },
+      {
+        "value": "3",
+        "label": "叁层"
+      },
+      {
+        "value": "4",
+        "label": "肆层"
+      },
+      {
+        "value": "5",
+        "label": "伍层"
+      },
+      {
+        "value": "6",
+        "label": "陆层"
+      },
+      {
+        "value": "7",
+        "label": "柒层"
+      },
+      {
+        "value": "8",
+        "label": "捌层"
+      },
+      {
+        "value": "9",
+        "label": "玖层"
+      },
+      {
+        "value": "10",
+        "label": "拾层"
+      }
+    ],
+    "stepId": "farm"
+  },
+  {
     "id": "inviteSource",
     "label": "邀请来源",
     "widget": "SINGLE_CHOICE",
