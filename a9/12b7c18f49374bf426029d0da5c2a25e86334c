@@ -1,0 +1,21 @@
+.github/workflows/ci.yml
+  s_75c1698e4ed8c2::t_2fdf3cf3935a84 126-130,162
+games/onmyoji/game.json
+  s_75c1698e4ed8c2::t_f78e6c6bc12a09 7420,7426,7432,7438,7444,7450,7456,7462,7468,7474,7480,7486,7492,7498,7504,7510,7516,7522,7528,7534,7540,7546,7552,7558,7564,7570,7576,7582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a912b7c18f49374bf426029d0da5c2a25e86334c",
+  "prompts": {},
+  "sessions": {
+    "s_75c1698e4ed8c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "deeba1b2-1cf7-4393-9fbc-f56993a97797",
+        "model": "unknown"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
