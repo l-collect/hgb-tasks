@@ -1,0 +1,19 @@
+games/onmyoji/tasks/soul-farming.hgb
+  s_f4e653c1a95d8d::t_1be8f0391cdef4 211-238,261-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3fd90112592c665d8482de33025fd35b2fbe16a0",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
