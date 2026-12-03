@@ -64,12 +64,21 @@ jobs:
           print(f"✓ 静态校验通过：{len(task_files)} 个任务脚本，{len(snippet_files)} 个公共片段，{verified_tpl} 张模板 PNG SHA-256 一致")
           PY
 
+      - name: Set up JDK 17
+        if: env.ENGINE_TOKEN != ''
+        env:
+          ENGINE_TOKEN: ${{ secrets.HGB_ENGINE_TOKEN }}
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
       - name: Run full engine compiler check (when HGB_ENGINE_TOKEN is configured)
         if: env.ENGINE_TOKEN != ''
         env:
           ENGINE_TOKEN: ${{ secrets.HGB_ENGINE_TOKEN }}
         run: |
-          git clone --depth 1 "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
+          git clone --depth 1 --recurse-submodules --shallow-submodules "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
           ./engine/gradlew -p engine :core:engine:taskRepo --args="check "$GITHUB_WORKSPACE/tasks""
 
   release:
@@ -121,7 +130,7 @@ jobs:
             exit 0
           fi
 
-          git clone --depth 1 "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
+          git clone --depth 1 --recurse-submodules --shallow-submodules "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
 
           # The oldest App that runs this version: the last `min-app: x.y.z` line of the tag's message. No default, as a
           # wrong one hands scripts to Apps that cannot run them.
