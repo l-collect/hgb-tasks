@@ -1,0 +1,21 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_464ec6a4255e34 6875-6891
+games/onmyoji/tasks/spirit-realm.hgb
+  s_f4e653c1a95d8d::t_2c7c243ab01075 259,265,288,291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d1efe26019638bf716d5a4c2d282f15bef967def",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "unknown"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
