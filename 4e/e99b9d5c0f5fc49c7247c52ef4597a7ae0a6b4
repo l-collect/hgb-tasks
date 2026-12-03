@@ -1,0 +1,19 @@
+games/onmyoji/tasks/guild-evening.hgb
+  s_f4e653c1a95d8d::t_d5226891b164dc 199,242-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4ee99b9d5c0f5fc49c7247c52ef4597a7ae0a6b4",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
