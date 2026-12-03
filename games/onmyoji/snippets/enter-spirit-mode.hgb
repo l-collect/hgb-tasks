@@ -18,10 +18,6 @@
     去 探索地图
     点 探索地图.契灵图标
     等 "契灵之境"@左上标题 最多 8秒
-  bondlingCatch 设置.mode = "bondlingCatch"
-    去 探索地图
-    点 探索地图.契灵图标
-    等 "契灵之境"@左上标题 最多 8秒
   heroDrill 设置.mode = "heroDrill"
     去 探索地图
     点 探索地图.英杰图标
