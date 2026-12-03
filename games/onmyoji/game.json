@@ -5135,18 +5135,17 @@
                 "text": "星级"
               },
               "经验怪": {
-                "layer": "ui",
-                "anchor": "中中",
+                "layer": "scene",
                 "box": [
                   0,
-                  160,
+                  460,
                   1920,
-                  720
+                  460
                 ],
                 "template": "explore-exp-up",
-                "minimumScore": 0.65,
+                "minimumScore": 0.52,
                 "pick": "left",
-                "note": "怪物脚下 EXP UP 卷轴的“EX”字样（只取卷轴上半，被怪挡住一半也认得出：半遮约 0.78，场景里别处 ≤0.55）；首领身上也可能带"
+                "note": "怪物脚下的 EXP UP 卷轴：大小随远近在 0.65～1.25 倍之间，分四档模板；属于场景层（4:3 不缩小）。三种比例存图里 0.48 以上都是真的，误认最高 0.46"
               },
               "自动挑战-开": {
                 "layer": "ui",
@@ -5165,22 +5164,24 @@
                   "tolerance": 30
                 }
               },
-              "自动轮换-开": {
+              "自动轮换-关": {
                 "layer": "ui",
                 "anchor": "左下",
                 "box": [
-                  185,
-                  995,
-                  11,
-                  11
+                  176,
+                  986,
+                  22,
+                  43
                 ],
                 "color": {
                   "points": [
-                    "0,0#404DA9",
-                    "10,10#3A47A9"
+                    "0,21#303848",
+                    "21,0#303848",
+                    "21,42#303848"
                   ],
-                  "tolerance": 30
-                }
+                  "tolerance": 60
+                },
+                "note": "开着时图标会转、颜色跳动，认不稳；关着时三点都暗。三种比例 273 张存图全部判对"
               },
               "困难": {
                 "layer": "ui",
@@ -7727,9 +7728,27 @@
     },
     {
       "id": "explore-exp-up",
-      "assetName": "explore-exp-up.44834742.png",
-      "bytes": 1832,
-      "sha256": "44834742b8c09e441ce9fcb7d2aa926669dd27ce5c8d26f8f426b517aa7236e2"
+      "assetName": "explore-exp-up.9c5ebeae.png",
+      "bytes": 16965,
+      "sha256": "9c5ebeae299ba38b02d12a84104b0306cd0272987084840c73ce6ae38ff2ae04"
+    },
+    {
+      "id": "explore-exp-up@2",
+      "assetName": "explore-exp-up--2.186d5aad.png",
+      "bytes": 9593,
+      "sha256": "186d5aad12e6fa49f1dcd8f378cf438607d907260470cbc49c696009ac11c4e4"
+    },
+    {
+      "id": "explore-exp-up@3",
+      "assetName": "explore-exp-up--3.7eb773a2.png",
+      "bytes": 13097,
+      "sha256": "7eb773a22439072766344521cf18e21ad66b0f10388fafc2733cc930b689e032"
+    },
+    {
+      "id": "explore-exp-up@4",
+      "assetName": "explore-exp-up--4.e58bdf8b.png",
+      "bytes": 23945,
+      "sha256": "e58bdf8bafe44648a2e0af6c8e5882fa07b857c2b72712e4fe4cd894831fccc0"
     },
     {
       "id": "buff-lantern",
