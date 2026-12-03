@@ -1,0 +1,21 @@
+games/onmyoji/game.json
+  s_f59ed05a9f77a5::t_d5be5616e017e0 7315-7333,8077-8078
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f59ed05a9f77a5::t_381081ec209610 523-524,609-610
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a3be17d9f271b4d9ca91002c9403831aa0f622ee",
+  "prompts": {},
+  "sessions": {
+    "s_f59ed05a9f77a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54869432-1ae5-45d9-90a1-c98a101651ee",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
