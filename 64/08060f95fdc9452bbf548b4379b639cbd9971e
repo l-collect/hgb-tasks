@@ -1,0 +1,25 @@
+games/onmyoji/tasks/shikigami-foster.hgb
+  s_f4e653c1a95d8d::t_fc3a20bdfb8513 381-383
+games/onmyoji/tasks/daily-activities.hgb
+  s_f4e653c1a95d8d::t_b29135cda74818 416,421
+games/onmyoji/tasks/duel.hgb
+  s_f4e653c1a95d8d::t_5d8b6b348f27c5 267
+games/onmyoji/tasks/explore-chapter.hgb
+  s_f4e653c1a95d8d::t_60797f495b6b9e 405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6408060f95fdc9452bbf548b4379b639cbd9971e",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
