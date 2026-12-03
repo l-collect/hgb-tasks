@@ -7417,197 +7417,169 @@
       "id": "panel-close",
       "assetName": "panel-close.61fb2d4c.png",
       "bytes": 7778,
-      "sha256": "61fb2d4cb08b7572b67da86e38bdd2c959892689d900c262eb9babff215080a3",
-      "release": "v3"
+      "sha256": "61fb2d4cb08b7572b67da86e38bdd2c959892689d900c262eb9babff215080a3"
     },
     {
       "id": "pet-menu",
       "assetName": "pet-menu.48aa5054.png",
       "bytes": 10667,
-      "sha256": "48aa505471186af2bf49696481e75725517fc98bf3bbbaa28e653d3c4769cf91",
-      "release": "v3"
+      "sha256": "48aa505471186af2bf49696481e75725517fc98bf3bbbaa28e653d3c4769cf91"
     },
     {
       "id": "pet-back",
       "assetName": "pet-back.c2d70bf1.png",
       "bytes": 6608,
-      "sha256": "c2d70bf16fff968c116ffb46e37e46bae959ddb0ec6d80c4f99cb2de63ffb25b",
-      "release": "v3"
+      "sha256": "c2d70bf16fff968c116ffb46e37e46bae959ddb0ec6d80c4f99cb2de63ffb25b"
     },
     {
       "id": "prep-back",
       "assetName": "prep-back.ef0d3fad.png",
       "bytes": 2441,
-      "sha256": "ef0d3fadd00a0725d9dbddda3603204e68f67957a276e4e1d4b855603f286d5a",
-      "release": "v3"
+      "sha256": "ef0d3fadd00a0725d9dbddda3603204e68f67957a276e4e1d4b855603f286d5a"
     },
     {
       "id": "close-x",
       "assetName": "close-x.58de581f.png",
       "bytes": 5154,
-      "sha256": "58de581fb043022db08e48d0e029c8afcf766865d6de6f673d060027d7db6a8a",
-      "release": "v3"
+      "sha256": "58de581fb043022db08e48d0e029c8afcf766865d6de6f673d060027d7db6a8a"
     },
     {
       "id": "areaboss-challenge",
       "assetName": "areaboss-challenge.51fc608a.png",
       "bytes": 19888,
-      "sha256": "51fc608a5bd415e80e68bd67ac35b9cbe6e10d33848653fac3abc62a12c6a250",
-      "release": "v3"
+      "sha256": "51fc608a5bd415e80e68bd67ac35b9cbe6e10d33848653fac3abc62a12c6a250"
     },
     {
       "id": "explore-exp-up",
       "assetName": "explore-exp-up.44834742.png",
       "bytes": 1832,
-      "sha256": "44834742b8c09e441ce9fcb7d2aa926669dd27ce5c8d26f8f426b517aa7236e2",
-      "release": "v3"
+      "sha256": "44834742b8c09e441ce9fcb7d2aa926669dd27ce5c8d26f8f426b517aa7236e2"
     },
     {
       "id": "buff-lantern",
       "assetName": "buff-lantern.5862ee15.png",
       "bytes": 12484,
-      "sha256": "5862ee1509f2b24a3871ff2f6ce25936a9be10270dc02849f0435262e1b1d5d8",
-      "release": "v3"
+      "sha256": "5862ee1509f2b24a3871ff2f6ce25936a9be10270dc02849f0435262e1b1d5d8"
     },
     {
       "id": "battle-sword",
       "assetName": "battle-sword.269acce8.png",
       "bytes": 18097,
-      "sha256": "269acce8a19fb25f87c416df6e76ec17123c6f1a62042475c9966b7430149f55",
-      "release": "v3"
+      "sha256": "269acce8a19fb25f87c416df6e76ec17123c6f1a62042475c9966b7430149f55"
     },
     {
       "id": "buff-lantern-court",
       "assetName": "buff-lantern-court.2d212a80.png",
       "bytes": 11528,
-      "sha256": "2d212a805d69d33761f5a2e65a1abcea4b17adbd01c1a7e4c52b36c49ee39f9e",
-      "release": "v3"
+      "sha256": "2d212a805d69d33761f5a2e65a1abcea4b17adbd01c1a7e4c52b36c49ee39f9e"
     },
     {
       "id": "bar-awaken",
       "assetName": "bar-awaken.7baf1d23.png",
       "bytes": 13815,
-      "sha256": "7baf1d23bd004373ca500279e5a95f0362dc2b6b14c49238e689e3a18169b83e",
-      "release": "v3"
+      "sha256": "7baf1d23bd004373ca500279e5a95f0362dc2b6b14c49238e689e3a18169b83e"
     },
     {
       "id": "bar-soul",
       "assetName": "bar-soul.492e96a9.png",
       "bytes": 13698,
-      "sha256": "492e96a9ab6a9b3873afd2ebccd43399eaff083e5a53e275f5d0090995d2f77c",
-      "release": "v3"
+      "sha256": "492e96a9ab6a9b3873afd2ebccd43399eaff083e5a53e275f5d0090995d2f77c"
     },
     {
       "id": "bar-breach",
       "assetName": "bar-breach.8a61a22c.png",
       "bytes": 14738,
-      "sha256": "8a61a22cae0cc92e9f440e225f165853c448038e9d32967c7c36f6b3ebab0dd2",
-      "release": "v3"
+      "sha256": "8a61a22cae0cc92e9f440e225f165853c448038e9d32967c7c36f6b3ebab0dd2"
     },
     {
       "id": "bar-goryou",
       "assetName": "bar-goryou.1ba7dbff.png",
       "bytes": 14413,
-      "sha256": "1ba7dbff24dddfb140d0949c2d896c48ce6758b2fd98383c35713799a64057f5",
-      "release": "v3"
+      "sha256": "1ba7dbff24dddfb140d0949c2d896c48ce6758b2fd98383c35713799a64057f5"
     },
     {
       "id": "bar-delegation",
       "assetName": "bar-delegation.bf4b1678.png",
       "bytes": 13321,
-      "sha256": "bf4b167809a545fd52ee46d61c121416975f3c9353e7eca4cdcf2964db0915d3",
-      "release": "v3"
+      "sha256": "bf4b167809a545fd52ee46d61c121416975f3c9353e7eca4cdcf2964db0915d3"
     },
     {
       "id": "bar-secret",
       "assetName": "bar-secret.21f9f828.png",
       "bytes": 15038,
-      "sha256": "21f9f828b459083bc0ff88e461fbe2822b7e386e4b8d068a7e7a248bb99c412f",
-      "release": "v3"
+      "sha256": "21f9f828b459083bc0ff88e461fbe2822b7e386e4b8d068a7e7a248bb99c412f"
     },
     {
       "id": "bar-areaboss",
       "assetName": "bar-areaboss.05f092dd.png",
       "bytes": 13695,
-      "sha256": "05f092dd72f1cf017af4afae1dfebe4715954e9928d03690d07b790ece0a8d78",
-      "release": "v3"
+      "sha256": "05f092dd72f1cf017af4afae1dfebe4715954e9928d03690d07b790ece0a8d78"
     },
     {
       "id": "bar-youkai",
       "assetName": "bar-youkai.740957e8.png",
       "bytes": 14277,
-      "sha256": "740957e899484bff801d3be2e7877c3b904f4dc529025e57416d282ba0ac2e87",
-      "release": "v3"
+      "sha256": "740957e899484bff801d3be2e7877c3b904f4dc529025e57416d282ba0ac2e87"
     },
     {
       "id": "bar-heroic",
       "assetName": "bar-heroic.e6b5bb3d.png",
       "bytes": 13689,
-      "sha256": "e6b5bb3d1f52d4d97c335ee9f79730e7051b59f3f2db67096075810eb0326f13",
-      "release": "v3"
+      "sha256": "e6b5bb3d1f52d4d97c335ee9f79730e7051b59f3f2db67096075810eb0326f13"
     },
     {
       "id": "bar-sixrealms",
       "assetName": "bar-sixrealms.1b6567ee.png",
       "bytes": 14562,
-      "sha256": "1b6567ee57e4f922e10a262fd160fe92ab5c8b6c0a4c3e23d12ecbaff72f6b44",
-      "release": "v3"
+      "sha256": "1b6567ee57e4f922e10a262fd160fe92ab5c8b6c0a4c3e23d12ecbaff72f6b44"
     },
     {
       "id": "bar-spirit",
       "assetName": "bar-spirit.b0cc8307.png",
       "bytes": 14654,
-      "sha256": "b0cc830739fdfeb3077ba2585a86f12cb695fe1551c8edc2ca49e44d7099a489",
-      "release": "v3"
+      "sha256": "b0cc830739fdfeb3077ba2585a86f12cb695fe1551c8edc2ca49e44d7099a489"
     },
     {
       "id": "battle-loss-drum",
       "assetName": "battle-loss-drum.06f5b0b0.png",
       "bytes": 32215,
-      "sha256": "06f5b0b0dd316ae5fb2e16930ef10ec2aa6df08014b4afad2609294f7a72c0b1",
-      "release": "v3"
+      "sha256": "06f5b0b0dd316ae5fb2e16930ef10ec2aa6df08014b4afad2609294f7a72c0b1"
     },
     {
       "id": "battle-win-drum",
       "assetName": "battle-win-drum.79b801ff.png",
       "bytes": 19258,
-      "sha256": "79b801ff89d20ce612daed5cc2b5a8d5e5b504933d5411f2a2fe8e065b8cd3b3",
-      "release": "v3"
+      "sha256": "79b801ff89d20ce612daed5cc2b5a8d5e5b504933d5411f2a2fe8e065b8cd3b3"
     },
     {
       "id": "goryou-dragon",
       "assetName": "goryou-dragon.cd284558.png",
       "bytes": 46580,
-      "sha256": "cd28455809ad431019516e8a9ee23673c7b8d13e82c509685511f8f8eb0fe47c",
-      "release": "v3"
+      "sha256": "cd28455809ad431019516e8a9ee23673c7b8d13e82c509685511f8f8eb0fe47c"
     },
     {
       "id": "goryou-fox",
       "assetName": "goryou-fox.7aa87ec5.png",
       "bytes": 59784,
-      "sha256": "7aa87ec56bf0b7755b141f0465f448d2abf08847e470d516a29d1ef44ea8eec3",
-      "release": "v3"
+      "sha256": "7aa87ec56bf0b7755b141f0465f448d2abf08847e470d516a29d1ef44ea8eec3"
     },
     {
       "id": "goryou-panther",
       "assetName": "goryou-panther.4bdf885c.png",
       "bytes": 45212,
-      "sha256": "4bdf885c7ecb4dde1d28911ef655c8c32a05e6dd976e96c9d223f8dae55a740e",
-      "release": "v3"
+      "sha256": "4bdf885c7ecb4dde1d28911ef655c8c32a05e6dd976e96c9d223f8dae55a740e"
     },
     {
       "id": "goryou-peacock",
       "assetName": "goryou-peacock.6b821288.png",
       "bytes": 45008,
-      "sha256": "6b821288a230e8c5db352a95d1fdca4305fe4d8b781f5c293600e850b808569c",
-      "release": "v3"
+      "sha256": "6b821288a230e8c5db352a95d1fdca4305fe4d8b781f5c293600e850b808569c"
     },
     {
       "id": "prep-drum-dim",
       "assetName": "prep-drum-dim.12411907.png",
       "bytes": 12669,
-      "sha256": "12411907de39f92bf4740c96820641b3248b82703f49a1dc6e7601522f1bae4a",
-      "release": "v3"
+      "sha256": "12411907de39f92bf4740c96820641b3248b82703f49a1dc6e7601522f1bae4a"
     }
   ],
   "taskOrder": [

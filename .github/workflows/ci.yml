@@ -123,6 +123,11 @@ jobs:
 
           git clone --depth 1 "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
 
+          # The oldest App that runs this version: the last `min-app: x.y.z` line of the tag's message. No default, as a
+          # wrong one hands scripts to Apps that cannot run them.
+          MIN_APP="$(git -C tasks for-each-ref --format='%(contents)' "refs/tags/$TAG" | sed -nE 's/^[[:space:]]*min-app:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+)[[:space:]]*$/\1/p' | tail -n 1)"
+          [ -n "$MIN_APP" ] || { echo "::error::标签说明里要有一行 min-app: x.y.z"; exit 1; }
+
           NOTES="$(git -C tasks for-each-ref --format='%(contents:subject)%0a%0a%(contents:body)' "refs/tags/$TAG" | sed '/^[[:space:]]*min-app:/d')"
           NOTES="$(printf '%s' "$NOTES" | python3 -c 'import sys; print(sys.stdin.read().strip())')"
           if [ -z "$NOTES" ]; then
@@ -154,5 +159,5 @@ jobs:
           PY
 
           BODY_FILE="$RUNNER_TEMP/release-body.md"
-          printf '%s\n\nmin-app: 0.4.0\n' "$NOTES" > "$BODY_FILE"
+          printf '%s\n\nmin-app: %s\n' "$NOTES" "$MIN_APP" > "$BODY_FILE"
           gh release create "$TAG" "$OUT_DIR"/*             --repo "${GITHUB_REPOSITORY}"             --title "$TAG"             --notes-file "$BODY_FILE"
