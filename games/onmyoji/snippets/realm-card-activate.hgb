@@ -1,5 +1,8 @@
 # 卡已放进槽里：按设置把两个灯笼翻成公开或私有，核对后激活
 # 从这里起不关面板、不点取消或卸下（会吞卡）；灯笼认不出就整步停下
+# 卡刚放进槽里灯笼可能还没出来：先等两个灯笼都认得出（不管公开还是私有），再判断要不要翻，否则“没 公开”会过早成立、翻反
+等 未分页.lantern-public 或 未分页.lantern-private 最多 8秒
+等 未分页.lantern-public·中下 或 未分页.lantern-private·中下 最多 8秒
 分情况
   both 设置.publicSpots = both
     如果 没 未分页.lantern-public
