@@ -51,9 +51,11 @@ jobs:
           models = {m for vp in data.get("visionProfiles", []) for m in vp.get("models", {}).values()}
           verified_tpl = 0
           for r in data.get("resources", []):
-              if r["id"] in models or r.get("release"):
+              if r["id"] in models:
                   continue
               png = templates_dir / r["assetName"]
+              if r.get("release") and not png.is_file():
+                  continue  # kept only in that release
               assert png.is_file(), f"Missing template file: {png}"
               sha = hashlib.sha256(png.read_bytes()).hexdigest()
               assert sha == r["sha256"], f"SHA-256 mismatch for {png.name}: expected {r['sha256']}, got {sha}"
@@ -131,8 +133,7 @@ jobs:
           OUT_DIR="$RUNNER_TEMP/release-assets"
           NOTES_FILE="$RUNNER_TEMP/changelog.txt"
           mkdir -p "$OUT_DIR"
-          printf '%s
-' "$NOTES" > "$NOTES_FILE"
+          printf '%s\n' "$NOTES" > "$NOTES_FILE"
 
           ./engine/gradlew -p engine :core:engine:taskRepo             --args="pack "$GITHUB_WORKSPACE/tasks" "$OUT_DIR/task-bundle.json" "$TAG" --changelog-file "$NOTES_FILE""
 
@@ -153,8 +154,5 @@ jobs:
           PY
 
           BODY_FILE="$RUNNER_TEMP/release-body.md"
-          printf "%s
-
-min-app: 0.4.0
-" "$NOTES" > "$BODY_FILE"
+          printf '%s\n\nmin-app: 0.4.0\n' "$NOTES" > "$BODY_FILE"
           gh release create "$TAG" "$OUT_DIR"/*             --repo "${GITHUB_REPOSITORY}"             --title "$TAG"             --notes-file "$BODY_FILE"
