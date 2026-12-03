@@ -7267,6 +7267,24 @@
                 "note": "选中的那层底下有红色笔刷"
               }
             }
+          },
+          "斗技大厅": {
+            "elements": {
+              "战按钮": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1556,
+                  780,
+                  364,
+                  260
+                ],
+                "template": "duel-start",
+                "minimumScore": 0.75,
+                "danger": "none",
+                "note": "大厅右下的“战”。段位保护用掉后罩子会碎，裂纹让字认不出，所以认图。三种比例 6606 张存图：大厅 ≥0.87，别处 ≤0.35；未开放时是“练”，没有存图"
+              }
+            }
           }
         }
       },
@@ -7899,6 +7917,12 @@
       "assetName": "kirin-thunder.44bfef3a.png",
       "bytes": 18760,
       "sha256": "44bfef3a6ccbf98646a5936b92eb70fd2a3d3c62d477317ee265312fd3448cbd"
+    },
+    {
+      "id": "duel-start",
+      "assetName": "duel-start.fe16844f.png",
+      "bytes": 41646,
+      "sha256": "fe16844f7670a5b2c60c6c87a0e65ae4b70225ae5d0ea2627bcfb4c083689715"
     }
   ],
   "taskOrder": [
