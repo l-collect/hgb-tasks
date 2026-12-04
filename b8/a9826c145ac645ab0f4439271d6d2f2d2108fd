@@ -1,0 +1,22 @@
+games/onmyoji/game.json
+  s_f4e653c1a95d8d::t_f93e404e196cc3 4125-4128
+  s_f4e653c1a95d8d::t_bf9f359a202147 6445-6469,8068-8073
+games/onmyoji/tasks/wanted-quests.hgb
+  s_f4e653c1a95d8d::t_a5c559e141504a 14-16,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b8a9826c145ac645ab0f4439271d6d2f2d2108fd",
+  "prompts": {},
+  "sessions": {
+    "s_f4e653c1a95d8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82253771-cf5e-4e52-96f3-6dcb365082ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Class Liu <1659488338@qq.com>"
+    }
+  }
+}
