@@ -130,6 +130,29 @@
           "use": "tap-cancel"
         },
         {
+          "id": "game-notice",
+          "name": "游戏公告",
+          "state": {
+            "id": "game-notice",
+            "text": [
+              {
+                "text": "游戏公告",
+                "minimumConfidence": 0.8,
+                "within": [
+                  100,
+                  40,
+                  400,
+                  140
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "maximum": 3,
+          "use": "close-game-notice"
+        },
+        {
           "id": "new-shikigami",
           "name": "新式神展示",
           "state": {
@@ -3444,6 +3467,17 @@
                 ],
                 "template": "prep-drum-dim",
                 "note": "备战页右下的准备鼓，字是暗红色、OCR 常读不出（21:9 御灵实测）；与“准备”文字互为补充"
+              },
+              "游戏公告": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  100,
+                  40,
+                  400,
+                  140
+                ],
+                "text": "游戏公告"
               }
             }
           },
@@ -8089,6 +8123,7 @@
     "tap-confirm-word",
     "tap-cancel-dialog",
     "close-new-shikigami",
+    "close-game-notice",
     "daily-gift-step",
     "flower-step",
     "oneclick-step",
