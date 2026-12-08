@@ -136,6 +136,10 @@ jobs:
 
           git clone --depth 1 --branch "$ENGINE_REF" --recurse-submodules --shallow-submodules "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
 
+          # actions/checkout fetches the tagged commit into refs/tags/$TAG again, which turns an annotated tag into a
+          # lightweight one: its message (min-app, notes) is gone. Fetch the tag object itself back.
+          git -C tasks fetch --force --no-tags origin "+refs/tags/${TAG}:refs/tags/${TAG}"
+
           # The oldest App that runs this version: the last `min-app: x.y.z` line of the tag's message. No default, as a
           # wrong one hands scripts to Apps that cannot run them.
           MIN_APP="$(git -C tasks for-each-ref --format='%(contents)' "refs/tags/$TAG" | sed -nE 's/^[[:space:]]*min-app:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+)[[:space:]]*$/\1/p' | tail -n 1)"
