@@ -301,6 +301,28 @@
               "use": "tap-cancel-dialog"
             }
           ]
+        },
+        {
+          "id": "illustration-obtained",
+          "name": "获得插画",
+          "state": {
+            "id": "illustration-obtained",
+            "text": [
+              {
+                "text": "获得插画",
+                "minimumConfidence": 0.8,
+                "within": [
+                  880,
+                  30,
+                  640,
+                  150
+                ],
+                "contains": true
+              }
+            ]
+          },
+          "maximum": 3,
+          "use": "close-illustration"
         }
       ],
       "colors": {
@@ -2360,6 +2382,7 @@
     "tap-cancel-dialog",
     "close-new-shikigami",
     "close-game-notice",
+    "close-illustration",
     "daily-gift-step",
     "flower-step",
     "oneclick-step",

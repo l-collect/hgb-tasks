@@ -5,10 +5,14 @@ on:
     branches: [main]
     tags: ["v*"]
   pull_request:
-    branches: [main]
 
 permissions:
   contents: read
+
+# This line (v2.2.x) is in the old script format that only the engine of App 0.7.5 reads; master's engine reads
+# format 3. Check and pack with the engine the phones run.
+env:
+  ENGINE_REF: v0.7.5
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -51,9 +55,11 @@ jobs:
           models = {m for vp in data.get("visionProfiles", []) for m in vp.get("models", {}).values()}
           verified_tpl = 0
           for r in data.get("resources", []):
-              if r["id"] in models or r.get("release"):
+              if r["id"] in models:
                   continue
               png = templates_dir / r["assetName"]
+              if r.get("release") and not png.is_file():
+                  continue  # kept only in that release
               assert png.is_file(), f"Missing template file: {png}"
               sha = hashlib.sha256(png.read_bytes()).hexdigest()
               assert sha == r["sha256"], f"SHA-256 mismatch for {png.name}: expected {r['sha256']}, got {sha}"
@@ -62,12 +68,21 @@ jobs:
           print(f"✓ 静态校验通过：{len(task_files)} 个任务脚本，{len(snippet_files)} 个公共片段，{verified_tpl} 张模板 PNG SHA-256 一致")
           PY
 
+      - name: Set up JDK 17
+        if: env.ENGINE_TOKEN != ''
+        env:
+          ENGINE_TOKEN: ${{ secrets.HGB_ENGINE_TOKEN }}
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
       - name: Run full engine compiler check (when HGB_ENGINE_TOKEN is configured)
         if: env.ENGINE_TOKEN != ''
         env:
           ENGINE_TOKEN: ${{ secrets.HGB_ENGINE_TOKEN }}
         run: |
-          git clone --depth 1 "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
+          git clone --depth 1 --branch "$ENGINE_REF" --recurse-submodules --shallow-submodules "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
           ./engine/gradlew -p engine :core:engine:taskRepo --args="check "$GITHUB_WORKSPACE/tasks""
 
   release:
@@ -119,7 +134,12 @@ jobs:
             exit 0
           fi
 
-          git clone --depth 1 "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
+          git clone --depth 1 --branch "$ENGINE_REF" --recurse-submodules --shallow-submodules "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
+
+          # The oldest App that runs this version: the last `min-app: x.y.z` line of the tag's message. No default, as a
+          # wrong one hands scripts to Apps that cannot run them.
+          MIN_APP="$(git -C tasks for-each-ref --format='%(contents)' "refs/tags/$TAG" | sed -nE 's/^[[:space:]]*min-app:[[:space:]]*([0-9]+\.[0-9]+\.[0-9]+)[[:space:]]*$/\1/p' | tail -n 1)"
+          [ -n "$MIN_APP" ] || { echo "::error::标签说明里要有一行 min-app: x.y.z"; exit 1; }
 
           NOTES="$(git -C tasks for-each-ref --format='%(contents:subject)%0a%0a%(contents:body)' "refs/tags/$TAG" | sed '/^[[:space:]]*min-app:/d')"
           NOTES="$(printf '%s' "$NOTES" | python3 -c 'import sys; print(sys.stdin.read().strip())')"
@@ -131,8 +151,7 @@ jobs:
           OUT_DIR="$RUNNER_TEMP/release-assets"
           NOTES_FILE="$RUNNER_TEMP/changelog.txt"
           mkdir -p "$OUT_DIR"
-          printf '%s
-' "$NOTES" > "$NOTES_FILE"
+          printf '%s\n' "$NOTES" > "$NOTES_FILE"
 
           ./engine/gradlew -p engine :core:engine:taskRepo             --args="pack "$GITHUB_WORKSPACE/tasks" "$OUT_DIR/task-bundle.json" "$TAG" --changelog-file "$NOTES_FILE""
 
@@ -153,8 +172,5 @@ jobs:
           PY
 
           BODY_FILE="$RUNNER_TEMP/release-body.md"
-          printf "%s
-
-min-app: 0.4.0
-" "$NOTES" > "$BODY_FILE"
+          printf '%s\n\nmin-app: %s\n' "$NOTES" "$MIN_APP" > "$BODY_FILE"
           gh release create "$TAG" "$OUT_DIR"/*             --repo "${GITHUB_REPOSITORY}"             --title "$TAG"             --notes-file "$BODY_FILE"
