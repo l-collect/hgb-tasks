@@ -48,6 +48,28 @@
           "after": "restartStep"
         },
         {
+          "id": "account-elsewhere",
+          "name": "账号在其他设备登录",
+          "state": {
+            "id": "account-elsewhere",
+            "text": [
+              {
+                "text": "其他设备登录",
+                "minimumConfidence": 0.8,
+                "within": [
+                  560,
+                  420,
+                  800,
+                  140
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "close-account-elsewhere"
+        },
+        {
           "id": "bounty-invite",
           "name": "悬赏邀请",
           "state": {
@@ -8143,6 +8165,7 @@
     "tap-confirm-word",
     "tap-cancel-dialog",
     "close-new-shikigami",
+    "close-account-elsewhere",
     "close-game-notice",
     "daily-gift-step",
     "flower-step",
