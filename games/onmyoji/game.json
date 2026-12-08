@@ -123,6 +123,28 @@
           "use": "tap-cancel"
         },
         {
+          "id": "game-notice",
+          "name": "游戏公告",
+          "state": {
+            "id": "game-notice",
+            "text": [
+              {
+                "text": "游戏公告",
+                "minimumConfidence": 0.8,
+                "within": [
+                  340,
+                  40,
+                  400,
+                  140
+                ],
+                "contains": true
+              }
+            ]
+          },
+          "maximum": 3,
+          "use": "close-game-notice"
+        },
+        {
           "id": "new-shikigami",
           "name": "新式神展示",
           "state": {
@@ -2337,6 +2359,7 @@
     "tap-confirm-word",
     "tap-cancel-dialog",
     "close-new-shikigami",
+    "close-game-notice",
     "daily-gift-step",
     "flower-step",
     "oneclick-step",
