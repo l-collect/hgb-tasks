@@ -3949,6 +3949,19 @@
                 "template": "scroll-icon",
                 "minimumScore": 0.9
               },
+              "scroll-icon-试用": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1676,
+                  880,
+                  220,
+                  200
+                ],
+                "template": "scroll-icon-trial",
+                "minimumScore": 0.8,
+                "note": "庭院皮肤试用期间，右下角收起的菜单卷轴换成皮肤自己的图标（带「试用中」字样），原 scroll-icon 只认到 0.4。此模板在收起的试用皮肤庭院上 0.96～1，展开后 0.24，其他存图不超过 0.38"
+              },
               "封印": {
                 "layer": "ui",
                 "anchor": "中中",
@@ -8195,6 +8208,12 @@
       "assetName": "bounty-feng.499b35f3.png",
       "bytes": 5479,
       "sha256": "499b35f300f8d961c5407f8bc5c2a7d48f1a80e199f6be5e77240e3d041f4f05"
+    },
+    {
+      "id": "scroll-icon-trial",
+      "assetName": "scroll-icon-trial.72c80045.png",
+      "bytes": 17037,
+      "sha256": "72c80045ff12dbf9a2046083dec0a25e09cb0636c47d90fdbd1ba9ae5b274c6a"
     }
   ],
   "taskOrder": [
