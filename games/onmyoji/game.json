@@ -305,7 +305,7 @@
         },
         {
           "id": "engine-update-optional",
-          "name": "引擎可选更新提示",
+          "name": "引擎更新提示",
           "state": {
             "id": "engine-update-optional",
             "text": [
@@ -323,7 +323,7 @@
               }
             ]
           },
-          "use": "tap-defer-update"
+          "use": "tap-engine-update-download"
         },
         {
           "id": "buff-idle-off",
