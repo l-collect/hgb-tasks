@@ -1961,6 +1961,16 @@
           "id": "fb-page-back",
           "name": "左上角通用返回",
           "use": "fb-tap-page-back"
+        },
+        {
+          "id": "fb-know",
+          "name": "点「知道了」关闭提示",
+          "use": "fb-tap-know"
+        },
+        {
+          "id": "fb-close-x-wide",
+          "name": "关闭右上区域任意红叉",
+          "use": "fb-tap-close-x-wide"
         }
       ],
       "ui": {
@@ -3573,6 +3583,34 @@
                   140
                 ],
                 "text": "游戏公告"
+              },
+              "知道了": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  300,
+                  1000,
+                  600
+                ],
+                "text": "知道了",
+                "danger": "none",
+                "note": "通用兜底：各类提示框的「知道了/我知道了」，只关提示"
+              },
+              "面板关闭·宽": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  960,
+                  0,
+                  960,
+                  600
+                ],
+                "template": "close-x",
+                "minimumScore": 0.88,
+                "pick": "top",
+                "danger": "none",
+                "note": "通用兜底：右上四分之一任意位置的红叉（面板关闭只看最右上角一块）"
               }
             }
           },
