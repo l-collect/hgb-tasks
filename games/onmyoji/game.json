@@ -326,6 +326,29 @@
           "use": "tap-engine-update-download"
         },
         {
+          "id": "engine-update-ready",
+          "name": "引擎更新已下好",
+          "state": {
+            "id": "engine-update-ready",
+            "text": [
+              {
+                "text": "准备好了新版本",
+                "minimumConfidence": 0.8,
+                "within": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "tap-update-now",
+          "after": "restartGame"
+        },
+        {
           "id": "buff-idle-off",
           "name": "加成闲置自动关闭提示",
           "state": {
