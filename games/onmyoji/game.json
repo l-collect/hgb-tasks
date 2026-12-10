@@ -91,6 +91,20 @@
                 "contains": true,
                 "anchor": "el:ui:中中"
               }
+            ],
+            "absentText": [
+              {
+                "text": "已断开游戏服务器",
+                "minimumConfidence": 0.8,
+                "within": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
             ]
           },
           "maximum": 3,
