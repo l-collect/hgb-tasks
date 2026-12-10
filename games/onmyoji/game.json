@@ -67,7 +67,11 @@
               }
             ]
           },
-          "use": "close-account-elsewhere"
+          "use": "close-account-elsewhere",
+          "atStart": {
+            "use": "close-account-elsewhere-at-start",
+            "after": "restartStep"
+          }
         },
         {
           "id": "bounty-invite",
