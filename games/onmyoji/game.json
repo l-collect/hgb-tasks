@@ -449,6 +449,28 @@
             ]
           },
           "use": "close-lot-paper"
+        },
+        {
+          "id": "enable-now-prompt",
+          "name": "是否立即启用（领到的插画/装扮）",
+          "state": {
+            "id": "enable-now-prompt",
+            "text": [
+              {
+                "text": "是否立即启用",
+                "minimumConfidence": 0.8,
+                "within": [
+                  560,
+                  400,
+                  800,
+                  140
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "close-enable-prompt"
         }
       ],
       "colors": {
