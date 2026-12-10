@@ -428,6 +428,27 @@
             ]
           },
           "use": "fb-tap-panel-close"
+        },
+        {
+          "id": "lot-paper",
+          "name": "签文",
+          "state": {
+            "id": "lot-paper",
+            "text": [
+              {
+                "text": "累计奖励",
+                "minimumConfidence": 0.8,
+                "within": [
+                  680,
+                  730,
+                  200,
+                  70
+                ],
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "close-lot-paper"
         }
       ],
       "colors": {
