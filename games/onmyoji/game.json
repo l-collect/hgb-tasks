@@ -305,7 +305,7 @@
         },
         {
           "id": "engine-update-optional",
-          "name": "引擎可选更新提示",
+          "name": "引擎更新提示",
           "state": {
             "id": "engine-update-optional",
             "text": [
@@ -323,7 +323,30 @@
               }
             ]
           },
-          "use": "tap-defer-update"
+          "use": "tap-engine-update-download"
+        },
+        {
+          "id": "engine-update-ready",
+          "name": "引擎更新已下好",
+          "state": {
+            "id": "engine-update-ready",
+            "text": [
+              {
+                "text": "准备好了新版本",
+                "minimumConfidence": 0.8,
+                "within": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "use": "tap-update-now",
+          "after": "restartGame"
         },
         {
           "id": "buff-idle-off",
