@@ -468,7 +468,7 @@
               }
             ]
           },
-          "use": "fb-tap-panel-close"
+          "use": "close-illustration"
         },
         {
           "id": "lot-paper",
@@ -4201,6 +4201,18 @@
                   140
                 ],
                 "text": "跳过"
+              },
+              "获得插画标题": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "获得插画",
+                "note": "获得插画页顶部标题，和干扰页 illustration-obtained 的判定同框"
               },
               "scroll-icon·右下": {
                 "layer": "ui",
@@ -8559,6 +8571,7 @@
     "close-new-shikigami",
     "close-account-elsewhere",
     "close-game-notice",
+    "close-illustration",
     "daily-gift-step",
     "flower-step",
     "oneclick-step",
