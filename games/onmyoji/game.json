@@ -2025,6 +2025,11 @@
       ],
       "fallbacks": [
         {
+          "id": "fb-skip",
+          "name": "点右上角「跳过」",
+          "use": "fb-tap-skip"
+        },
+        {
           "id": "fb-idle",
           "name": "退出庭院闲置",
           "use": "fb-tap-idle"
