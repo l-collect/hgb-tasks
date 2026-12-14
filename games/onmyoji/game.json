@@ -471,6 +471,52 @@
           "use": "close-illustration"
         },
         {
+          "id": "card-pack-open",
+          "name": "开启万华牌（开卡包动画）",
+          "state": {
+            "id": "card-pack-open",
+            "text": [
+              {
+                "text": "开启万华牌",
+                "minimumConfidence": 0.8,
+                "within": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "contains": true,
+                "anchor": "el:ui:中上"
+              }
+            ]
+          },
+          "maximum": 8,
+          "use": "close-card-pack"
+        },
+        {
+          "id": "card-pack-result",
+          "name": "获得万华牌（开卡包结果页）",
+          "state": {
+            "id": "card-pack-result",
+            "text": [
+              {
+                "text": "获得万华牌",
+                "minimumConfidence": 0.8,
+                "within": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "contains": true,
+                "anchor": "el:ui:中上"
+              }
+            ]
+          },
+          "maximum": 3,
+          "use": "fb-tap-close-x-wide"
+        },
+        {
           "id": "delegation-complete",
           "name": "式神委派完成领奖面板",
           "state": {
@@ -3218,6 +3264,17 @@
                 "text": "取消",
                 "exact": true
               },
+              "开启万华牌": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "开启万华牌"
+              },
               "获得插画": {
                 "layer": "ui",
                 "anchor": "中上",
@@ -3835,11 +3892,12 @@
               "idle-back": {
                 "layer": "ui",
                 "anchor": "左上",
+                "note": "庭院收起界面后左上角的返回箭头；S21（20:9）实测中心约 (200,80)，旧框 24..184 只框到一半，放宽到 0..400",
                 "box": [
-                  24,
-                  20,
-                  160,
-                  130
+                  0,
+                  0,
+                  400,
+                  180
                 ],
                 "template": "idle-back"
               },
@@ -8606,6 +8664,7 @@
     "close-account-elsewhere",
     "close-game-notice",
     "close-illustration",
+    "close-card-pack",
     "close-delegation-complete",
     "daily-gift-step",
     "flower-step",
