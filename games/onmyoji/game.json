@@ -3705,6 +3705,19 @@
                 "minimumScore": 0.9,
                 "note": "胜利结算的红鼓（章节、秘闻都是这面鼓）；失败的灰紫鼓对它约 0.76，低于门槛"
               },
+              "福袋": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  830,
+                  705,
+                  240,
+                  240
+                ],
+                "template": "fudai",
+                "minimumScore": 0.85,
+                "note": "胜利后紧接着出现的福袋页上的“福”字，停到点继续为止；只在胜利后出现。S21 12-10 全部 1669 帧：27 次胜利结算都 ≥0.93，其他帧 ≤0.64，失败帧约 0.40"
+              },
               "准备鼓暗": {
                 "layer": "ui",
                 "anchor": "右下",
@@ -8635,6 +8648,12 @@
       "assetName": "soul-ring.e4e01646.png",
       "bytes": 14599,
       "sha256": "e4e01646ff1017e78851d22db6d1b2ca1ed804db00c8974e00dcbc2408610eba"
+    },
+    {
+      "id": "fudai",
+      "assetName": "fudai.a5a18598.png",
+      "bytes": 14267,
+      "sha256": "a5a18598cd2e437caad0a48615766aed9d4e6bc042f315fff9e39f0d63f82580"
     }
   ],
   "taskOrder": [
