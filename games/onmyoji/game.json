@@ -494,6 +494,29 @@
           "use": "close-card-pack"
         },
         {
+          "id": "card-pack-result",
+          "name": "获得万华牌（开卡包结果页）",
+          "state": {
+            "id": "card-pack-result",
+            "text": [
+              {
+                "text": "获得万华牌",
+                "minimumConfidence": 0.8,
+                "within": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "contains": true,
+                "anchor": "el:ui:中上"
+              }
+            ]
+          },
+          "maximum": 3,
+          "use": "fb-tap-close-x-wide"
+        },
+        {
           "id": "delegation-complete",
           "name": "式神委派完成领奖面板",
           "state": {
