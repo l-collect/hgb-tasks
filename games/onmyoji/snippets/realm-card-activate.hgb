@@ -1,45 +1,55 @@
 # 卡已放进槽里：按设置把两个灯笼翻成公开或私有，核对后激活
-# 从这里起不关面板、不点取消或卸下（会吞卡）；灯笼认不出就整步停下
+# 从这里起不关面板、不点取消或卸下（会吞卡）；认不出灯笼时不翻、直接激活（见下）
 # 卡刚放进槽里灯笼可能还没出来：先等两个灯笼都认得出（不管公开还是私有），再判断要不要翻，否则“没 公开”会过早成立、翻反
-等 未分页.lantern-public 或 未分页.lantern-private 最多 8秒
-等 未分页.lantern-public·中下 或 未分页.lantern-private·中下 最多 8秒
-分情况
-  both 设置.publicSpots = both
-    如果 没 未分页.lantern-public
-      点 未分页.自动邀请 偏 -729,90
-    如果 没 未分页.lantern-public·中下
-      点 未分页.自动邀请 偏 -506,90
-    等 未分页.lantern-public 且 未分页.lantern-public·中下
-  first 设置.publicSpots = first
-    如果 没 未分页.lantern-public
-      点 未分页.自动邀请 偏 -729,90
-    如果 未分页.lantern-public·中下
-      点 未分页.自动邀请 偏 -506,90
-    等 未分页.lantern-public 且 未分页.lantern-private
-  second 设置.publicSpots = second
-    如果 未分页.lantern-public
-      点 未分页.自动邀请 偏 -729,90
-    如果 没 未分页.lantern-public·中下
-      点 未分页.自动邀请 偏 -506,90
-    等 未分页.lantern-private·中下 且 未分页.lantern-public·中下
-  none 设置.publicSpots = none
-    如果 未分页.lantern-public
-      点 未分页.自动邀请 偏 -729,90
-    如果 未分页.lantern-public·中下
-      点 未分页.自动邀请 偏 -506,90
-    等 未分页.lantern-private·中下 且 未分页.lantern-private
-点 未分页.自动邀请 偏 -24,78 大小 50,50  # 激活
-分情况
-  要确认 未分页.是否将寄养
-    点 公共.确定·中中3
-  已激活 未分页.卸下
-等 未分页.卸下
-分情况
-  both 设置.publicSpots = both
-    结果 "放了结界卡，两个位置都公开"
-  first 设置.publicSpots = first
-    结果 "放了结界卡，只公开位置一"
-  second 设置.publicSpots = second
-    结果 "放了结界卡，只公开位置二"
-  none 设置.publicSpots = none
-    结果 "放了结界卡，两个位置都不公开"
+# 12-14 S21：卡进槽后面板上没有两个灯笼了，槽下只写「结界寄养」「4星以下结界卡默认公开寄养」；原来在这里等灯笼会整步失败、重启游戏（卡被退回）
+# 认得出灯笼才按设置翻；认不出就不翻，按游戏默认的公开设置直接激活
+如果 未分页.lantern-public 或 未分页.lantern-private 最多 8秒
+  等 未分页.lantern-public·中下 或 未分页.lantern-private·中下 最多 8秒
+  分情况
+    both 设置.publicSpots = both
+      如果 没 未分页.lantern-public
+        点 未分页.自动邀请 偏 -729,90
+      如果 没 未分页.lantern-public·中下
+        点 未分页.自动邀请 偏 -506,90
+      等 未分页.lantern-public 且 未分页.lantern-public·中下
+    first 设置.publicSpots = first
+      如果 没 未分页.lantern-public
+        点 未分页.自动邀请 偏 -729,90
+      如果 未分页.lantern-public·中下
+        点 未分页.自动邀请 偏 -506,90
+      等 未分页.lantern-public 且 未分页.lantern-private
+    second 设置.publicSpots = second
+      如果 未分页.lantern-public
+        点 未分页.自动邀请 偏 -729,90
+      如果 没 未分页.lantern-public·中下
+        点 未分页.自动邀请 偏 -506,90
+      等 未分页.lantern-private·中下 且 未分页.lantern-public·中下
+    none 设置.publicSpots = none
+      如果 未分页.lantern-public
+        点 未分页.自动邀请 偏 -729,90
+      如果 未分页.lantern-public·中下
+        点 未分页.自动邀请 偏 -506,90
+      等 未分页.lantern-private·中下 且 未分页.lantern-private
+  点 未分页.自动邀请 偏 -24,78 大小 50,50  # 激活
+  分情况
+    要确认 未分页.是否将寄养
+      点 公共.确定·中中3
+    已激活 未分页.卸下
+  等 未分页.卸下
+  分情况
+    both 设置.publicSpots = both
+      结果 "放了结界卡，两个位置都公开"
+    first 设置.publicSpots = first
+      结果 "放了结界卡，只公开位置一"
+    second 设置.publicSpots = second
+      结果 "放了结界卡，只公开位置二"
+    none 设置.publicSpots = none
+      结果 "放了结界卡，两个位置都不公开"
+否则
+  点 未分页.自动邀请 偏 -24,78 大小 50,50  # 激活
+  分情况
+    要确认 未分页.是否将寄养
+      点 公共.确定·中中3
+    已激活 未分页.卸下
+  等 未分页.卸下
+  结果 "放了结界卡（新版面板没有灯笼，公开位置按游戏默认：4星以下公开）"
