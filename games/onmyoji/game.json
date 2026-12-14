@@ -468,7 +468,42 @@
               }
             ]
           },
-          "use": "fb-tap-panel-close"
+          "use": "close-illustration"
+        },
+        {
+          "id": "delegation-complete",
+          "name": "式神委派完成领奖面板",
+          "state": {
+            "id": "delegation-complete",
+            "text": [
+              {
+                "text": "完成任务",
+                "minimumConfidence": 0.8,
+                "within": [
+                  1480,
+                  390,
+                  380,
+                  210
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              },
+              {
+                "text": "我可以获得的回报",
+                "minimumConfidence": 0.7,
+                "within": [
+                  360,
+                  380,
+                  460,
+                  110
+                ],
+                "contains": true,
+                "anchor": "el:ui:中中"
+              }
+            ]
+          },
+          "maximum": 3,
+          "use": "close-delegation-complete"
         },
         {
           "id": "lot-paper",
@@ -3182,6 +3217,17 @@
                 ],
                 "text": "取消",
                 "exact": true
+              },
+              "获得插画": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "获得插画"
               },
               "点击空白处关闭": {
                 "layer": "ui",
@@ -8559,6 +8605,8 @@
     "close-new-shikigami",
     "close-account-elsewhere",
     "close-game-notice",
+    "close-illustration",
+    "close-delegation-complete",
     "daily-gift-step",
     "flower-step",
     "oneclick-step",
