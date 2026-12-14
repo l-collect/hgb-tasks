@@ -471,6 +471,29 @@
           "use": "close-illustration"
         },
         {
+          "id": "card-pack-open",
+          "name": "开启万华牌（开卡包动画）",
+          "state": {
+            "id": "card-pack-open",
+            "text": [
+              {
+                "text": "开启万华牌",
+                "minimumConfidence": 0.8,
+                "within": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "contains": true,
+                "anchor": "el:ui:中上"
+              }
+            ]
+          },
+          "maximum": 8,
+          "use": "close-card-pack"
+        },
+        {
           "id": "delegation-complete",
           "name": "式神委派完成领奖面板",
           "state": {
@@ -3217,6 +3240,17 @@
                 ],
                 "text": "取消",
                 "exact": true
+              },
+              "开启万华牌": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "开启万华牌"
               },
               "获得插画": {
                 "layer": "ui",
@@ -8606,6 +8640,7 @@
     "close-account-elsewhere",
     "close-game-notice",
     "close-illustration",
+    "close-card-pack",
     "close-delegation-complete",
     "daily-gift-step",
     "flower-step",
