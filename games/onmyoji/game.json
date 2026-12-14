@@ -488,6 +488,20 @@
                 "contains": true,
                 "anchor": "el:ui:中上"
               }
+            ],
+            "absentText": [
+              {
+                "text": "获得万华牌",
+                "minimumConfidence": 0.8,
+                "within": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "contains": true,
+                "anchor": "el:ui:中上"
+              }
             ]
           },
           "maximum": 8,
