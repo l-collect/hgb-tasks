@@ -7375,28 +7375,18 @@
                 ],
                 "text": "战斗"
               },
-              "补给面板标题": {
-                "layer": "ui",
-                "anchor": "中中",
-                "note": "本期：进活动自动弹的七日补给面板大标题「归席补给」（S21 约 (700,380)）；首页底部同名按钮在 y≈1000，框不到",
-                "box": [
-                  160,
-                  300,
-                  600,
-                  160
-                ],
-                "text": "补给"
-              },
               "补给面板关闭": {
                 "layer": "ui",
                 "anchor": "中中",
-                "note": "本期：七日补给面板右上的粉色叉（S21 约 (1880,210)），不是通用 close-x，只在认到补给面板标题后点",
+                "note": "进活动自动弹的七日补给面板（本期「归席补给」）右上的粉色叉，不是通用 close-x。S21 实测在 (1883,208)，本模板在补给面板上 0.97，活动首页最高 0.55",
                 "box": [
-                  1590,
-                  160,
-                  100,
-                  100
-                ]
+                  1500,
+                  80,
+                  320,
+                  280
+                ],
+                "template": "event-supply-close",
+                "minimumScore": 0.8
               },
               "门票剩余0次": {
                 "layer": "ui",
@@ -8390,6 +8380,12 @@
       "assetName": "fudai.a5a18598.png",
       "bytes": 14267,
       "sha256": "a5a18598cd2e437caad0a48615766aed9d4e6bc042f315fff9e39f0d63f82580"
+    },
+    {
+      "id": "event-supply-close",
+      "assetName": "event-supply-close.64ff0e47.png",
+      "bytes": 5452,
+      "sha256": "64ff0e472c258b187dde6551d163c42b0f5adcce81921f2d24691ad8734bbde9"
     }
   ],
   "taskOrder": [
