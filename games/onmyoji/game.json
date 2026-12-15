@@ -28,16 +28,16 @@
           "id": "lost-connection",
           "name": "断线重连",
           "state": "断线提示",
-          "use": "tap-confirm",
+          "use": "点·确定",
           "after": "restartStep"
         },
         {
           "id": "account-elsewhere",
           "name": "账号在其他设备登录",
           "state": "异地登录提示",
-          "use": "close-account-elsewhere",
+          "use": "关·异地登录",
           "atStart": {
-            "use": "close-account-elsewhere-at-start",
+            "use": "关·开头异地登录",
             "after": "restartStep"
           }
         },
@@ -50,12 +50,12 @@
             {
               "id": "reject",
               "name": "拒绝",
-              "use": "tap-reject"
+              "use": "点·拒绝"
             },
             {
               "id": "accept",
               "name": "接受",
-              "use": "bounty-accept"
+              "use": "接受悬赏邀请"
             }
           ]
         },
@@ -63,77 +63,77 @@
           "id": "pack-download",
           "name": "扩展包下载",
           "state": "扩展包下载提示",
-          "use": "tap-cancel"
+          "use": "点·取消"
         },
         {
           "id": "game-notice",
           "name": "游戏公告",
           "state": "游戏公告弹窗",
           "maximum": 3,
-          "use": "close-game-notice"
+          "use": "关·游戏公告"
         },
         {
           "id": "new-shikigami",
           "name": "新式神展示",
           "state": "新式神展示",
-          "use": "close-new-shikigami"
+          "use": "关·新式神展示"
         },
         {
           "id": "soul-overflow",
           "name": "御魂上限提示",
           "state": "御魂上限提示",
-          "use": "close-soul-overflow"
+          "use": "关·御魂上限"
         },
         {
           "id": "soul-conflict-confirm",
           "name": "御魂更换确认",
           "state": "御魂更换确认",
-          "use": "tap-confirm-right"
+          "use": "点·右侧确定"
         },
         {
           "id": "update-restart",
           "name": "客户端热更完成重启确认",
           "state": "热更重启确认",
-          "use": "tap-confirm",
+          "use": "点·确定",
           "after": "restartGame"
         },
         {
           "id": "client-update-download",
           "name": "周三热更补丁下载确认",
           "state": "热更下载确认",
-          "use": "tap-confirm-right",
+          "use": "点·右侧确定",
           "after": "restartGame"
         },
         {
           "id": "engine-update-optional",
           "name": "引擎更新提示",
           "state": "引擎更新提示",
-          "use": "tap-engine-update-download"
+          "use": "点·后台下载引擎"
         },
         {
           "id": "engine-update-ready",
           "name": "引擎更新已下好",
           "state": "引擎更新就绪",
-          "use": "tap-update-now",
+          "use": "点·立即更新",
           "after": "restartGame"
         },
         {
           "id": "buff-idle-off",
           "name": "加成闲置自动关闭提示",
           "state": "加成自动关闭提示",
-          "use": "tap-cancel-dialog"
+          "use": "点·弹窗取消"
         },
         {
           "id": "continue-battle-prompt",
           "name": "重登后继续上次战斗询问",
           "state": "继续战斗询问",
-          "use": "tap-cancel"
+          "use": "点·取消"
         },
         {
           "id": "buff-reopen-prompt",
           "name": "询问是否重开被自动关闭的加成",
           "state": "加成重开询问",
-          "use": "tap-cancel"
+          "use": "点·取消"
         },
         {
           "id": "maxed-shikigami-extract",
@@ -144,12 +144,12 @@
             {
               "id": "extract",
               "name": "提取",
-              "use": "tap-confirm-word"
+              "use": "点·弹窗确认"
             },
             {
               "id": "keep",
               "name": "不提取",
-              "use": "tap-cancel-dialog"
+              "use": "点·弹窗取消"
             }
           ]
         },
@@ -157,40 +157,40 @@
           "id": "illustration-obtained",
           "name": "获得插画",
           "state": "获得插画页",
-          "use": "close-illustration"
+          "use": "关·获得插画"
         },
         {
           "id": "card-pack-open",
           "name": "开启万华牌（开卡包动画）",
           "state": "开卡动画",
           "maximum": 8,
-          "use": "close-card-pack"
+          "use": "关·开卡包"
         },
         {
           "id": "card-pack-result",
           "name": "获得万华牌（开卡包结果页）",
           "state": "开卡结果",
           "maximum": 3,
-          "use": "fb-tap-close-x-wide"
+          "use": "兜底·点大范围红叉"
         },
         {
           "id": "delegation-complete",
           "name": "式神委派完成领奖面板",
           "state": "委派完成面板",
           "maximum": 3,
-          "use": "close-delegation-complete"
+          "use": "关·委派完成面板"
         },
         {
           "id": "lot-paper",
           "name": "签文",
           "state": "签文弹窗",
-          "use": "close-lot-paper"
+          "use": "关·签文"
         },
         {
           "id": "enable-now-prompt",
           "name": "是否立即启用（领到的插画/装扮）",
           "state": "立即启用提示",
-          "use": "close-enable-prompt"
+          "use": "关·立即启用提示"
         }
       ],
       "colors": {
@@ -407,257 +407,257 @@
           "id": "rt-login-courtyard",
           "from": "login",
           "to": "courtyard",
-          "use": "nav-login-enter",
+          "use": "导航·登录进庭院",
           "cost": 2
         },
         {
           "id": "rt-courtyard-explore",
           "from": "courtyard",
           "to": "explore",
-          "use": "nav-courtyard-explore"
+          "use": "导航·庭院到探索"
         },
         {
           "id": "rt-explore-courtyard",
           "from": "explore",
           "to": "courtyard",
-          "use": "nav-explore-back"
+          "use": "导航·探索回庭院"
         },
         {
           "id": "rt-explore-breach",
           "from": "explore",
           "to": "realm-breach",
-          "use": "nav-explore-breach"
+          "use": "导航·探索到突破"
         },
         {
           "id": "rt-breach-explore",
           "from": "realm-breach",
           "to": "explore",
-          "use": "nav-breach-close"
+          "use": "导航·关突破页"
         },
         {
           "id": "rt-courtyard-bounty",
           "from": "courtyard",
           "to": "bounty-list",
-          "use": "nav-courtyard-bounty"
+          "use": "导航·庭院到悬赏"
         },
         {
           "id": "rt-bounty-courtyard",
           "from": "bounty-list",
           "to": "courtyard",
-          "use": "nav-bounty-close"
+          "use": "导航·关悬赏"
         },
         {
           "id": "rt-courtyard-shop",
           "from": "courtyard",
           "to": "shop",
-          "use": "nav-courtyard-shop",
+          "use": "导航·庭院到商店",
           "cost": 2
         },
         {
           "id": "rt-shop-gift",
           "from": "shop",
           "to": "gift-daily",
-          "use": "nav-shop-gift"
+          "use": "导航·商店到礼包屋"
         },
         {
           "id": "rt-shop-courtyard",
           "from": "shop",
           "to": "courtyard",
-          "use": "nav-home-icon"
+          "use": "导航·点回庭院图标"
         },
         {
           "id": "rt-gift-courtyard",
           "from": "gift-daily",
           "to": "courtyard",
-          "use": "nav-home-icon"
+          "use": "导航·点回庭院图标"
         },
         {
           "id": "rt-courtyard-flower",
           "from": "courtyard",
           "to": "flower",
-          "use": "nav-courtyard-flower",
+          "use": "导航·庭院到花合战",
           "cost": 2
         },
         {
           "id": "rt-flower-courtyard",
           "from": "flower",
           "to": "courtyard",
-          "use": "nav-flower-back"
+          "use": "导航·花合战返回"
         },
         {
           "id": "rt-courtyard-mail",
           "from": "courtyard",
           "to": "mail",
-          "use": "nav-courtyard-mail"
+          "use": "导航·庭院到邮箱"
         },
         {
           "id": "rt-mail-courtyard",
           "from": "mail",
           "to": "courtyard",
-          "use": "nav-mail-close"
+          "use": "导航·关邮箱"
         },
         {
           "id": "rt-courtyard-friends",
           "from": "courtyard",
           "to": "friends",
-          "use": "nav-courtyard-friends",
+          "use": "导航·庭院到好友",
           "cost": 2
         },
         {
           "id": "rt-friends-courtyard",
           "from": "friends",
           "to": "courtyard",
-          "use": "nav-friends-close"
+          "use": "导航·关好友"
         },
         {
           "id": "rt-courtyard-guild",
           "from": "courtyard",
           "to": "guild",
-          "use": "nav-courtyard-guild",
+          "use": "导航·庭院到阴阳寮",
           "cost": 2
         },
         {
           "id": "rt-guild-courtyard",
           "from": "guild",
           "to": "courtyard",
-          "use": "nav-guild-back"
+          "use": "导航·阴阳寮返回"
         },
         {
           "id": "rt-shrine-guild",
           "from": "guild-shrine",
           "to": "guild",
-          "use": "nav-guild-back"
+          "use": "导航·阴阳寮返回"
         },
         {
           "id": "rt-guild-realm",
           "from": "guild",
           "to": "realm",
-          "use": "nav-guild-realm"
+          "use": "导航·阴阳寮到结界"
         },
         {
           "id": "rt-realm-guild",
           "from": "realm",
           "to": "guild",
-          "use": "nav-realm-back"
+          "use": "导航·结界返回"
         },
         {
           "id": "rt-realm-training",
           "from": "realm",
           "to": "realm-training",
-          "use": "nav-realm-training"
+          "use": "导航·结界到育成"
         },
         {
           "id": "rt-training-realm",
           "from": "realm-training",
           "to": "realm",
-          "use": "nav-page-back"
+          "use": "导航·页面返回"
         },
         {
           "id": "rt-chapter-explore",
           "from": "chapter-scene",
           "to": "explore",
-          "use": "nav-chapter-back"
+          "use": "导航·章节回探索"
         },
         {
           "id": "rt-entry-explore",
           "from": "chapter-entry",
           "to": "explore",
-          "use": "nav-entry-back"
+          "use": "导航·章节入口返回"
         },
         {
           "id": "rt-areaboss-explore",
           "from": "area-boss",
           "to": "explore",
-          "use": "nav-guild-back"
+          "use": "导航·阴阳寮返回"
         },
         {
           "id": "rt-demon-town",
           "from": "demon",
           "to": "town",
-          "use": "nav-guild-back"
+          "use": "导航·阴阳寮返回"
         },
         {
           "id": "rt-town-courtyard",
           "from": "town",
           "to": "courtyard",
-          "use": "fb-tap-town-back"
+          "use": "兜底·町中返回"
         }
       ],
       "fallbacks": [
         {
           "id": "fb-skip",
           "name": "点右上角「跳过」",
-          "use": "fb-tap-skip"
+          "use": "兜底·点跳过"
         },
         {
           "id": "fb-idle",
           "name": "退出庭院闲置",
-          "use": "fb-tap-idle"
+          "use": "兜底·庭院闲置返回"
         },
         {
           "id": "fb-lot-paper",
           "name": "关闭签文右上角",
-          "use": "fb-tap-lot-close"
+          "use": "兜底·关签文"
         },
         {
           "id": "fb-town-back",
           "name": "从町中路牌回庭院",
-          "use": "fb-tap-town-back"
+          "use": "兜底·町中返回"
         },
         {
           "id": "fb-any-continue",
           "name": "点击任意位置继续",
-          "use": "fb-tap-any-continue"
+          "use": "兜底·点任意继续"
         },
         {
           "id": "fb-pet-treasure",
           "name": "关闭宠物发现宝藏弹层",
-          "use": "fb-tap-pet-treasure"
+          "use": "兜底·关发现宝藏"
         },
         {
           "id": "fb-close-blank",
           "name": "点击空白处关闭",
-          "use": "fb-tap-close-blank"
+          "use": "兜底·点空白关闭"
         },
         {
           "id": "fb-cancel",
           "name": "点击取消关闭弹窗",
-          "use": "fb-tap-cancel"
+          "use": "兜底·点取消"
         },
         {
           "id": "fb-reward",
           "name": "关闭获得奖励弹层",
-          "use": "fb-tap-reward-blank"
+          "use": "兜底·点奖励空白"
         },
         {
           "id": "fb-chapter-back",
           "name": "退出探索章节页",
-          "use": "fb-tap-chapter-back"
+          "use": "兜底·章节返回"
         },
         {
           "id": "fb-panel-close",
           "name": "关闭面板右上角红叉",
-          "use": "fb-tap-panel-close"
+          "use": "兜底·点面板红叉"
         },
         {
           "id": "fb-frame-back",
           "name": "关闭事务等方框页",
-          "use": "fb-tap-frame-back"
+          "use": "兜底·方框返回"
         },
         {
           "id": "fb-page-back",
           "name": "左上角通用返回",
-          "use": "fb-tap-page-back"
+          "use": "兜底·页面返回"
         },
         {
           "id": "fb-know",
           "name": "点「知道了」关闭提示",
-          "use": "fb-tap-know"
+          "use": "兜底·点知道了"
         },
         {
           "id": "fb-close-x-wide",
           "name": "关闭右上区域任意红叉",
-          "use": "fb-tap-close-x-wide"
+          "use": "兜底·点大范围红叉"
         }
       ],
       "ui": {
@@ -1670,6 +1670,124 @@
               400,
               720,
               140
+            ]
+          },
+          "阵容顶栏": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              640,
+              110,
+              320,
+              130
+            ]
+          },
+          "阵容副本分类": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              100,
+              190,
+              310,
+              860
+            ]
+          },
+          "阵容副本格": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              370,
+              280,
+              690,
+              640
+            ]
+          },
+          "阵容下拉确定区": {
+            "layer": "ui",
+            "anchor": "中下",
+            "box": [
+              760,
+              910,
+              320,
+              150
+            ]
+          },
+          "阵容首行按钮区": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              1630,
+              290,
+              280,
+              110
+            ]
+          },
+          "阵容确认标题区": {
+            "layer": "ui",
+            "anchor": "中上",
+            "box": [
+              740,
+              20,
+              440,
+              140
+            ]
+          },
+          "阵容预设底栏": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              440,
+              930,
+              420,
+              140
+            ]
+          },
+          "阵容预设分组": {
+            "layer": "ui",
+            "anchor": "左中",
+            "box": [
+              0,
+              320,
+              400,
+              700
+            ]
+          },
+          "御魂方案底栏": {
+            "layer": "ui",
+            "anchor": "左下",
+            "box": [
+              420,
+              930,
+              420,
+              140
+            ]
+          },
+          "御魂方案分组": {
+            "layer": "ui",
+            "anchor": "左上",
+            "box": [
+              0,
+              120,
+              400,
+              600
+            ]
+          },
+          "备战队伍预设区": {
+            "layer": "screen",
+            "box": [
+              0,
+              560,
+              1920,
+              520
+            ]
+          },
+          "备战出战区": {
+            "layer": "screen",
+            "box": [
+              640,
+              560,
+              1280,
+              380
             ]
           }
         },
@@ -7691,6 +7809,174 @@
                 "text": "是否立即启用"
               }
             }
+          },
+          "阵容助手": {
+            "is": [
+              "阵容助手标题"
+            ],
+            "elements": {
+              "阵容助手标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  40,
+                  0,
+                  440,
+                  110
+                ],
+                "text": "阵容助手",
+                "danger": "none",
+                "note": "式神录顶栏小图标进来的「阵容助手」页左上标题。S21（2400×1080）12-15 截图量的，换算到 1920 参考系（居中右移 240、贴左右移 115）"
+              },
+              "官方页签": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  130,
+                  220,
+                  150
+                ],
+                "text": "官方",
+                "exact": true,
+                "danger": "none",
+                "note": "左侧竖排页签：官方（推荐）/社区/我的；默认停在「我的」"
+              },
+              "录像": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  690,
+                  110,
+                  220,
+                  130
+                ],
+                "text": "录像",
+                "danger": "none",
+                "note": "副本下拉右边的录像按钮，只用来认页面和给下拉定位"
+              },
+              "御魂分类": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  100,
+                  190,
+                  310,
+                  860
+                ],
+                "text": "御魂",
+                "exact": true,
+                "danger": "none",
+                "note": "副本下拉左列的「御魂」大类；整行只有这两个字才算（别和“御魂·八岐大蛇”混）"
+              }
+            }
+          },
+          "阵容确认": {
+            "is": [
+              "阵容确认标题"
+            ],
+            "elements": {
+              "阵容确认标题": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  740,
+                  20,
+                  440,
+                  140
+                ],
+                "text": "阵容确认",
+                "danger": "none",
+                "note": "计算完弹的结果页标题。S21（2400×1080）12-15 截图量的，换算到 1920 参考系（居中右移 240、贴左右移 115）"
+              },
+              "阵容预设按钮": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  290,
+                  850,
+                  300,
+                  150
+                ],
+                "text": "阵容预设",
+                "danger": "none",
+                "note": "结果页左下「阵容预设」：打开存预设面板。旁边的「一键应用」不点"
+              }
+            }
+          },
+          "阵容预设面板": {
+            "is": [
+              "保存新预设"
+            ],
+            "elements": {
+              "保存新预设": {
+                "layer": "ui",
+                "anchor": "左下",
+                "box": [
+                  440,
+                  930,
+                  420,
+                  140
+                ],
+                "text": "保存新预设",
+                "danger": "none",
+                "note": "存预设面板底部；点已有的某套是替换它"
+              }
+            }
+          },
+          "御魂方案面板": {
+            "is": [
+              "保存御魂至"
+            ],
+            "elements": {
+              "保存御魂至": {
+                "layer": "ui",
+                "anchor": "左下",
+                "box": [
+                  420,
+                  930,
+                  420,
+                  140
+                ],
+                "text": "保存御魂至",
+                "danger": "none",
+                "note": "存预设勾了「保存御魂」后弹的御魂方案分组面板底部按钮"
+              }
+            }
+          },
+          "御魂确认": {
+            "is": [
+              "御魂确认标题"
+            ],
+            "elements": {
+              "御魂确认标题": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  740,
+                  90,
+                  440,
+                  130
+                ],
+                "text": "御魂确认",
+                "danger": "none",
+                "note": "存预设时把算好的御魂存成方案前的确认框标题；只用来认页面。存方案不花钱，也不销毁、不卸下任何御魂"
+              },
+              "确认·御魂确认": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  740,
+                  760,
+                  440,
+                  140
+                ],
+                "text": "确认",
+                "exact": true,
+                "danger": "none",
+                "note": "把算好的御魂另存成御魂方案（只是记一份搭配），不花钱，不分解、不出售、不卸下御魂"
+              }
+            }
           }
         }
       },
@@ -8394,101 +8680,108 @@
     "duel",
     "weekly-challenges",
     "guild-evening",
-    "version-event"
+    "version-event",
+    "lineup-setup"
   ],
   "snippetOrder": [
-    "tap-confirm",
-    "tap-reject",
-    "tap-cancel",
-    "tap-confirm-word",
-    "tap-cancel-dialog",
-    "close-new-shikigami",
-    "close-account-elsewhere",
-    "close-game-notice",
-    "close-illustration",
-    "close-card-pack",
-    "close-delegation-complete",
-    "daily-gift-step",
-    "flower-step",
-    "oneclick-step",
-    "mail-step",
-    "friendship-step",
-    "guild-step",
-    "realm-card-activate",
-    "menu",
-    "close-reward",
-    "flower-claim",
-    "realm-enter",
-    "realm-go",
-    "breach-retreat",
-    "breach-open",
-    "breach-finish",
-    "wq-pick",
-    "wq-challenge",
-    "wq-explore",
-    "bounty-accept",
-    "go-courtyard",
-    "nav-login-enter",
-    "nav-courtyard-explore",
-    "nav-explore-back",
-    "nav-explore-breach",
-    "nav-breach-close",
-    "nav-courtyard-bounty",
-    "nav-bounty-close",
-    "nav-courtyard-shop",
-    "nav-shop-gift",
-    "nav-home-icon",
-    "nav-courtyard-flower",
-    "nav-flower-back",
-    "nav-courtyard-mail",
-    "nav-mail-close",
-    "nav-courtyard-friends",
-    "nav-friends-close",
-    "nav-courtyard-guild",
-    "nav-guild-back",
-    "nav-guild-realm",
-    "nav-realm-back",
-    "nav-realm-training",
-    "nav-page-back",
-    "fb-tap-idle",
-    "fb-tap-close-blank",
-    "fb-tap-cancel",
-    "fb-tap-reward-blank",
-    "fb-tap-lot-close",
-    "fb-tap-frame-back",
-    "fb-tap-page-back",
-    "mail-claim-body",
-    "friendship-claim-body",
-    "gift-claim-body",
-    "wq-list",
-    "wq-claim",
-    "fb-tap-chapter-back",
-    "fb-tap-town-back",
-    "fb-tap-any-continue",
-    "fb-tap-pet-treasure",
-    "close-soul-overflow",
-    "tap-confirm-right",
-    "exit-to-login",
-    "switch-soul-preset",
-    "enter-town",
-    "enter-duel",
-    "enter-orochi",
-    "enter-goryou",
-    "enter-areaboss",
-    "enter-delegation",
-    "exit-subpage-courtyard",
-    "battle-auto-loop",
-    "fb-tap-panel-close",
+    "点·确定",
+    "点·拒绝",
+    "点·取消",
+    "点·弹窗确认",
+    "点·弹窗取消",
+    "关·新式神展示",
+    "关·异地登录",
+    "关·游戏公告",
+    "关·获得插画",
+    "关·开卡包",
+    "关·委派完成面板",
+    "礼包屋·从庭院领每日礼包",
+    "花合战·领奖",
+    "庭院·一键事务",
+    "邮箱·从庭院领附件",
+    "好友·从庭院收友情点",
+    "阴阳寮·领资金",
+    "结界卡·激活",
+    "庭院·展开菜单",
+    "关·获得奖励",
+    "花合战·领当前页签",
+    "结界·进入",
+    "结界·到自己结界",
+    "突破·认输四次",
+    "突破·打开突破页",
+    "突破·点掉结算",
+    "悬赏·挑来源",
+    "悬赏·碎片挑战",
+    "悬赏·探索",
+    "接受悬赏邀请",
+    "回庭院",
+    "导航·登录进庭院",
+    "导航·庭院到探索",
+    "导航·探索回庭院",
+    "导航·探索到突破",
+    "导航·关突破页",
+    "导航·庭院到悬赏",
+    "导航·关悬赏",
+    "导航·庭院到商店",
+    "导航·商店到礼包屋",
+    "导航·点回庭院图标",
+    "导航·庭院到花合战",
+    "导航·花合战返回",
+    "导航·庭院到邮箱",
+    "导航·关邮箱",
+    "导航·庭院到好友",
+    "导航·关好友",
+    "导航·庭院到阴阳寮",
+    "导航·阴阳寮返回",
+    "导航·阴阳寮到结界",
+    "导航·结界返回",
+    "导航·结界到育成",
+    "导航·页面返回",
+    "兜底·庭院闲置返回",
+    "兜底·点空白关闭",
+    "兜底·点取消",
+    "兜底·点奖励空白",
+    "兜底·关签文",
+    "兜底·方框返回",
+    "兜底·页面返回",
+    "邮箱·领附件",
+    "好友·收友情点",
+    "礼包屋·领每日礼包",
+    "悬赏·打开列表",
+    "悬赏·领取",
+    "兜底·章节返回",
+    "兜底·町中返回",
+    "兜底·点任意继续",
+    "兜底·关发现宝藏",
+    "关·御魂上限",
+    "点·右侧确定",
+    "退·回登录页",
+    "切御魂预设",
+    "进·町中",
+    "进·斗技",
+    "进·八岐大蛇",
+    "进·御灵",
+    "进·地域鬼王",
+    "进·式神委派",
+    "退·子玩法回庭院",
+    "战斗·单局自动与结算",
+    "兜底·点面板红叉",
     "tap-defer-update",
-    "nav-chapter-back",
-    "nav-entry-back",
-    "buff-on",
-    "buff-off",
-    "phase-battle",
-    "team-enter-dungeon",
-    "team-invite-tab",
-    "team-room-start",
-    "evo-layer",
-    "team-lobby"
+    "导航·章节回探索",
+    "导航·章节入口返回",
+    "加成·打开",
+    "加成·关闭",
+    "阶段-战斗",
+    "组队·进副本",
+    "组队·切邀请页签",
+    "组队·房主开打",
+    "觉醒·选层",
+    "组队·进大厅",
+    "阵容·打开助手",
+    "阵容·选副本",
+    "阵容·计算",
+    "阵容·存预设分组",
+    "阵容·存御魂方案",
+    "套用队伍预设"
   ]
 }
