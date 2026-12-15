@@ -104,8 +104,12 @@ def update(result_path):
             seen[name]["原因"] = item["why"]
     # 删掉的元素不再记；认到了的就从缺样本里拿掉
     ledger["核对"] = {k: seen[k] for k in sorted(seen) if k in known}
+    # 核对过但元素后来又改了（指纹对不上）的，缺样本原因要留着
+    def current_pass(k):
+        hit = ledger["核对"].get(k, {})
+        return hit.get("结果") in PASS and hit.get("指纹") == fingerprint(known[k])
     ledger["缺样本"] = {k: v for k, v in sorted(ledger.get("缺样本", {}).items())
-                     if k in known and ledger["核对"].get(k, {}).get("结果") not in PASS}
+                     if k in known and not current_pass(k)}
     LEDGER.parent.mkdir(exist_ok=True)
     LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     counts = {}
