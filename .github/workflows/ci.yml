@@ -123,7 +123,16 @@ jobs:
           cd tasks
           git fetch --force --tags origin
           if git log -1 --pretty=%B HEAD | grep -qF '[skip release]'; then echo "提交说明要求不发版"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0; fi
-          if [ -n "$(git tag --points-at HEAD -l 'v*')" ]; then echo "main 已有标签 $(git tag --points-at HEAD -l 'v*')，由标签自己发版"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0; fi
+          HEAD_TAG="$(git tag --points-at HEAD -l 'v*' | sort -V | tail -n 1)"
+          if [ -n "$HEAD_TAG" ]; then
+            # A tag this job made on an earlier attempt that then failed (12-15 v3.1.50: NDK download failed after tagging):
+            # a tag pushed with GITHUB_TOKEN starts no workflow, so a re-run must finish its Release here, not wait for one.
+            TAGGER="$(git for-each-ref --format='%(taggername)' "refs/tags/$HEAD_TAG")"
+            if [ "$TAGGER" = "github-actions[bot]" ] && ! gh api "repos/${GITHUB_REPOSITORY}/releases/tags/${HEAD_TAG}" >/dev/null 2>&1; then
+              echo "main 已有本任务打的标签 $HEAD_TAG 但还没有 Release，接着发"; echo "TAG=$HEAD_TAG" >> "$GITHUB_ENV"; exit 0
+            fi
+            echo "main 已有标签 $HEAD_TAG，由标签自己发版"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0
+          fi
           # The newest x.y.z tag on main's history; only its patch number moves (user: never the first two without need).
           LAST="$(git tag -l 'v*' --merged HEAD | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -n 1)"
           [ -n "$LAST" ] || { echo "::error::main 上没有 vX.Y.Z 标签"; exit 1; }
