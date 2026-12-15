@@ -55,6 +55,12 @@ jobs:
           assert "未分页" not in pages, "界面库还有“未分页”页：把元素放进它所在画面的页面"
           auto = [f"{p}.{e}" for p, v in pages.items() for e in v.get("elements", {}) if re.search(r"·[左中右][上中下]\d*$", e)]
           assert not auto, f"元素名别用“·方位+序号”，改成说明用途的名字：{auto}"
+          # 页面状态只留一份：页面图和干扰页的 state 只写带 is 的界面库页面名，不手写 library.states
+          lib = data["target"]["library"]
+          assert not lib.get("states"), "别再手写 library.states：在界面库页面写 is"
+          judged = {p for p, v in pages.items() if v.get("is")}
+          loose = [x["id"] for x in lib.get("pages", []) + lib.get("interruptions", []) if not isinstance(x.get("state"), str) or x["state"] not in judged]
+          assert not loose, f"页面图/干扰页的 state 要写带 is 的界面库页面名：{loose}"
 
           models = {m for vp in data.get("visionProfiles", []) for m in vp.get("models", {}).values()}
           verified_tpl = 0

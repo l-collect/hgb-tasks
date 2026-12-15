@@ -27,46 +27,14 @@
         {
           "id": "lost-connection",
           "name": "断线重连",
-          "state": {
-            "id": "lost-connection",
-            "text": [
-              {
-                "text": "已断开游戏服务器",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "断线提示",
           "use": "tap-confirm",
           "after": "restartStep"
         },
         {
           "id": "account-elsewhere",
           "name": "账号在其他设备登录",
-          "state": {
-            "id": "account-elsewhere",
-            "text": [
-              {
-                "text": "其他设备登录",
-                "minimumConfidence": 0.8,
-                "within": [
-                  560,
-                  420,
-                  800,
-                  140
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "异地登录提示",
           "use": "close-account-elsewhere",
           "atStart": {
             "use": "close-account-elsewhere-at-start",
@@ -76,37 +44,7 @@
         {
           "id": "bounty-invite",
           "name": "悬赏邀请",
-          "state": {
-            "id": "bounty-invite",
-            "text": [
-              {
-                "text": "协助悬赏封印",
-                "minimumConfidence": 0.8,
-                "within": [
-                  760,
-                  50,
-                  440,
-                  100
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ],
-            "absentText": [
-              {
-                "text": "已断开游戏服务器",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "悬赏邀请",
           "maximum": 3,
           "choices": [
             {
@@ -124,316 +62,83 @@
         {
           "id": "pack-download",
           "name": "扩展包下载",
-          "state": {
-            "id": "pack-download",
-            "text": [
-              {
-                "text": "扩展包下载",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ],
-            "absentText": [
-              {
-                "text": "阴阳寮",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              },
-              {
-                "text": "商店",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "扩展包下载提示",
           "use": "tap-cancel"
         },
         {
           "id": "game-notice",
           "name": "游戏公告",
-          "state": {
-            "id": "game-notice",
-            "text": [
-              {
-                "text": "游戏公告",
-                "minimumConfidence": 0.8,
-                "within": [
-                  100,
-                  40,
-                  400,
-                  140
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "游戏公告弹窗",
           "maximum": 3,
           "use": "close-game-notice"
         },
         {
           "id": "new-shikigami",
           "name": "新式神展示",
-          "state": {
-            "id": "new-shikigami",
-            "text": [
-              {
-                "text": "获得",
-                "minimumConfidence": 0.8,
-                "within": [
-                  410,
-                  20,
-                  250,
-                  320
-                ],
-                "anchor": "el:ui:中上"
-              }
-            ]
-          },
+          "state": "新式神展示",
           "use": "close-new-shikigami"
         },
         {
           "id": "soul-overflow",
           "name": "御魂上限提示",
-          "state": {
-            "id": "soul-overflow",
-            "text": [
-              {
-                "text": "持有御魂过多",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "御魂上限提示",
           "use": "close-soul-overflow"
         },
         {
           "id": "soul-conflict-confirm",
           "name": "御魂更换确认",
-          "state": {
-            "id": "soul-conflict-confirm",
-            "text": [
-              {
-                "text": "即将更换",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "御魂更换确认",
           "use": "tap-confirm-right"
         },
         {
           "id": "update-restart",
           "name": "客户端热更完成重启确认",
-          "state": {
-            "id": "update-restart",
-            "text": [
-              {
-                "text": "重新启动",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "热更重启确认",
           "use": "tap-confirm",
           "after": "restartGame"
         },
         {
           "id": "client-update-download",
           "name": "周三热更补丁下载确认",
-          "state": {
-            "id": "client-update-download",
-            "text": [
-              {
-                "text": "下载更新",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "热更下载确认",
           "use": "tap-confirm-right",
           "after": "restartGame"
         },
         {
           "id": "engine-update-optional",
           "name": "引擎更新提示",
-          "state": {
-            "id": "engine-update-optional",
-            "text": [
-              {
-                "text": "引擎版本",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "引擎更新提示",
           "use": "tap-engine-update-download"
         },
         {
           "id": "engine-update-ready",
           "name": "引擎更新已下好",
-          "state": {
-            "id": "engine-update-ready",
-            "text": [
-              {
-                "text": "准备好了新版本",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "引擎更新就绪",
           "use": "tap-update-now",
           "after": "restartGame"
         },
         {
           "id": "buff-idle-off",
           "name": "加成闲置自动关闭提示",
-          "state": {
-            "id": "buff-idle-off",
-            "text": [
-              {
-                "text": "未使用加成",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "加成自动关闭提示",
           "use": "tap-cancel-dialog"
         },
         {
           "id": "continue-battle-prompt",
           "name": "重登后继续上次战斗询问",
-          "state": {
-            "id": "continue-battle-prompt",
-            "text": [
-              {
-                "text": "刚才的战斗",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "继续战斗询问",
           "use": "tap-cancel"
         },
         {
           "id": "buff-reopen-prompt",
           "name": "询问是否重开被自动关闭的加成",
-          "state": {
-            "id": "buff-reopen-prompt",
-            "text": [
-              {
-                "text": "之前被自动",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "加成重开询问",
           "use": "tap-cancel"
         },
         {
           "id": "maxed-shikigami-extract",
           "name": "结界满级式神提取",
-          "state": {
-            "id": "maxed-shikigami-extract",
-            "text": [
-              {
-                "text": "是否提取",
-                "minimumConfidence": 0.8,
-                "within": [
-                  460,
-                  280,
-                  1000,
-                  280
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "满级式神提取",
           "maximum": 3,
           "choices": [
             {
@@ -451,161 +156,40 @@
         {
           "id": "illustration-obtained",
           "name": "获得插画",
-          "state": {
-            "id": "illustration-obtained",
-            "text": [
-              {
-                "text": "获得插画",
-                "minimumConfidence": 0.8,
-                "within": [
-                  640,
-                  30,
-                  640,
-                  150
-                ],
-                "contains": true,
-                "anchor": "el:ui:中上"
-              }
-            ]
-          },
+          "state": "获得插画页",
           "use": "close-illustration"
         },
         {
           "id": "card-pack-open",
           "name": "开启万华牌（开卡包动画）",
-          "state": {
-            "id": "card-pack-open",
-            "text": [
-              {
-                "text": "开启万华牌",
-                "minimumConfidence": 0.8,
-                "within": [
-                  640,
-                  30,
-                  640,
-                  150
-                ],
-                "contains": true,
-                "anchor": "el:ui:中上"
-              }
-            ],
-            "absentText": [
-              {
-                "text": "获得万华牌",
-                "minimumConfidence": 0.8,
-                "within": [
-                  640,
-                  30,
-                  640,
-                  150
-                ],
-                "contains": true,
-                "anchor": "el:ui:中上"
-              }
-            ]
-          },
+          "state": "开卡动画",
           "maximum": 8,
           "use": "close-card-pack"
         },
         {
           "id": "card-pack-result",
           "name": "获得万华牌（开卡包结果页）",
-          "state": {
-            "id": "card-pack-result",
-            "text": [
-              {
-                "text": "获得万华牌",
-                "minimumConfidence": 0.8,
-                "within": [
-                  640,
-                  30,
-                  640,
-                  150
-                ],
-                "contains": true,
-                "anchor": "el:ui:中上"
-              }
-            ]
-          },
+          "state": "开卡结果",
           "maximum": 3,
           "use": "fb-tap-close-x-wide"
         },
         {
           "id": "delegation-complete",
           "name": "式神委派完成领奖面板",
-          "state": {
-            "id": "delegation-complete",
-            "text": [
-              {
-                "text": "完成任务",
-                "minimumConfidence": 0.8,
-                "within": [
-                  1480,
-                  390,
-                  380,
-                  210
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              },
-              {
-                "text": "我可以获得的回报",
-                "minimumConfidence": 0.7,
-                "within": [
-                  360,
-                  380,
-                  460,
-                  110
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "委派完成面板",
           "maximum": 3,
           "use": "close-delegation-complete"
         },
         {
           "id": "lot-paper",
           "name": "签文",
-          "state": {
-            "id": "lot-paper",
-            "text": [
-              {
-                "text": "累计奖励",
-                "minimumConfidence": 0.8,
-                "within": [
-                  680,
-                  730,
-                  200,
-                  70
-                ],
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "签文弹窗",
           "use": "close-lot-paper"
         },
         {
           "id": "enable-now-prompt",
           "name": "是否立即启用（领到的插画/装扮）",
-          "state": {
-            "id": "enable-now-prompt",
-            "text": [
-              {
-                "text": "是否立即启用",
-                "minimumConfidence": 0.8,
-                "within": [
-                  560,
-                  400,
-                  800,
-                  140
-                ],
-                "contains": true,
-                "anchor": "el:ui:中中"
-              }
-            ]
-          },
+          "state": "立即启用提示",
           "use": "close-enable-prompt"
         }
       ],
@@ -704,7 +288,6 @@
           "51,10#B6B6FF"
         ]
       },
-      "states": [],
       "pages": [
         {
           "id": "courtyard",
@@ -7673,6 +7256,371 @@
                   120
                 ],
                 "text": "设置"
+              }
+            }
+          },
+          "断线提示": {
+            "is": [
+              "已断开游戏服务器"
+            ],
+            "elements": {
+              "已断开游戏服务器": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "已断开游戏服务器"
+              }
+            }
+          },
+          "异地登录提示": {
+            "is": [
+              "其他设备登录"
+            ],
+            "elements": {
+              "其他设备登录": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  560,
+                  420,
+                  800,
+                  140
+                ],
+                "text": "其他设备登录"
+              }
+            }
+          },
+          "悬赏邀请": {
+            "is": [
+              "公共.协助悬赏邀请",
+              "没 断线提示.已断开游戏服务器"
+            ],
+            "elements": {}
+          },
+          "扩展包下载提示": {
+            "is": [
+              "扩展包下载",
+              "没 阴阳寮·扩展包",
+              "没 商店·扩展包"
+            ],
+            "elements": {
+              "扩展包下载": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "扩展包下载"
+              },
+              "阴阳寮·扩展包": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "阴阳寮"
+              },
+              "商店·扩展包": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "商店"
+              }
+            }
+          },
+          "游戏公告弹窗": {
+            "is": [
+              "公共.游戏公告"
+            ],
+            "elements": {}
+          },
+          "新式神展示": {
+            "is": [
+              "公共.新式神获得"
+            ],
+            "elements": {}
+          },
+          "御魂上限提示": {
+            "is": [
+              "持有御魂过多"
+            ],
+            "elements": {
+              "持有御魂过多": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "持有御魂过多"
+              }
+            }
+          },
+          "御魂更换确认": {
+            "is": [
+              "即将更换"
+            ],
+            "elements": {
+              "即将更换": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "即将更换"
+              }
+            }
+          },
+          "热更重启确认": {
+            "is": [
+              "重新启动"
+            ],
+            "elements": {
+              "重新启动": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "重新启动"
+              }
+            }
+          },
+          "热更下载确认": {
+            "is": [
+              "下载更新"
+            ],
+            "elements": {
+              "下载更新": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "下载更新"
+              }
+            }
+          },
+          "引擎更新提示": {
+            "is": [
+              "引擎版本"
+            ],
+            "elements": {
+              "引擎版本": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "引擎版本"
+              }
+            }
+          },
+          "引擎更新就绪": {
+            "is": [
+              "准备好了新版本"
+            ],
+            "elements": {
+              "准备好了新版本": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "准备好了新版本"
+              }
+            }
+          },
+          "加成自动关闭提示": {
+            "is": [
+              "未使用加成"
+            ],
+            "elements": {
+              "未使用加成": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "未使用加成"
+              }
+            }
+          },
+          "继续战斗询问": {
+            "is": [
+              "刚才的战斗"
+            ],
+            "elements": {
+              "刚才的战斗": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "刚才的战斗"
+              }
+            }
+          },
+          "加成重开询问": {
+            "is": [
+              "之前被自动"
+            ],
+            "elements": {
+              "之前被自动": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "之前被自动"
+              }
+            }
+          },
+          "满级式神提取": {
+            "is": [
+              "是否提取"
+            ],
+            "elements": {
+              "是否提取": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  460,
+                  280,
+                  1000,
+                  280
+                ],
+                "text": "是否提取"
+              }
+            }
+          },
+          "获得插画页": {
+            "is": [
+              "公共.获得插画"
+            ],
+            "elements": {}
+          },
+          "开卡动画": {
+            "is": [
+              "公共.开启万华牌",
+              "没 开卡结果.获得万华牌"
+            ],
+            "elements": {}
+          },
+          "开卡结果": {
+            "is": [
+              "获得万华牌"
+            ],
+            "elements": {
+              "获得万华牌": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "获得万华牌"
+              }
+            }
+          },
+          "委派完成面板": {
+            "is": [
+              "式神委派.完成任务",
+              "我可以获得的回报"
+            ],
+            "elements": {
+              "我可以获得的回报": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  360,
+                  380,
+                  460,
+                  110
+                ],
+                "text": "我可以获得的回报",
+                "minimumConfidence": 0.7
+              }
+            }
+          },
+          "签文弹窗": {
+            "is": [
+              "累计奖励·签文"
+            ],
+            "elements": {
+              "累计奖励·签文": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  680,
+                  730,
+                  200,
+                  70
+                ],
+                "text": "累计奖励",
+                "exact": true
+              }
+            }
+          },
+          "立即启用提示": {
+            "is": [
+              "是否立即启用"
+            ],
+            "elements": {
+              "是否立即启用": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  560,
+                  400,
+                  800,
+                  140
+                ],
+                "text": "是否立即启用"
               }
             }
           }
