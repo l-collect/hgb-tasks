@@ -49,6 +49,13 @@ jobs:
               text = tf.read_text(encoding="utf-8")
               assert "名称:" in text and "===" in text, f"Invalid task header in {tf.name}"
 
+          # 界面库命名规范（README「界面库与素材命名规范」）：不留未分页，不用自动生成的“·方位+序号”名
+          import re
+          pages = data["target"]["library"].get("ui", {}).get("pages", {})
+          assert "未分页" not in pages, "界面库还有“未分页”页：把元素放进它所在画面的页面"
+          auto = [f"{p}.{e}" for p, v in pages.items() for e in v.get("elements", {}) if re.search(r"·[左中右][上中下]\d*$", e)]
+          assert not auto, f"元素名别用“·方位+序号”，改成说明用途的名字：{auto}"
+
           models = {m for vp in data.get("visionProfiles", []) for m in vp.get("models", {}).values()}
           verified_tpl = 0
           for r in data.get("resources", []):
