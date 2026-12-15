@@ -110,3 +110,22 @@ games/
 4. **结果写明用的是哪个**：成了写“放的是斗鱼卡”“挑了好友的太鼓卡”，让控制台一眼看出走的是首选还是备选。
 
 已按这个写的：寄养（好友结界满了换下一位，卡种按顺序退）、放结界卡（`cardFallback`）、探索没有经验怪（`noExpAction`）、组队等不到队友（`whenAlone`）。
+
+## 元素核对表（CI 会查）
+
+脚本（任务、片段）和页面 `is` 引用的每个元素，都要在**自己页面的真机样本**上认到过，记在 `checks/elements.json`：
+
+- `核对`：控制台「元素核对」的结果。`ok` = 在本页样本（名字「页面·…」，`公共` 任意样本）上认到；`cut` = 模板是从本页样本上裁的。每条记着元素写法的指纹，元素改了就要重新核对。
+- `缺样本`：真机暂时采不到的画面（只在特定状态出现的字、限时开放的玩法），手写原因。以「待核对」开头的是 2026-12-15 开始用核对表时的存量，CI 只提醒不拦，补采后会逐步清掉。
+
+**新加或改了元素时**
+1. 先在控制台「素材」采这一页的样本，命名 `页面·画面说明`，让它识别文字。
+2. 在已登录的控制台页面里跑元素核对，拿到结果 JSON（直接核对 main 上的 game.json；改了还没合并的，把 URL 换成分支）：
+   ```js
+   const g = await fetch("https://raw.githubusercontent.com/l-collect/hgb-tasks/main/games/onmyoji/game.json", { cache: "no-store" }).then(r => r.json());
+   const r = await fetch("https://api-hgb.l2cl.link/api/dev/games/onmyoji/elements/check", { method: "POST", credentials: "include",
+     headers: { "X-YYS-Request": "1", "Content-Type": "application/json" },
+     body: JSON.stringify({ library: g.target.library, resources: g.resources.map(x => x.id) }) }).then(r => r.json());
+   ```
+3. 存成文件后跑 `python3 tools/element_ledger.py update 结果.json`，提交 `checks/elements.json`。
+4. 本地 `python3 tools/element_ledger.py check` 通过再开 PR。认不到就按样本改元素的位置或文字，不要拿别的页面的样本凑。
