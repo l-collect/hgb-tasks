@@ -78,6 +78,9 @@ jobs:
           print(f"✓ 静态校验通过：{len(task_files)} 个任务脚本，{len(snippet_files)} 个公共片段，{verified_tpl} 张模板 PNG SHA-256 一致")
           PY
 
+      - name: Elements used by scripts were seen on their own page's samples (checks/elements.json)
+        run: python3 "$GITHUB_WORKSPACE/tasks/tools/element_ledger.py" check
+
       - name: Set up JDK 17
         if: env.ENGINE_TOKEN != ''
         env:
