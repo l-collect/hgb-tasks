@@ -704,1155 +704,118 @@
           "51,10#B6B6FF"
         ]
       },
-      "states": [
-        {
-          "id": "courtyard",
-          "name": "庭院",
-          "present": [
-            {
-              "template": "mail-icon",
-              "minimumScore": 0.85,
-              "within": [
-                1536,
-                0,
-                384,
-                140
-              ],
-              "anchor": "el:ui:右上"
-            }
-          ],
-          "text": [
-            {
-              "text": "探索",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                100,
-                700,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:scene"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "今日最佳奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                740,
-                630,
-                440,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "累计奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                680,
-                730,
-                200,
-                70
-              ],
-              "contains": true,
-              "anchor": "el:ui:中下"
-            },
-            {
-              "text": "庭院事务",
-              "minimumConfidence": 0.8,
-              "within": [
-                380,
-                50,
-                400,
-                110
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "点击任意位置继续",
-              "minimumConfidence": 0.8,
-              "within": [
-                640,
-                650,
-                640,
-                140
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ]
-        },
-        {
-          "id": "login",
-          "name": "登录页",
-          "text": [
-            {
-              "text": "进入游戏",
-              "minimumConfidence": 0.75,
-              "within": [
-                720,
-                820,
-                480,
-                140
-              ],
-              "contains": true,
-              "anchor": "el:ui:中下"
-            },
-            {
-              "text": "用户协议",
-              "minimumConfidence": 0.75,
-              "within": [
-                1596,
-                0,
-                324,
-                85
-              ],
-              "contains": true,
-              "anchor": "el:ui:右上"
-            }
-          ]
-        },
-        {
-          "id": "explore",
-          "name": "探索地图",
-          "text": [
-            {
-              "text": "主线",
-              "minimumConfidence": 0.8,
-              "within": [
-                1576,
-                230,
-                180,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:右上"
-            },
-            {
-              "text": "结界突破",
-              "minimumConfidence": 0.8,
-              "within": [
-                80,
-                960,
-                480,
-                110
-              ],
-              "contains": true,
-              "anchor": "el:ui:左下"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "悬赏目标",
-              "minimumConfidence": 0.8,
-              "within": [
-                940,
-                230,
-                500,
-                70
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ]
-        },
-        {
-          "id": "realm-breach",
-          "name": "结界突破",
-          "text": [
-            {
-              "text": "阴阳寮",
-              "minimumConfidence": 0.8,
-              "within": [
-                1790,
-                550,
-                110,
-                150
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "队伍预设",
-              "minimumConfidence": 0.8,
-              "within": [
-                1730,
-                840,
-                190,
-                80
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "确定",
-              "minimumConfidence": 0.8,
-              "within": [
-                960,
-                590,
-                320,
-                120
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ]
-        },
-        {
-          "id": "bounty-list",
-          "name": "悬赏封印",
-          "text": [
-            {
-              "text": "封印",
-              "minimumConfidence": 0.8,
-              "within": [
-                840,
-                60,
-                300,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "刷新",
-              "minimumConfidence": 0.8,
-              "within": [
-                710,
-                890,
-                500,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "悬赏目标",
-              "minimumConfidence": 0.8,
-              "within": [
-                940,
-                230,
-                500,
-                70
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ]
-        },
-        {
-          "id": "shop",
-          "name": "商店",
-          "present": [
-            {
-              "template": "home-icon",
-              "minimumScore": 0.8,
-              "within": [
-                104,
-                0,
-                160,
-                120
-              ],
-              "anchor": "el:ui:左上"
-            }
-          ],
-          "text": [
-            {
-              "text": "礼包屋",
-              "minimumConfidence": 0.8,
-              "within": [
-                1496,
-                960,
-                300,
-                100
-              ],
-              "contains": true,
-              "anchor": "el:ui:中下"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "取消",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                650,
-                800,
-                120
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "确定",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                650,
-                800,
-                120
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "御行达摩的赠礼",
-              "minimumConfidence": 0.8,
-              "within": [
-                260,
-                230,
-                500,
-                130
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ]
-        },
-        {
-          "id": "gift-daily",
-          "name": "礼包屋日常",
-          "present": [
-            {
-              "template": "home-icon",
-              "minimumScore": 0.8,
-              "within": [
-                104,
-                0,
-                160,
-                120
-              ],
-              "anchor": "el:ui:左上"
-            }
-          ],
-          "text": [
-            {
-              "text": "礼包屋",
-              "minimumConfidence": 0.8,
-              "within": [
-                1496,
-                960,
-                300,
-                100
-              ],
-              "contains": true,
-              "anchor": "el:ui:中下"
-            },
-            {
-              "text": "每日礼包",
-              "minimumConfidence": 0.8,
-              "within": [
-                200,
-                180,
-                320,
-                100
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "取消",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                650,
-                800,
-                120
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "确定",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                650,
-                800,
-                120
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "御行达摩的赠礼",
-              "minimumConfidence": 0.8,
-              "within": [
-                260,
-                230,
-                500,
-                130
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ]
-        },
-        {
-          "id": "flower",
-          "name": "花合战",
-          "text": [
-            {
-              "text": "花合战",
-              "minimumConfidence": 0.8,
-              "within": [
-                124,
-                20,
-                220,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:左上"
-            },
-            {
-              "text": "奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                1770,
-                270,
-                110,
-                150
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "选择",
-              "minimumConfidence": 0.8,
-              "within": [
-                840,
-                640,
-                240,
-                110
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ]
-        },
-        {
-          "id": "mail",
-          "name": "邮箱",
-          "text": [
-            {
-              "text": "一键已读",
-              "minimumConfidence": 0.8,
-              "within": [
-                250,
-                895,
-                240,
-                80
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "邮件",
-              "minimumConfidence": 0.8,
-              "within": [
-                1750,
-                290,
-                140,
-                460
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "全部领取",
-              "minimumConfidence": 0.8,
-              "within": [
-                740,
-                80,
-                420,
-                110
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ]
-        },
-        {
-          "id": "friends",
-          "name": "好友",
-          "text": [
-            {
-              "text": "好友",
-              "minimumConfidence": 0.8,
-              "within": [
-                1780,
-                230,
-                110,
-                170
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "送信",
-              "minimumConfidence": 0.8,
-              "within": [
-                1515,
-                885,
-                200,
-                95
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ]
-        },
-        {
-          "id": "guild",
-          "name": "阴阳寮",
-          "present": [
-            {
-              "template": "realm-back",
-              "minimumScore": 0.85,
-              "within": [
-                0,
-                0,
-                204,
-                130
-              ],
-              "anchor": "el:ui:左上"
-            }
-          ],
-          "text": [
-            {
-              "text": "寮信息",
-              "minimumConfidence": 0.8,
-              "within": [
-                1676,
-                990,
-                244,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:右下"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            },
-            {
-              "text": "资金领取",
-              "minimumConfidence": 0.8,
-              "within": [
-                300,
-                890,
-                300,
-                100
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ]
-        },
-        {
-          "id": "guild-shrine",
-          "name": "阴阳寮神社",
-          "present": [
-            {
-              "template": "realm-back",
-              "minimumScore": 0.85,
-              "within": [
-                0,
-                0,
-                204,
-                130
-              ],
-              "anchor": "el:ui:左上"
-            }
-          ],
-          "text": [
-            {
-              "text": "功勋商店",
-              "minimumConfidence": 0.8,
-              "within": [
-                124,
-                140,
-                1672,
-                780
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "集体任务",
-              "minimumConfidence": 0.8,
-              "within": [
-                124,
-                140,
-                1672,
-                780
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ]
-        },
-        {
-          "id": "realm",
-          "name": "结界",
-          "present": [
-            {
-              "template": "realm-back",
-              "minimumScore": 0.85,
-              "within": [
-                0,
-                0,
-                204,
-                130
-              ],
-              "anchor": "el:ui:左上"
-            },
-            {
-              "template": "realm-training",
-              "minimumScore": 0.8,
-              "within": [
-                760,
-                330,
-                320,
-                400
-              ],
-              "anchor": "el:scene"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "寮信息",
-              "minimumConfidence": 0.8,
-              "within": [
-                1676,
-                990,
-                244,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:右下"
-            },
-            {
-              "text": "体力食盒",
-              "minimumConfidence": 0.8,
-              "within": [
-                760,
-                110,
-                450,
-                140
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "经验酒壶",
-              "minimumConfidence": 0.8,
-              "within": [
-                760,
-                110,
-                450,
-                140
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "结界卡",
-              "minimumConfidence": 0.8,
-              "within": [
-                840,
-                50,
-                320,
-                100
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                660,
-                260,
-                600,
-                200
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ]
-        },
-        {
-          "id": "realm-training",
-          "name": "式神育成",
-          "present": [
-            {
-              "template": "page-back",
-              "minimumScore": 0.85,
-              "within": [
-                0,
-                0,
-                184,
-                180
-              ],
-              "anchor": "el:ui:左上"
-            }
-          ],
-          "text": [
-            {
-              "text": "式神育成",
-              "minimumConfidence": 0.8,
-              "within": [
-                64,
-                20,
-                340,
-                110
-              ],
-              "contains": true,
-              "anchor": "el:ui:左上"
-            },
-            {
-              "text": "式神录",
-              "minimumConfidence": 0.8,
-              "within": [
-                1686,
-                900,
-                180,
-                100
-              ],
-              "contains": true,
-              "anchor": "el:ui:右下"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "进入好友结界寄养式神",
-              "minimumConfidence": 0.8,
-              "within": [
-                1060,
-                140,
-                520,
-                90
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "确定",
-              "minimumConfidence": 0.8,
-              "within": [
-                980,
-                770,
-                260,
-                100
-              ],
-              "contains": true,
-              "anchor": "el:ui:中下"
-            }
-          ]
-        },
-        {
-          "id": "chapter-scene",
-          "name": "章节场景",
-          "text": [
-            {
-              "text": "自动挑战",
-              "minimumConfidence": 0.8,
-              "within": [
-                1620,
-                960,
-                190,
-                80
-              ],
-              "contains": true,
-              "anchor": "el:ui:中下"
-            },
-            {
-              "text": "固定阵容",
-              "minimumConfidence": 0.8,
-              "within": [
-                1390,
-                965,
-                170,
-                70
-              ],
-              "contains": true,
-              "anchor": "el:ui:中下"
-            }
-          ]
-        },
-        {
-          "id": "chapter-entry",
-          "name": "章节入口",
-          "text": [
-            {
-              "text": "探索",
-              "minimumConfidence": 0.8,
-              "within": [
-                1590,
-                840,
-                220,
-                190
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            },
-            {
-              "text": "组队",
-              "minimumConfidence": 0.8,
-              "within": [
-                1316,
-                860,
-                240,
-                140
-              ],
-              "contains": true,
-              "anchor": "el:ui:中中"
-            }
-          ]
-        },
-        {
-          "id": "area-boss",
-          "name": "地域鬼王",
-          "present": [
-            {
-              "template": "realm-back",
-              "minimumScore": 0.85,
-              "within": [
-                0,
-                0,
-                204,
-                130
-              ],
-              "anchor": "el:ui:左上"
-            }
-          ],
-          "text": [
-            {
-              "text": "筛选",
-              "minimumConfidence": 0.8,
-              "within": [
-                1590,
-                40,
-                220,
-                130
-              ],
-              "contains": true,
-              "anchor": "el:ui:右上"
-            }
-          ],
-          "absentText": [
-            {
-              "text": "获得奖励",
-              "minimumConfidence": 0.8,
-              "within": [
-                560,
-                150,
-                800,
-                320
-              ],
-              "contains": true,
-              "anchor": "el:ui:中上"
-            }
-          ]
-        },
-        {
-          "id": "demon",
-          "name": "逢魔页",
-          "present": [
-            {
-              "template": "realm-back",
-              "minimumScore": 0.85,
-              "within": [
-                0,
-                0,
-                204,
-                130
-              ],
-              "anchor": "el:ui:左上"
-            }
-          ],
-          "text": [
-            {
-              "text": "现世逢魔",
-              "minimumConfidence": 0.8,
-              "within": [
-                1000,
-                560,
-                920,
-                520
-              ],
-              "contains": true,
-              "anchor": "el:ui:右下"
-            }
-          ]
-        },
-        {
-          "id": "town",
-          "name": "町中页",
-          "text": [
-            {
-              "text": "秘卷书童",
-              "minimumConfidence": 0.8,
-              "within": [
-                0,
-                300,
-                1920,
-                240
-              ],
-              "contains": true,
-              "anchor": "el:span:中中"
-            }
-          ]
-        }
-      ],
+      "states": [],
       "pages": [
         {
           "id": "courtyard",
           "name": "庭院",
-          "state": "courtyard"
+          "state": "庭院"
         },
         {
           "id": "login",
           "name": "登录页",
-          "state": "login"
+          "state": "登录页"
         },
         {
           "id": "explore",
           "name": "探索地图",
-          "state": "explore",
+          "state": "探索地图",
           "priority": 10
         },
         {
           "id": "realm-breach",
           "name": "结界突破",
-          "state": "realm-breach",
+          "state": "结界突破",
           "priority": 10
         },
         {
           "id": "bounty-list",
           "name": "悬赏封印",
-          "state": "bounty-list",
+          "state": "悬赏封印",
           "priority": 10
         },
         {
           "id": "shop",
           "name": "商店",
-          "state": "shop",
+          "state": "商店",
           "priority": 10
         },
         {
           "id": "gift-daily",
           "name": "礼包屋日常",
-          "state": "gift-daily",
+          "state": "礼包屋日常",
           "priority": 20
         },
         {
           "id": "flower",
           "name": "花合战",
-          "state": "flower",
+          "state": "花合战",
           "priority": 10
         },
         {
           "id": "mail",
           "name": "邮箱",
-          "state": "mail",
+          "state": "邮箱",
           "priority": 10
         },
         {
           "id": "friends",
           "name": "好友",
-          "state": "friends",
+          "state": "好友",
           "priority": 10
         },
         {
           "id": "guild",
           "name": "阴阳寮",
-          "state": "guild",
+          "state": "阴阳寮",
           "priority": 10
         },
         {
           "id": "guild-shrine",
           "name": "阴阳寮神社",
-          "state": "guild-shrine",
+          "state": "阴阳寮神社",
           "priority": 10
         },
         {
           "id": "realm",
           "name": "结界",
-          "state": "realm",
+          "state": "结界",
           "priority": 10
         },
         {
           "id": "realm-training",
           "name": "式神育成",
-          "state": "realm-training",
+          "state": "式神育成",
           "priority": 20
         },
         {
           "id": "chapter-scene",
           "name": "章节场景",
-          "state": "chapter-scene",
+          "state": "章节场景",
           "priority": 10
         },
         {
           "id": "chapter-entry",
           "name": "章节入口",
-          "state": "chapter-entry",
+          "state": "章节入口",
           "priority": 10
         },
         {
           "id": "area-boss",
           "name": "地域鬼王",
-          "state": "area-boss",
+          "state": "地域鬼王",
           "priority": 10
         },
         {
           "id": "demon",
           "name": "逢魔页",
-          "state": "demon",
+          "state": "逢魔页",
           "priority": 10
         },
         {
           "id": "town",
           "name": "町中页",
-          "state": "town",
+          "state": "町中页",
           "priority": 10
         }
       ],
@@ -3923,11 +2886,41 @@
                   360
                 ],
                 "text": "失败"
+              },
+              "悬赏邀请标题": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "悬赏"
+              },
+              "请选择奖励": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "请选择奖励"
               }
             }
           },
           "庭院": {
-            "is": [],
+            "is": [
+              "探索灯笼",
+              "邮件图标·判定",
+              "没 公共.获得奖励",
+              "没 公共.今日最佳奖励",
+              "没 累计奖励·判定",
+              "没 庭院事务",
+              "没 点击任意位置继续·判定"
+            ],
             "elements": {
               "收起界面返回": {
                 "layer": "ui",
@@ -4540,11 +3533,48 @@
                 "template": "bounty-feng",
                 "minimumScore": 0.8,
                 "note": "庭院里悬赏封印入口：纸人头上的“封”字牌（外圈光圈会转，模板只取中间的字牌）。不同庭院皮肤位置不同，所以按图找，不按木牌偏移"
+              },
+              "邮件图标·判定": {
+                "layer": "ui",
+                "anchor": "右上",
+                "box": [
+                  1536,
+                  0,
+                  384,
+                  140
+                ],
+                "template": "mail-icon"
+              },
+              "累计奖励·判定": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  680,
+                  730,
+                  200,
+                  70
+                ],
+                "text": "累计奖励"
+              },
+              "点击任意位置继续·判定": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  640,
+                  650,
+                  640,
+                  140
+                ],
+                "text": "点击任意位置继续"
               }
             }
           },
           "探索地图": {
-            "is": [],
+            "is": [
+              "追踪栏主线",
+              "结界突破·判定",
+              "没 悬赏详情.悬赏目标"
+            ],
             "elements": {
               "结界突破入口": {
                 "layer": "ui",
@@ -5038,11 +4068,28 @@
                   "tolerance": 40
                 },
                 "note": "地域鬼王「热门」列表第 3 行的挑战按钮是彩色（能打）。没解锁的鬼王按钮整个是灰的（这两点约 #393939），areaboss-challenge 模板对灰色也有 0.88，分不出来；实例 0 16:9 实测"
+              },
+              "结界突破·判定": {
+                "layer": "ui",
+                "anchor": "左下",
+                "box": [
+                  80,
+                  960,
+                  480,
+                  110
+                ],
+                "text": "结界突破"
               }
-            }
+            },
+            "priority": 10
           },
           "悬赏封印": {
-            "is": [],
+            "is": [
+              "封印标题",
+              "刷新·判定",
+              "没 悬赏详情.悬赏目标",
+              "没 公共.获得奖励"
+            ],
             "elements": {
               "封印标题": {
                 "layer": "ui",
@@ -5111,11 +4158,30 @@
                   160
                 ],
                 "text": "追踪"
+              },
+              "刷新·判定": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  710,
+                  890,
+                  500,
+                  90
+                ],
+                "text": "刷新",
+                "danger": "none",
+                "note": "只用来认页面，不点"
               }
-            }
+            },
+            "priority": 10
           },
           "阴阳寮": {
-            "is": [],
+            "is": [
+              "寮信息",
+              "公共.寮结界返回·取最上",
+              "没 公共.获得奖励",
+              "没 公共.资金领取"
+            ],
             "elements": {
               "招募中": {
                 "layer": "ui",
@@ -5184,10 +4250,16 @@
                 ],
                 "text": "提交"
               }
-            }
+            },
+            "priority": 10
           },
           "结界突破": {
-            "is": [],
+            "is": [
+              "寮页签",
+              "队伍预设",
+              "没 公共.获得奖励",
+              "没 公共.确定·模糊"
+            ],
             "elements": {
               "突破列表": {
                 "layer": "ui",
@@ -5407,11 +4479,30 @@
                   150
                 ],
                 "text": "阴阳寮"
+              },
+              "队伍预设": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1730,
+                  840,
+                  190,
+                  80
+                ],
+                "text": "队伍预设"
               }
-            }
+            },
+            "priority": 10
           },
           "商店": {
-            "is": [],
+            "is": [
+              "礼包屋",
+              "公共.回庭院图标",
+              "没 公共.取消",
+              "没 确定·判定",
+              "没 公共.获得奖励",
+              "没 礼包屋日常.御行达摩的赠礼"
+            ],
             "elements": {
               "礼包屋入口": {
                 "layer": "ui",
@@ -5439,9 +4530,36 @@
                 "exact": true,
                 "danger": "none",
                 "note": "商店底部栏的“杂货铺”页签，只切换页面"
+              },
+              "礼包屋": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  1496,
+                  960,
+                  300,
+                  100
+                ],
+                "text": "礼包屋",
+                "danger": "none",
+                "note": "只用来认页面，不点"
+              },
+              "确定·判定": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  560,
+                  650,
+                  800,
+                  120
+                ],
+                "text": "确定",
+                "danger": "none",
+                "note": "只用来认页面，不点"
               }
             },
-            "dangerZone": true
+            "dangerZone": true,
+            "priority": 10
           },
           "功勋商店": {
             "elements": {
@@ -5475,6 +4593,12 @@
             "dangerZone": true
           },
           "邮箱": {
+            "is": [
+              "一键已读",
+              "邮件",
+              "没 公共.获得奖励",
+              "没 全部领取·判定"
+            ],
             "elements": {
               "系统邮件": {
                 "layer": "ui",
@@ -5497,10 +4621,38 @@
                   80
                 ],
                 "text": "一键已读"
+              },
+              "邮件": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1750,
+                  290,
+                  140,
+                  460
+                ],
+                "text": "邮件"
+              },
+              "全部领取·判定": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  740,
+                  80,
+                  420,
+                  110
+                ],
+                "text": "全部领取"
               }
-            }
+            },
+            "priority": 10
           },
           "好友": {
+            "is": [
+              "右页签",
+              "送信",
+              "没 公共.获得奖励"
+            ],
             "elements": {
               "一键收取": {
                 "layer": "ui",
@@ -5534,8 +4686,20 @@
                   70
                 ],
                 "text": "情点"
+              },
+              "送信": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1515,
+                  885,
+                  200,
+                  95
+                ],
+                "text": "送信"
               }
-            }
+            },
+            "priority": 10
           },
           "宠物小屋": {
             "elements": {
@@ -5617,6 +4781,17 @@
                 "text": "进入",
                 "danger": "none",
                 "note": "进入本周秘闻副本的层页，不消耗东西"
+              },
+              "秘闻副本标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "秘闻副本"
               }
             }
           },
@@ -5715,10 +4890,35 @@
                 "text": "刷新",
                 "danger": "none",
                 "note": "组队大厅刷新队伍列表，免费；脚本不点它（S4 实测：16:9 文字在 704,907，4:3 与 21:9 都按 中中 走）"
+              },
+              "选中金币妖怪": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  560,
+                  165,
+                  420,
+                  130
+                ],
+                "text": "金币妖怪"
+              },
+              "选中经验妖怪": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  560,
+                  165,
+                  420,
+                  130
+                ],
+                "text": "经验妖怪"
               }
             }
           },
           "组队房间": {
+            "is": [
+              "协战队伍标题"
+            ],
             "elements": {
               "房间挑战": {
                 "layer": "ui",
@@ -5733,6 +4933,17 @@
                 "minimumScore": 0.75,
                 "danger": "none",
                 "note": "协战房间队长的“挑战”，竖排书法字认不出，所以认图（4:3 存图 ≥0.95，别的 4:3 存图抽 400 张 ≤0.36；16:9、21:9 没有存图）；开打消耗体力属日常刷本，体力不足由流程的 结束 体力不足 处理"
+              },
+              "协战队伍标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "协战队伍"
               }
             }
           },
@@ -5754,6 +4965,9 @@
             }
           },
           "御灵之境": {
+            "is": [
+              "御灵标题"
+            ],
             "elements": {
               "暗神龙": {
                 "layer": "ui",
@@ -5802,10 +5016,24 @@
                 ],
                 "template": "goryou-peacock",
                 "note": "御灵之境卡片上的名字书法；21:9 实测，卡片随居中面板排布（与上游 16:9 偏移一致）"
+              },
+              "御灵标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "御灵"
               }
             }
           },
           "式神委派": {
+            "is": [
+              "委派标题"
+            ],
             "elements": {
               "任务列表": {
                 "layer": "ui",
@@ -5858,10 +5086,35 @@
                 ],
                 "text": "委派奖励",
                 "note": "领完委派奖励弹出的“顺利达成”结算层里的小标题（标题本身是书法字读不出；21:9 实测 x≈1241,y≈614）；点它关闭结算层"
+              },
+              "委派标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "式神委派"
+              },
+              "剧情跳过": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  860,
+                  740,
+                  360,
+                  130
+                ],
+                "text": "跳过"
               }
             }
           },
           "觉醒之塔": {
+            "is": [
+              "觉醒标题"
+            ],
             "elements": {
               "火麒麟牌": {
                 "layer": "ui",
@@ -6108,10 +5361,24 @@
                   "tolerance": 45
                 },
                 "note": "选中的那层底下有红色笔刷"
+              },
+              "觉醒标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "觉醒"
               }
             }
           },
           "斗技大厅": {
+            "is": [
+              "斗技标题"
+            ],
             "elements": {
               "战按钮": {
                 "layer": "ui",
@@ -6126,11 +5393,35 @@
                 "minimumScore": 0.75,
                 "danger": "none",
                 "note": "大厅右下的“战”。段位保护用掉后罩子会碎，裂纹让字认不出，所以认图。三种比例 6606 张存图：大厅 ≥0.87，别处 ≤0.35；未开放时是“练”，没有存图"
+              },
+              "斗技标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "斗技"
+              },
+              "练": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1556,
+                  780,
+                  364,
+                  260
+                ],
+                "text": "练"
               }
             }
           },
           "契灵之境": {
-            "is": [],
+            "is": [
+              "契灵标题"
+            ],
             "elements": {
               "稍后集结": {
                 "layer": "screen",
@@ -6143,6 +5434,17 @@
                 "text": "稍后集结",
                 "danger": "none",
                 "note": "探查后的首领弹窗，文字取自开源脚本 MaaYYs，没有自己的存图：先在全屏找字，待采图后收紧框和锚点"
+              },
+              "契灵标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "契灵之境"
               }
             }
           },
@@ -6211,7 +5513,9 @@
             }
           },
           "御魂页": {
-            "is": [],
+            "is": [
+              "御魂标题"
+            ],
             "dangerZone": true,
             "elements": {
               "贪吃鬼入口": {
@@ -6226,6 +5530,32 @@
                 "text": "贪吃鬼",
                 "danger": "none",
                 "note": "右侧灯笼列最下一盏，只打开贪吃鬼小屋。S21（2400×1080）12-10 截图量的，换算到 1920 参考系（居中右移 240、贴右右移 365）"
+              },
+              "御魂标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "御魂",
+                "danger": "none",
+                "note": "只用来认页面，不点"
+              },
+              "御魂方案": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  0,
+                  960,
+                  1920,
+                  120
+                ],
+                "text": "御魂方案",
+                "danger": "none",
+                "note": "只用来认页面，不点"
               }
             }
           },
@@ -6322,7 +5652,10 @@
             }
           },
           "章节入口": {
-            "is": [],
+            "is": [
+              "探索按钮",
+              "组队"
+            ],
             "elements": {
               "探索按钮": {
                 "layer": "ui",
@@ -6373,11 +5706,26 @@
                   ],
                   "tolerance": 30
                 }
+              },
+              "组队": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1316,
+                  860,
+                  240,
+                  140
+                ],
+                "text": "组队"
               }
-            }
+            },
+            "priority": 10
           },
           "章节场景": {
-            "is": [],
+            "is": [
+              "自动挑战",
+              "固定阵容"
+            ],
             "elements": {
               "自动挑战": {
                 "layer": "ui",
@@ -6519,11 +5867,25 @@
                 "pick": "left",
                 "danger": "none",
                 "note": "章节场景里普通怪头上的蓝柄战斗图标（约 1.0）；首领的红柄图标约 0.53，低于门槛，不会被选中"
+              },
+              "固定阵容": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  1390,
+                  965,
+                  170,
+                  70
+                ],
+                "text": "固定阵容"
               }
-            }
+            },
+            "priority": 10
           },
           "町中页": {
-            "is": [],
+            "is": [
+              "秘卷书童"
+            ],
             "elements": {
               "秘卷书童": {
                 "layer": "span",
@@ -6537,7 +5899,8 @@
                 "text": "秘卷书童",
                 "note": "町中常驻标签；町中随镜头横向滚动（4:3 实测 x≈565–690），横跨整行找"
               }
-            }
+            },
+            "priority": 10
           },
           "结界卡": {
             "is": [],
@@ -6743,7 +6106,12 @@
             }
           },
           "花合战": {
-            "is": [],
+            "is": [
+              "花合战标题",
+              "奖励页签",
+              "没 公共.获得奖励",
+              "没 选择·货币"
+            ],
             "elements": {
               "全部领取按钮": {
                 "layer": "ui",
@@ -6823,10 +6191,19 @@
                 ],
                 "text": "今日"
               }
-            }
+            },
+            "priority": 10
           },
           "礼包屋日常": {
-            "is": [],
+            "is": [
+              "商店.礼包屋",
+              "每日礼包",
+              "公共.回庭院图标",
+              "没 公共.取消",
+              "没 商店.确定·判定",
+              "没 公共.获得奖励",
+              "没 御行达摩的赠礼"
+            ],
             "elements": {
               "御行达摩的赠礼": {
                 "layer": "ui",
@@ -6878,10 +6255,14 @@
                 "danger": "none",
                 "note": "礼包屋右侧竖排灯笼标签“日常”，只切页签。新号上方多一个“限时”，标签整体下移，所以按字认，不按位置或灯笼模板"
               }
-            }
+            },
+            "priority": 20
           },
           "登录页": {
-            "is": [],
+            "is": [
+              "进入游戏",
+              "用户协议·判定"
+            ],
             "elements": {
               "选择区域": {
                 "layer": "ui",
@@ -6893,11 +6274,43 @@
                   140
                 ],
                 "text": "选择区域"
+              },
+              "进入游戏": {
+                "layer": "ui",
+                "anchor": "中下",
+                "box": [
+                  720,
+                  820,
+                  480,
+                  140
+                ],
+                "text": "进入游戏",
+                "minimumConfidence": 0.75
+              },
+              "用户协议·判定": {
+                "layer": "ui",
+                "anchor": "右上",
+                "box": [
+                  1596,
+                  0,
+                  324,
+                  85
+                ],
+                "text": "用户协议",
+                "minimumConfidence": 0.75
               }
             }
           },
           "结界": {
-            "is": [],
+            "is": [
+              "公共.寮结界返回·取最上",
+              "育成入口",
+              "没 阴阳寮.寮信息",
+              "没 体力食盒",
+              "没 经验酒壶",
+              "没 结界卡.结界卡标题",
+              "没 公共.获得奖励·居中"
+            ],
             "elements": {
               "育成入口·宽": {
                 "layer": "scene",
@@ -7012,7 +6425,8 @@
                 ],
                 "text": "提取"
               }
-            }
+            },
+            "priority": 10
           },
           "悬赏详情": {
             "is": [],
@@ -7163,7 +6577,9 @@
             }
           },
           "百鬼夜行": {
-            "is": [],
+            "is": [
+              "百鬼夜行标题"
+            ],
             "elements": {
               "豆": {
                 "layer": "ui",
@@ -7175,11 +6591,27 @@
                   220
                 ],
                 "text": "豆"
+              },
+              "百鬼夜行标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "百鬼夜行"
               }
             }
           },
           "阴阳寮神社": {
-            "is": [],
+            "is": [
+              "功勋商店·判定",
+              "集体任务",
+              "公共.寮结界返回·取最上",
+              "没 公共.获得奖励"
+            ],
             "elements": {
               "寮活动挑战": {
                 "layer": "span",
@@ -7202,11 +6634,139 @@
                   260
                 ],
                 "text": "战报"
+              },
+              "功勋商店·判定": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "功勋商店"
+              },
+              "集体任务": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "集体任务"
+              },
+              "神社标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "神社"
+              },
+              "道馆入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "道馆"
+              },
+              "狩猎战入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "狩猎战"
+              },
+              "狭间暗域入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "狭间暗域"
+              },
+              "阴界之门入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "阴界之门"
+              },
+              "首领退治入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "首领退治"
+              },
+              "宴会入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "宴会"
+              },
+              "集体任务入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "集体任务"
+              },
+              "功勋商店入口": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "功勋商店"
               }
-            }
+            },
+            "priority": 10
           },
           "式神育成": {
-            "is": [],
+            "is": [
+              "育成标题",
+              "式神录",
+              "公共.页面返回",
+              "没 好友寄养列表",
+              "没 公共.确定·寄养"
+            ],
             "elements": {
               "育成标题": {
                 "layer": "ui",
@@ -7746,8 +7306,20 @@
                 ],
                 "text": "EXP",
                 "exact": true
+              },
+              "式神录": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1686,
+                  900,
+                  180,
+                  100
+                ],
+                "text": "式神录"
               }
-            }
+            },
+            "priority": 20
           },
           "英杰试炼": {
             "is": [],
@@ -7868,6 +7440,239 @@
                 "text": "召唤",
                 "danger": "spend",
                 "note": "超鬼王活动里召唤鬼王，消耗活动道具"
+              }
+            }
+          },
+          "地域鬼王": {
+            "is": [
+              "筛选",
+              "公共.寮结界返回·取最上",
+              "没 公共.获得奖励"
+            ],
+            "elements": {
+              "筛选": {
+                "layer": "ui",
+                "anchor": "右上",
+                "box": [
+                  1590,
+                  40,
+                  220,
+                  130
+                ],
+                "text": "筛选"
+              },
+              "热门页签": {
+                "layer": "ui",
+                "anchor": "右中",
+                "box": [
+                  1770,
+                  150,
+                  100,
+                  880
+                ],
+                "text": "热门"
+              }
+            },
+            "priority": 10
+          },
+          "逢魔页": {
+            "is": [
+              "现世逢魔",
+              "公共.寮结界返回·取最上"
+            ],
+            "elements": {
+              "现世逢魔": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1000,
+                  560,
+                  920,
+                  520
+                ],
+                "text": "现世逢魔"
+              }
+            },
+            "priority": 10
+          },
+          "协同斗技页": {
+            "is": [
+              "协同斗技标题"
+            ],
+            "elements": {
+              "协同斗技标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "协同斗技"
+              }
+            }
+          },
+          "式神图鉴页": {
+            "is": [
+              "图鉴标题"
+            ],
+            "elements": {
+              "图鉴标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "式神图鉴"
+              }
+            }
+          },
+          "六道之门": {
+            "is": [
+              "六道标题"
+            ],
+            "elements": {
+              "六道标题": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  0,
+                  0,
+                  404,
+                  140
+                ],
+                "text": "六道之门"
+              }
+            }
+          },
+          "狭间暗域": {
+            "is": [
+              "狭间战报"
+            ],
+            "elements": {
+              "狭间战报": {
+                "layer": "ui",
+                "anchor": "右中",
+                "box": [
+                  1680,
+                  460,
+                  240,
+                  240
+                ],
+                "text": "战报"
+              },
+              "分布标题": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  380,
+                  170,
+                  460,
+                  170
+                ],
+                "text": "分布"
+              },
+              "神龙暗域": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "神龙暗域"
+              },
+              "黑豹暗域": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "黑豹暗域"
+              },
+              "白藏主暗域": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "白藏主暗域"
+              },
+              "孔雀暗域": {
+                "layer": "span",
+                "anchor": "中中",
+                "box": [
+                  124,
+                  140,
+                  1672,
+                  780
+                ],
+                "text": "孔雀暗域"
+              }
+            }
+          },
+          "式神录预设": {
+            "is": [
+              "管理分组"
+            ],
+            "elements": {
+              "管理分组": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1596,
+                  910,
+                  324,
+                  165
+                ],
+                "text": "管理分组"
+              }
+            }
+          },
+          "道馆": {
+            "is": [
+              "道馆突破标题"
+            ],
+            "elements": {
+              "道馆突破标题": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  640,
+                  30,
+                  640,
+                  150
+                ],
+                "text": "道馆突破"
+              }
+            }
+          },
+          "设置面板": {
+            "is": [
+              "设置标题"
+            ],
+            "elements": {
+              "设置标题": {
+                "layer": "ui",
+                "anchor": "中上",
+                "box": [
+                  680,
+                  50,
+                  560,
+                  120
+                ],
+                "text": "设置"
               }
             }
           }
