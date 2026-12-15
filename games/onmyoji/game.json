@@ -7241,6 +7241,19 @@
                   130
                 ],
                 "text": "战斗"
+              },
+              "挑战按钮": {
+                "layer": "ui",
+                "anchor": "右下",
+                "note": "活动战斗页右下米白菱形牌上的毛笔字「挑战」（模板；书法字 OCR 读不出，12-15 S21 复核 43e1686c 因此 0 局）。命局无归罪狱试炼页 0.93，活动首页/地图/庭院/补给面板 ≤0.41",
+                "box": [
+                  1420,
+                  760,
+                  500,
+                  320
+                ],
+                "template": "event-challenge-btn",
+                "minimumScore": 0.8
               }
             }
           },
@@ -9181,6 +9194,12 @@
       "assetName": "event-battle-tag.88813fa9.png",
       "bytes": 6221,
       "sha256": "88813fa91953f94c041c88cac88832e2c126fd21eadf8f2abfdd830c0edf18c1"
+    },
+    {
+      "id": "event-challenge-btn",
+      "assetName": "event-challenge-btn.0b7b996c.png",
+      "bytes": 29808,
+      "sha256": "0b7b996cf89a791ff13d2d7f2e28c2da1d3165dc062c77668390f929057b4930"
     }
   ],
   "taskOrder": [
