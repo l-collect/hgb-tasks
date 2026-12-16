@@ -295,6 +295,11 @@
           "state": "庭院"
         },
         {
+          "id": "courtyard-idle",
+          "name": "庭院收起",
+          "state": "庭院收起"
+        },
+        {
           "id": "login",
           "name": "登录页",
           "state": "登录页"
@@ -581,6 +586,12 @@
           "from": "town",
           "to": "courtyard",
           "use": "兜底·町中返回"
+        },
+        {
+          "id": "rt-idle-courtyard",
+          "from": "courtyard-idle",
+          "to": "courtyard",
+          "use": "兜底·庭院闲置返回"
         }
       ],
       "fallbacks": [
@@ -3302,6 +3313,12 @@
                 "text": "点击任意位置继续"
               }
             }
+          },
+          "庭院收起": {
+            "is": [
+              "庭院.收起界面返回",
+              "没 庭院.邮件图标·判定"
+            ]
           },
           "探索地图": {
             "is": [
