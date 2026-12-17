@@ -9228,7 +9228,12 @@
         ],
         "description": "每天早上自动领齐签到、邮件、友情点、花合战与商店礼包，续上好友结界寄养，清理早班悬赏封印与结界突破。",
         "jitterMinutes": 10,
-        "latestStartMinutes": 60
+        "latestStartMinutes": 60,
+        "taskConfigs": {
+          "realm-breach": {
+            "returnHome": false
+          }
+        }
       },
       {
         "id": "midday-foster-duel",
@@ -9279,7 +9284,18 @@
         ],
         "description": "每日傍晚自动完成现世逢魔与密信答题、首领集结、地域鬼王、式神委派，并衔接 18:00 晚间悬赏与寄养续卡。",
         "jitterMinutes": 10,
-        "latestStartMinutes": 60
+        "latestStartMinutes": 60,
+        "taskConfigs": {
+          "daily-activities": {
+            "returnHome": false
+          },
+          "area-boss": {
+            "returnHome": false
+          },
+          "delegation": {
+            "returnHome": false
+          }
+        }
       },
       {
         "id": "guild-weekday-event",
@@ -9297,7 +9313,12 @@
         ],
         "description": "晚上 19 点左右进寮：狩猎战麒麟（周一至四开放），再打寮里选好的道馆。",
         "jitterMinutes": 5,
-        "latestStartMinutes": 30
+        "latestStartMinutes": 30,
+        "taskConfigs": {
+          "guild-kirin": {
+            "returnHome": false
+          }
+        }
       },
       {
         "id": "guild-weekend-event",
@@ -9315,7 +9336,15 @@
         ],
         "description": "晚上 19 点左右进寮：先进狭间暗域等寮长开（自己是寮长可在任务里打开“自己开启”），再打阴界之门和道馆。",
         "jitterMinutes": 5,
-        "latestStartMinutes": 30
+        "latestStartMinutes": 30,
+        "taskConfigs": {
+          "guild-abyss": {
+            "returnHome": false
+          },
+          "guild-twilight": {
+            "returnHome": false
+          }
+        }
       },
       {
         "id": "guild-saturday-retreat",
@@ -9371,7 +9400,20 @@
         "latestStartMinutes": 60,
         "taskConfigs": {
           "soul-farming": {
-            "rounds": 30
+            "rounds": 30,
+            "returnHome": false
+          },
+          "explore-chapter": {
+            "returnHome": false
+          },
+          "tako-nian": {
+            "returnHome": false
+          },
+          "realm-breach": {
+            "returnHome": false
+          },
+          "guild-breach": {
+            "returnHome": false
           }
         }
       },
@@ -9391,7 +9433,21 @@
         ],
         "description": "每周一上午刷完周常：秘闻副本、真·八岐大蛇、六道之门、英杰试炼，再打御灵。",
         "jitterMinutes": 15,
-        "latestStartMinutes": 90
+        "latestStartMinutes": 90,
+        "taskConfigs": {
+          "weekly-challenges": {
+            "returnHome": false
+          },
+          "weekly-orochi": {
+            "returnHome": false
+          },
+          "weekly-six-realms": {
+            "returnHome": false
+          },
+          "hero-trial": {
+            "returnHome": false
+          }
+        }
       },
       {
         "id": "weekly-wednesday-routine",
@@ -9408,7 +9464,18 @@
         ],
         "description": "每周三自动采购杂货铺黑蛋蓝票、寮功勋商店、式神图鉴每周分享领票，并喂食贪吃鬼整理弃置御魂。",
         "jitterMinutes": 15,
-        "latestStartMinutes": 90
+        "latestStartMinutes": 90,
+        "taskConfigs": {
+          "weekly-routine": {
+            "returnHome": false
+          },
+          "guild-shop": {
+            "returnHome": false
+          },
+          "share-collection": {
+            "returnHome": false
+          }
+        }
       },
       {
         "id": "version-event-farming",
