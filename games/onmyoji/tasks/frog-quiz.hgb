@@ -1,0 +1,210 @@
+名称: 对弈竞猜
+分类: battle
+优先级: 15
+说明: 对弈竞猜自动押注
+
+设置: [
+  {
+    "id": "soulPreset",
+    "label": "御魂预设",
+    "widget": "SINGLE_CHOICE",
+    "required": true,
+    "section": "御魂预设",
+    "description": "开战前换上这套御魂",
+    "recommended": "none",
+    "options": [
+      {
+        "value": "none",
+        "label": "不换"
+      },
+      {
+        "value": "1-1",
+        "label": "1 组 1 队"
+      },
+      {
+        "value": "1-2",
+        "label": "1 组 2 队"
+      },
+      {
+        "value": "1-3",
+        "label": "1 组 3 队"
+      },
+      {
+        "value": "1-4",
+        "label": "1 组 4 队"
+      },
+      {
+        "value": "2-1",
+        "label": "2 组 1 队"
+      },
+      {
+        "value": "2-2",
+        "label": "2 组 2 队"
+      },
+      {
+        "value": "2-3",
+        "label": "2 组 3 队"
+      },
+      {
+        "value": "2-4",
+        "label": "2 组 4 队"
+      },
+      {
+        "value": "3-1",
+        "label": "3 组 1 队"
+      },
+      {
+        "value": "3-2",
+        "label": "3 组 2 队"
+      },
+      {
+        "value": "3-3",
+        "label": "3 组 3 队"
+      },
+      {
+        "value": "3-4",
+        "label": "3 组 4 队"
+      },
+      {
+        "value": "4-1",
+        "label": "4 组 1 队"
+      },
+      {
+        "value": "4-2",
+        "label": "4 组 2 队"
+      },
+      {
+        "value": "4-3",
+        "label": "4 组 3 队"
+      },
+      {
+        "value": "4-4",
+        "label": "4 组 4 队"
+      },
+      {
+        "value": "5-1",
+        "label": "5 组 1 队"
+      },
+      {
+        "value": "5-2",
+        "label": "5 组 2 队"
+      },
+      {
+        "value": "5-3",
+        "label": "5 组 3 队"
+      },
+      {
+        "value": "5-4",
+        "label": "5 组 4 队"
+      },
+      {
+        "value": "6-1",
+        "label": "6 组 1 队"
+      },
+      {
+        "value": "6-2",
+        "label": "6 组 2 队"
+      },
+      {
+        "value": "6-3",
+        "label": "6 组 3 队"
+      },
+      {
+        "value": "6-4",
+        "label": "6 组 4 队"
+      },
+      {
+        "value": "7-1",
+        "label": "7 组 1 队"
+      },
+      {
+        "value": "7-2",
+        "label": "7 组 2 队"
+      },
+      {
+        "value": "7-3",
+        "label": "7 组 3 队"
+      },
+      {
+        "value": "7-4",
+        "label": "7 组 4 队"
+      }
+    ],
+    "stepId": "switch-soul"
+  },
+  {
+    "id": "eventType",
+    "label": "活动",
+    "widget": "SINGLE_CHOICE",
+    "required": true,
+    "section": "活动选择",
+    "recommended": "frogQuiz",
+    "options": [
+      {
+        "value": "frogQuiz",
+        "label": "对弈竞猜"
+      }
+    ],
+    "stepId": "run-version-event"
+  },
+  {
+    "id": "summonBoss",
+    "label": "自动召唤鬼王",
+    "widget": "SWITCH",
+    "section": "活动选择",
+    "description": "超鬼王：没有鬼王时自动点“召唤”（消耗活动道具）",
+    "recommended": true,
+    "stepId": "run-version-event"
+  },
+  {
+    "id": "rounds",
+    "label": "局数",
+    "widget": "NUMBER",
+    "required": true,
+    "unit": "局",
+    "minimum": 1,
+    "maximum": 100,
+    "step": 1,
+    "section": "活动选择",
+    "description": "爬塔和超鬼王用",
+    "recommended": 20,
+    "stepId": "run-version-event"
+  },
+  {
+    "id": "returnHome",
+    "label": "结束回庭院",
+    "widget": "SWITCH",
+    "section": "收尾",
+    "recommended": false,
+    "stepId": "return-courtyard"
+  }
+]
+
+=== switch-soul: 自动前往式神录切换御魂预设 ===
+[条件] soulPreset != "none"
+[超时] 90000ms
+[片段] 切御魂预设
+
+=== run-version-event: 按活动模式执行爬塔、超鬼王、竞猜或花车 ===
+[超时] 300000ms
+
+分情况
+  frogQuiz 设置.eventType = "frogQuiz"
+    用 进·町中
+    如果 版本活动.对弈竞猜入口 最多 5秒
+      点 版本活动.对弈竞猜入口
+    如果 "下一局"@弹窗按钮区 最多 3秒
+      点 "下一局"@弹窗按钮区
+    如果 版本活动.竞猜·左 最多 4秒
+      点 版本活动.竞猜·左
+      如果 版本活动.竞猜30万 最多 4秒
+        点 版本活动.竞猜30万
+        点 版本活动.竞猜·右 最多 4秒
+        点 "确定"@弹窗确认右侧 最多 4秒
+等 "挑战"@右下挑战区 或 庭院.探索灯笼 或 町中页.秘卷书童 最多 15秒
+结果 "已完成版本与限时活动执行"
+
+=== return-courtyard: 回到庭院 ===
+[重入] 重跑
+[条件] returnHome = true
+[片段] 退·子玩法回庭院
