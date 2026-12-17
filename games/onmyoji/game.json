@@ -646,6 +646,11 @@
           "use": "兜底·章节返回"
         },
         {
+          "id": "fb-blessing-close",
+          "name": "关闭好友吉闻面板",
+          "use": "兜底·关吉闻"
+        },
+        {
           "id": "fb-panel-close",
           "name": "关闭面板右上角红叉",
           "use": "兜底·点面板红叉"
