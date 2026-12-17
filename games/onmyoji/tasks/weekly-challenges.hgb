@@ -1,7 +1,7 @@
-名称: 每周秘闻、真蛇与六道
+名称: 秘闻副本
 分类: battle
 优先级: 12
-说明: 一站式完成每周刷新一次的高收益周常挑战：秘闻副本（竞速/百战 1～10 层连续通关）、真·八岐大蛇十层与六道之门（月之海）
+说明: 每周刷新的秘闻副本（竞速/百战）1～10 层连续通关；真·八岐大蛇、六道之门已拆成单独任务
 
 设置: [
   {
@@ -133,15 +133,6 @@
     "stepId": "switch-soul"
   },
   {
-    "id": "doSecret",
-    "label": "秘闻",
-    "widget": "SWITCH",
-    "section": "每周秘闻",
-    "description": "打本周秘闻 1～10 层",
-    "recommended": true,
-    "stepId": "clear-secret"
-  },
-  {
     "id": "maxLayers",
     "label": "层数",
     "widget": "SINGLE_CHOICE",
@@ -207,24 +198,6 @@
     "stepId": "clear-secret"
   },
   {
-    "id": "doTrueOrochi",
-    "label": "真蛇",
-    "widget": "SWITCH",
-    "section": "真蛇与六道",
-    "description": "地图上有入口就打十层",
-    "recommended": true,
-    "stepId": "clear-true-orochi"
-  },
-  {
-    "id": "doSixRealms",
-    "label": "六道之门",
-    "widget": "SWITCH",
-    "section": "真蛇与六道",
-    "description": "月之海周常",
-    "recommended": false,
-    "stepId": "clear-six-realms"
-  },
-  {
     "id": "returnHome",
     "label": "结束回庭院",
     "widget": "SWITCH",
@@ -240,7 +213,6 @@
 [片段] 切御魂预设
 
 === clear-secret: 前往秘闻副本并逐层通关 ===
-[条件] doSecret = true
 [超时] 300000ms
 
 流程 秘闻 最多 {maxLayers} 胜 最长 {maxMinutes}分钟 连败 {maxLosses} 次停
@@ -283,42 +255,6 @@
   收尾 连败 "打到第 {下一层} 层，连输 {连败} 次后停下{重做}"
   收尾 超时 "秘闻打了 {胜} 层，到 {分钟} 分钟上限停下{重做}"
   收尾 资源不足 "打到第 {下一层} 层，寿司不够停下{重做}"
-
-=== clear-true-orochi: 识别并挑战真·八岐大蛇 ===
-[条件] doTrueOrochi = true
-[超时] 300000ms
-
-去 探索地图
-如果 探索地图.真 最多 3秒
-  点 探索地图.真
-  如果 探索地图.秘闻入口挑战 最多 5秒
-    点 探索地图.秘闻入口挑战
-    如果 "确定"@弹窗确认右侧 最多 3秒
-      点 "确定"@弹窗确认右侧
-    如果 "创建"@弹窗按钮区 最多 5秒
-      点 "创建"@弹窗按钮区
-    如果 "挑战"@右下挑战区 最多 6秒
-      点 "挑战"@右下挑战区
-      用 战斗·单局自动与结算
-  结果 "已完成真·八岐大蛇挑战"
-否则
-  结果 "当前探索地图未出现真·八岐大蛇"
-等 探索地图 最多 12秒
-
-=== clear-six-realms: 前往六道之门挑战 ===
-[条件] doSixRealms = true
-[超时] 300000ms
-
-去 探索地图
-如果 探索地图.六道图标 最多 4秒
-  点 探索地图.六道图标
-  如果 "月之海"@弹窗正文区 最多 5秒
-    点 "月之海"@弹窗正文区
-  如果 "挑战"@右下挑战区 最多 5秒
-    点 "挑战"@右下挑战区
-    用 战斗·单局自动与结算
-结果 "已完成六道之门检查"
-等 探索地图 或 六道之门.六道标题 最多 12秒
 
 === return-courtyard: 回到庭院 ===
 [重入] 重跑
