@@ -118,7 +118,7 @@
     "widget": "SWITCH",
     "section": "宠物与寮日常",
     "description": "在捐赠记录里点「一键感谢并领取」：会用你的名义给送你碎片的寮友发感谢",
-    "recommended": false
+    "recommended": true
   },
   {
     "id": "wishDonateMax",
