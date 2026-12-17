@@ -9278,24 +9278,54 @@
         "latestStartMinutes": 60
       },
       {
-        "id": "guild-evening-event",
-        "name": "阴阳寮晚间活动",
+        "id": "guild-weekday-event",
+        "name": "寮活动·周一至周四",
         "days": [
           1,
           2,
           3,
-          4,
+          4
+        ],
+        "minuteOfDay": 1145,
+        "tasks": [
+          "guild-kirin",
+          "guild-dokan"
+        ],
+        "description": "晚上 19 点左右进寮：狩猎战麒麟（周一至四开放），再打寮里选好的道馆。",
+        "jitterMinutes": 5,
+        "latestStartMinutes": 30
+      },
+      {
+        "id": "guild-weekend-event",
+        "name": "寮活动·周五至周日",
+        "days": [
           5,
           6,
           7
         ],
         "minuteOfDay": 1145,
         "tasks": [
-          "guild-evening"
+          "guild-abyss",
+          "guild-twilight",
+          "guild-dokan"
         ],
-        "description": "晚间 19:00 把当晚开着的寮活动都走一遍：道馆突破、狩猎战麒麟（周一至四）、阴界之门（周五至日）、首领退治（周六）、狭间暗域（周五至日），寮宴会另有计划。",
+        "description": "晚上 19 点左右进寮：先进狭间暗域等寮长开（自己是寮长可在任务里打开“自己开启”），再打阴界之门和道馆。",
         "jitterMinutes": 5,
         "latestStartMinutes": 30
+      },
+      {
+        "id": "guild-saturday-retreat",
+        "name": "寮活动·周六首领退治",
+        "days": [
+          6
+        ],
+        "minuteOfDay": 630,
+        "tasks": [
+          "guild-retreat"
+        ],
+        "description": "首领退治只在周六 10:00-23:00 开放，上午打一局。",
+        "jitterMinutes": 10,
+        "latestStartMinutes": 60
       },
       {
         "id": "guild-banquet-event",
@@ -9307,7 +9337,7 @@
         "tasks": [
           "guild-banquet"
         ],
-        "description": "每个寮吃宴会的日子和时间不一样：照寮里的安排改成对应的星期几和开席前几分钟。",
+        "description": "每个寮吃宴会的日子和时间不一样（有的一周两场、有的一场）：照寮里的安排改星期和开席前几分钟，或复制一份排第二场。",
         "jitterMinutes": 0,
         "latestStartMinutes": 30
       },
@@ -9341,16 +9371,19 @@
       },
       {
         "id": "weekly-monday-challenges",
-        "name": "周一秘闻真蛇周常",
+        "name": "周一秘闻真蛇六道",
         "days": [
           1
         ],
         "minuteOfDay": 600,
         "tasks": [
           "weekly-challenges",
+          "weekly-orochi",
+          "weekly-six-realms",
+          "hero-trial",
           "spirit-realm"
         ],
-        "description": "每周一自动通关秘闻副本十层、八岐大蛇·真蛇、六道之门·月之海，并完成御灵、契灵与英杰试炼周常。",
+        "description": "每周一上午刷完周常：秘闻副本、真·八岐大蛇、六道之门、英杰试炼，再打御灵。",
         "jitterMinutes": 15,
         "latestStartMinutes": 90
       },
@@ -9903,11 +9936,18 @@
     "realm-breach",
     "soul-farming",
     "spirit-realm",
+    "hero-trial",
     "explore-chapter",
     "team-farming",
     "duel",
     "weekly-challenges",
-    "guild-evening",
+    "weekly-orochi",
+    "weekly-six-realms",
+    "guild-kirin",
+    "guild-twilight",
+    "guild-dokan",
+    "guild-abyss",
+    "guild-retreat",
     "guild-banquet",
     "version-event",
     "lineup-setup"

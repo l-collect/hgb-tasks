@@ -17,13 +17,20 @@
 | 5 | `games/onmyoji/tasks/weekly-routine.hgb` | **每周商店与资源整理** | 杂货铺（荣誉/勋章/魅力买黑蛋蓝票）、寮功勋商店、珍旅居千物宝库、神龛换御行达摩与五星奉为达摩、式神图鉴每周分享领蓝票、御魂贪吃鬼喂食 |
 | 6 | `games/onmyoji/tasks/realm-breach.hgb` | **结界突破** | 阴阳寮突破（2×2 矢量化网格扫描与翻页）+ 个人结界突破（3×3 九宫格扫描，支持退四打九保级与正常全清） |
 | 7 | `games/onmyoji/tasks/soul-farming.hgb` | **御魂与觉醒刷本** | 八岐大蛇（魂十/悲鸣魂土/神罚魂王）、业原火（贪/嗔/痴）、日轮之陨、永生之海、觉醒材料（火/风/水/雷麒麟） |
-| 8 | `games/onmyoji/tasks/spirit-realm.hgb` | **御灵、契灵与英杰试炼** | 御灵之境（壹～叁层）、契灵之境（自动探查发现契灵与连续结契）、英杰试炼（源赖光鬼兵演武/兵藏秘境/传承试炼） |
+| 8 | `games/onmyoji/tasks/spirit-realm.hgb` | **御灵与契灵** | 御灵之境（壹～叁层）、契灵之境（探查；结契还没做好） |
+| 8b | `games/onmyoji/tasks/hero-trial.hgb` | **英杰试炼** | 源赖光鬼兵演武或兵藏秘境，按局数循环挑战 |
 | 9 | `games/onmyoji/tasks/explore-chapter.hgb` | **章节探索与妖气** | 第二十八章（困28）内置自动挑战或手动滑屏、经验妖怪、金币妖怪、年兽、石距宝船 |
 | 10 | `games/onmyoji/tasks/team-farming.hgb` | **组队协战刷本** | 支持 **2人私密队 / 3人全自建队 / 2+1野人混合队**，主号建房自动联动唤醒 1～2 位协战小号跟车并同步收尾 |
 | 11 | `games/onmyoji/tasks/duel.hgb` | **自动斗技** | 支持单人荣誉挂机、正常自动上阵、自动退场刷名仕荣誉，以及 **周末双号协同斗技（自动上阵3式神）** |
-| 12 | `games/onmyoji/tasks/weekly-challenges.hgb` | **每周秘闻、真蛇与六道** | 秘闻副本每周挑战 1～10 层、八岐大蛇·真蛇十层、六道之门·月之海速刷 |
-| 13 | `games/onmyoji/tasks/guild-evening.hgb` | **阴阳寮晚间活动** | 一晚挨个走：狭间暗域（等寮长开，可选自己开）、道馆突破、狩猎战麒麟、阴界之门、首领退治 |
-| 13b | `games/onmyoji/tasks/guild-banquet.hgb` | **寮宴会** | 按计划选的日子进宴会挂机，时长可设 |
+| 12 | `games/onmyoji/tasks/weekly-challenges.hgb` | **秘闻副本** | 秘闻副本每周挑战 1～10 层 |
+| 12b | `games/onmyoji/tasks/weekly-orochi.hgb` | **真·八岐大蛇** | 探索地图出现真蛇时挑战一次 |
+| 12c | `games/onmyoji/tasks/weekly-six-realms.hgb` | **六道之门** | 月之海挑战一次 |
+| 13 | `games/onmyoji/tasks/guild-kirin.hgb` | **狩猎战·麒麟** | 周一至周四 |
+| 13b | `games/onmyoji/tasks/guild-twilight.hgb` | **阴界之门** | 周五至周日 |
+| 13c | `games/onmyoji/tasks/guild-dokan.hgb` | **道馆突破** | 打寮里选好的道馆 |
+| 13d | `games/onmyoji/tasks/guild-abyss.hgb` | **狭间暗域** | 周五至周日，进去等寮长开；可选自己开启 |
+| 13e | `games/onmyoji/tasks/guild-retreat.hgb` | **首领退治** | 周六 |
+| 13f | `games/onmyoji/tasks/guild-banquet.hgb` | **寮宴会** | 按计划选的日子进宴会挂机，时长可设 |
 | 14 | `games/onmyoji/tasks/version-event.hgb` | **版本与限时活动** | 月度版本活动爬塔、对弈竞猜自动押注、花合战巡游花车、超鬼王自动召唤与征伐 |
 | 15 | `games/onmyoji/tasks/game-lifecycle.hgb` | **游戏启动、更新与退出** | 周三维护热更巡检（自动处理下载更新、重新启动弹窗）、登录进庭院、以及安全退回登录界面释放占号 |
 | 16 | `games/onmyoji/tasks/lineup-setup.hgb` | **按攻略配阵容** | 用游戏内「阵容助手」官方推荐按本号式神御魂计算，存进式神录「攻略阵容」（第 7 组）第 1～4 套（御魂/觉醒/突破/御灵）；御魂刷本、结界突破的「队伍预设」设置在备战页套用 |
