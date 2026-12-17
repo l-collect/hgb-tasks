@@ -9293,8 +9293,22 @@
         "tasks": [
           "guild-evening"
         ],
-        "description": "晚间 19:00 自动参与狩猎战麒麟（周一至四）、阴界之门（周五至日）、道馆突破、狭间暗域、首领退治与寮宴会。",
+        "description": "晚间 19:00 把当晚开着的寮活动都走一遍：道馆突破、狩猎战麒麟（周一至四）、阴界之门（周五至日）、首领退治（周六）、狭间暗域（周五至日），寮宴会另有计划。",
         "jitterMinutes": 5,
+        "latestStartMinutes": 30
+      },
+      {
+        "id": "guild-banquet-event",
+        "name": "寮宴会",
+        "days": [
+          6
+        ],
+        "minuteOfDay": 1195,
+        "tasks": [
+          "guild-banquet"
+        ],
+        "description": "每个寮吃宴会的日子和时间不一样：照寮里的安排改成对应的星期几和开席前几分钟。",
+        "jitterMinutes": 0,
         "latestStartMinutes": 30
       },
       {
@@ -9894,6 +9908,7 @@
     "duel",
     "weekly-challenges",
     "guild-evening",
+    "guild-banquet",
     "version-event",
     "lineup-setup"
   ],
