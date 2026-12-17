@@ -1,0 +1,228 @@
+名称: 超鬼王
+分类: battle
+优先级: 15
+说明: 超鬼王自动召唤与征伐
+
+设置: [
+  {
+    "id": "soulPreset",
+    "label": "御魂预设",
+    "widget": "SINGLE_CHOICE",
+    "required": true,
+    "section": "御魂预设",
+    "description": "开战前换上这套御魂",
+    "recommended": "none",
+    "options": [
+      {
+        "value": "none",
+        "label": "不换"
+      },
+      {
+        "value": "1-1",
+        "label": "1 组 1 队"
+      },
+      {
+        "value": "1-2",
+        "label": "1 组 2 队"
+      },
+      {
+        "value": "1-3",
+        "label": "1 组 3 队"
+      },
+      {
+        "value": "1-4",
+        "label": "1 组 4 队"
+      },
+      {
+        "value": "2-1",
+        "label": "2 组 1 队"
+      },
+      {
+        "value": "2-2",
+        "label": "2 组 2 队"
+      },
+      {
+        "value": "2-3",
+        "label": "2 组 3 队"
+      },
+      {
+        "value": "2-4",
+        "label": "2 组 4 队"
+      },
+      {
+        "value": "3-1",
+        "label": "3 组 1 队"
+      },
+      {
+        "value": "3-2",
+        "label": "3 组 2 队"
+      },
+      {
+        "value": "3-3",
+        "label": "3 组 3 队"
+      },
+      {
+        "value": "3-4",
+        "label": "3 组 4 队"
+      },
+      {
+        "value": "4-1",
+        "label": "4 组 1 队"
+      },
+      {
+        "value": "4-2",
+        "label": "4 组 2 队"
+      },
+      {
+        "value": "4-3",
+        "label": "4 组 3 队"
+      },
+      {
+        "value": "4-4",
+        "label": "4 组 4 队"
+      },
+      {
+        "value": "5-1",
+        "label": "5 组 1 队"
+      },
+      {
+        "value": "5-2",
+        "label": "5 组 2 队"
+      },
+      {
+        "value": "5-3",
+        "label": "5 组 3 队"
+      },
+      {
+        "value": "5-4",
+        "label": "5 组 4 队"
+      },
+      {
+        "value": "6-1",
+        "label": "6 组 1 队"
+      },
+      {
+        "value": "6-2",
+        "label": "6 组 2 队"
+      },
+      {
+        "value": "6-3",
+        "label": "6 组 3 队"
+      },
+      {
+        "value": "6-4",
+        "label": "6 组 4 队"
+      },
+      {
+        "value": "7-1",
+        "label": "7 组 1 队"
+      },
+      {
+        "value": "7-2",
+        "label": "7 组 2 队"
+      },
+      {
+        "value": "7-3",
+        "label": "7 组 3 队"
+      },
+      {
+        "value": "7-4",
+        "label": "7 组 4 队"
+      }
+    ],
+    "stepId": "switch-soul"
+  },
+  {
+    "id": "eventType",
+    "label": "活动",
+    "widget": "SINGLE_CHOICE",
+    "required": true,
+    "section": "活动选择",
+    "recommended": "uberBoss",
+    "options": [
+      {
+        "value": "uberBoss",
+        "label": "超鬼王"
+      }
+    ],
+    "stepId": "run-version-event"
+  },
+  {
+    "id": "summonBoss",
+    "label": "自动召唤鬼王",
+    "widget": "SWITCH",
+    "section": "活动选择",
+    "description": "超鬼王：没有鬼王时自动点“召唤”（消耗活动道具）",
+    "recommended": true,
+    "stepId": "run-version-event"
+  },
+  {
+    "id": "rounds",
+    "label": "局数",
+    "widget": "NUMBER",
+    "required": true,
+    "unit": "局",
+    "minimum": 1,
+    "maximum": 100,
+    "step": 1,
+    "section": "活动选择",
+    "description": "爬塔和超鬼王用",
+    "recommended": 20,
+    "stepId": "run-version-event"
+  },
+  {
+    "id": "returnHome",
+    "label": "结束回庭院",
+    "widget": "SWITCH",
+    "section": "收尾",
+    "recommended": false,
+    "stepId": "return-courtyard"
+  }
+]
+
+=== switch-soul: 自动前往式神录切换御魂预设 ===
+[条件] soulPreset != "none"
+[超时] 90000ms
+[片段] 切御魂预设
+
+=== run-version-event: 按活动模式执行爬塔、超鬼王、竞猜或花车 ===
+[超时] 300000ms
+
+分情况
+  uberBoss 设置.eventType = "uberBoss"
+    # 从庭院开跑时点右侧图标列里竖写「版本活动」的入口进去（认那串字样的模板，不认图标；每期图标和位置会变）；没有这个入口就记一句不打，别 20 轮全认不出判失败、触发熔断（12-10～12-12 S21 每天 2 次）
+    如果 庭院.收起界面返回 最多 2秒  # 庭院收起了界面（12-14 11:47 S21 就是这样开跑的，认不出庭院）
+      点 庭院.收起界面返回
+    如果 庭院 最多 3秒
+      如果 庭院.版本活动入口 最多 3秒
+        点 庭院.版本活动入口
+        等 "挑战"@右下挑战区 最多 10秒
+    如果 庭院 最多 2秒
+      结果 "停在庭院：右侧没有「版本活动」入口（活动没开或已结束），本次没打"
+    否则
+      反复 最多 {rounds} 次
+        分情况 最多 12秒
+          疲劳已满 版本活动.疲劳已满 且 没 "本次伤害"@弹窗正文区
+            结果 "超鬼王疲劳度已满，暂停征伐"
+            跳出
+          伤害结算 "本次伤害"@弹窗正文区
+            点 "本次伤害"@弹窗正文区 偏 -30,280 大小 120,80
+          召唤鬼王 版本活动.召唤鬼王 且 没 "挑战"@右下挑战区 且 没 版本活动.疲劳已满 且 没 "本次伤害"@弹窗正文区
+            如果 设置.summonBoss = 开
+              点 版本活动.召唤鬼王
+            否则
+              结果 "没开“自动召唤鬼王”，等鬼王出现"
+              跳出
+          开始挑战 "挑战"@右下挑战区 且 没 版本活动.疲劳已满 且 没 "本次伤害"@弹窗正文区
+            点 "挑战"@右下挑战区
+            用 战斗·单局自动与结算
+          停在庭院 庭院  # 开跑那 3 秒没认出庭院（12-15 03:45 S21 53ea25e0），后面才认得出：别在庭院里空转 20 轮判失败
+            结果 "停在庭院：这期没有超鬼王入口可进，本次没打"
+            跳出
+等 "挑战"@右下挑战区 或 庭院.探索灯笼 或 町中页.秘卷书童 最多 15秒
+结果 "已完成版本与限时活动执行"
+
+=== return-courtyard: 回到庭院 ===
+[重入] 重跑
+[条件] returnHome = true
+[片段] 退·子玩法回庭院

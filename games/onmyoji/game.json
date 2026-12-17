@@ -9221,8 +9221,10 @@
         "tasks": [
           "daily-tour",
           "shikigami-foster",
+          "place-card",
           "wanted-quests",
-          "realm-breach"
+          "realm-breach",
+          "guild-breach"
         ],
         "description": "每天早上自动领齐签到、邮件、友情点、花合战与商店礼包，续上好友结界寄养，清理早班悬赏封印与结界突破。",
         "jitterMinutes": 10,
@@ -9270,6 +9272,8 @@
         "minuteOfDay": 1050,
         "tasks": [
           "daily-activities",
+          "area-boss",
+          "delegation",
           "wanted-quests",
           "shikigami-foster"
         ],
@@ -9357,7 +9361,9 @@
         "tasks": [
           "soul-farming",
           "explore-chapter",
+          "tako-nian",
           "realm-breach",
+          "guild-breach",
           "shikigami-foster"
         ],
         "description": "晚间自动刷取御魂或觉醒副本、章节探索与石距年兽，清完积攒的突破券并完成睡前式神寄养。",
@@ -9395,7 +9401,10 @@
         ],
         "minuteOfDay": 720,
         "tasks": [
-          "weekly-routine"
+          "weekly-routine",
+          "guild-shop",
+          "share-collection",
+          "shrine-exchange"
         ],
         "description": "每周三自动采购杂货铺黑蛋蓝票、寮功勋商店、式神图鉴每周分享领票，并喂食贪吃鬼整理弃置御魂。",
         "jitterMinutes": 15,
@@ -9929,15 +9938,28 @@
     "game-lifecycle",
     "daily-tour",
     "shikigami-foster",
+    "place-card",
     "wanted-quests",
     "daily-activities",
+    "area-boss",
+    "delegation",
+    "hyakkiyakou",
     "weekly-routine",
+    "guild-shop",
+    "travel-shop",
+    "share-collection",
+    "shrine-exchange",
+    "feed-greedy-ghost",
     "soul-tidy",
     "realm-breach",
+    "guild-breach",
     "soul-farming",
     "spirit-realm",
     "hero-trial",
     "explore-chapter",
+    "exp-youkai",
+    "gold-youkai",
+    "tako-nian",
     "team-farming",
     "duel",
     "weekly-challenges",
@@ -9950,6 +9972,9 @@
     "guild-retreat",
     "guild-banquet",
     "version-event",
+    "uber-boss",
+    "frog-quiz",
+    "float-parade",
     "lineup-setup"
   ],
   "snippetOrder": [
