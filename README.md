@@ -23,7 +23,7 @@
 | 11 | `games/onmyoji/tasks/guild-shop.hgb` | **功勋商店** | 阴阳寮功勋商店每周采购 |
 | 12 | `games/onmyoji/tasks/travel-shop.hgb` | **千物宝库** | 珍旅居千物宝库每周采购 |
 | 13 | `games/onmyoji/tasks/share-collection.hgb` | **图鉴分享** | 式神图鉴每周分享领蓝票（只打开分享面板，不点分享渠道） |
-| 14 | `games/onmyoji/tasks/shrine-exchange.hgb` | **神龛兑换** | 神龛先换御行达摩，余额够再换五星奉为达摩；“换取”式神返魂绝不点 |
+| 14 | `games/onmyoji/tasks/shrine-exchange.hgb` | **神龛兑换** | 神龛先换御行达摩，余额够再换五星奉为达摩；开了「式神返魂」开关（默认关）再把 R、SR 整叠返魂换御札，跳过限定和单张，SSR/SP 不碰 |
 | 15 | `games/onmyoji/tasks/feed-greedy-ghost.hgb` | **贪吃鬼进食** | 贪吃鬼立即进食：只在“吃哪些弃置御魂”里 5 星没勾时才点，奉纳不做；默认关，要先打开开关 |
 | 16 | `games/onmyoji/tasks/soul-tidy.hgb` | **御魂整理** | 用账号「整理」里存的方案：弃置方案命中的标成已弃置（可恢复）、强化方案命中的批量强化（吃已弃置当材料）、奉纳页「已弃置」里长按选同星级未强化的奉纳换金币；带锁的、强化过的不碰 |
 | 17 | `games/onmyoji/tasks/realm-breach.hgb` | **个人结界突破** | 个人结界突破 3×3 九宫格扫描，支持退四打九保级、正常全清与自动刷新；可在突破页套用队伍预设 |
