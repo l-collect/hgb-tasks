@@ -9648,10 +9648,9 @@
         ],
         "minuteOfDay": 530,
         "tasks": [
-          "game-lifecycle",
-          "daily-tour"
+          "game-lifecycle"
         ],
-        "description": "每周三维护开服后自动拉起阴阳师完成热更下载、自重启与新版本公告关闭，并顺手收齐早间日常福利。",
+        "description": "周三维护结束后拉起游戏，下完热更、关掉新版本公告。早间日常巡检会排在它后面接着跑，这里不再重复领日常。",
         "jitterMinutes": 5,
         "latestStartMinutes": 60
       },
@@ -9740,9 +9739,10 @@
           "daily-activities",
           "area-boss",
           "delegation",
+          "hyakkiyakou",
           "wanted-quests"
         ],
-        "description": "每日傍晚自动完成现世逢魔与密信答题、首领集结、地域鬼王、式神委派，并衔接 18:00 晚间悬赏。",
+        "description": "每天傍晚做现世逢魔和密信答题、首领集结、地域鬼王、式神委派、百鬼夜行撒豆，再接 18:00 刷新的悬赏。",
         "jitterMinutes": 10,
         "latestStartMinutes": 60
       },
@@ -9870,7 +9870,7 @@
           "share-collection",
           "shrine-exchange"
         ],
-        "description": "每周三自动采购杂货铺黑蛋蓝票、寮功勋商店、式神图鉴每周分享领票，并喂食贪吃鬼整理弃置御魂。",
+        "description": "每周三采购杂货铺黑蛋蓝票和寮功勋商店，领式神图鉴每周分享的奖励，再去神龛换御行达摩和五星奉为达摩。",
         "jitterMinutes": 15,
         "latestStartMinutes": 90
       },
@@ -9890,7 +9890,7 @@
         "tasks": [
           "version-event"
         ],
-        "description": "大型版本活动期间按需开启，自动完成活动爬塔、超鬼王征伐、对弈竞猜押注与花合战花车。",
+        "description": "大型版本活动期间打开，每天中午从庭院进活动页按设定次数爬塔。超鬼王、对弈竞猜、花车巡游是单独的任务，需要时加进来。",
         "jitterMinutes": 10,
         "latestStartMinutes": 45
       },
