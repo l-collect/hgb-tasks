@@ -5491,20 +5491,6 @@
                 "exact": true,
                 "danger": "none",
                 "note": "排序筛选面板左列「稀有度」（S21 约 990,390），切回按稀有度分页签（全部/UR/SP/SSR/SR/R/N/素材），这是游戏默认。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）"
-              },
-              "六星页签": {
-                "layer": "ui",
-                "anchor": "左上",
-                "box": [
-                  100,
-                  180,
-                  400,
-                  80
-                ],
-                "text": "6星",
-                "exact": true,
-                "danger": "none",
-                "note": "按星级模式下页签行的「6星」（S21 约 305..370,205..240），只筛选列表。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）"
               }
             }
           },
