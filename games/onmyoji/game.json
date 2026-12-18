@@ -9670,19 +9670,18 @@
         "minuteOfDay": 450,
         "tasks": [
           "daily-tour",
-          "shikigami-foster",
           "place-card",
           "wanted-quests",
           "realm-breach",
           "guild-breach"
         ],
-        "description": "每天早上自动领齐签到、邮件、友情点、花合战与商店礼包，续上好友结界寄养，清理早班悬赏封印与结界突破。",
+        "description": "每天早上自动领齐签到、邮件、友情点、花合战与商店礼包，清理早班悬赏封印与结界突破。",
         "jitterMinutes": 10,
         "latestStartMinutes": 60
       },
       {
-        "id": "midday-foster-duel",
-        "name": "午间寄养与斗技",
+        "id": "foster-relay",
+        "name": "寄养（到期自动续放）",
         "days": [
           1,
           2,
@@ -9692,12 +9691,29 @@
           6,
           7
         ],
+        "minuteOfDay": 580,
+        "tasks": [
+          "shikigami-foster"
+        ],
+        "description": "单独排寄养：放卡成功 6 小时后自动再跑一次；还在寄养中或没放成 1 小时后重试，出错半小时后重试。设的时间只在接不上时兜底。",
+        "jitterMinutes": 0,
+        "latestStartMinutes": 60
+      },
+      {
+        "id": "midday-foster-duel",
+        "name": "午间斗技",
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
         "minuteOfDay": 735,
         "tasks": [
-          "shikigami-foster",
           "duel"
         ],
-        "description": "衔接 6 小时好友寄养续卡与 12:00 午间斗技开放窗口，自动补寄养并刷满每日斗技荣誉。",
+        "description": "工作日 12:00 斗技开放后刷满每日斗技荣誉；周末改由「周末双号协同斗技」14:00 组队打。",
         "jitterMinutes": 10,
         "latestStartMinutes": 45,
         "taskConfigs": {
@@ -9724,10 +9740,9 @@
           "daily-activities",
           "area-boss",
           "delegation",
-          "wanted-quests",
-          "shikigami-foster"
+          "wanted-quests"
         ],
-        "description": "每日傍晚自动完成现世逢魔与密信答题、首领集结、地域鬼王、式神委派，并衔接 18:00 晚间悬赏与寄养续卡。",
+        "description": "每日傍晚自动完成现世逢魔与密信答题、首领集结、地域鬼王、式神委派，并衔接 18:00 晚间悬赏。",
         "jitterMinutes": 10,
         "latestStartMinutes": 60
       },
@@ -9797,7 +9812,7 @@
       },
       {
         "id": "night-farming",
-        "name": "晚间体力刷本与睡前寄养",
+        "name": "晚间体力刷本",
         "days": [
           1,
           2,
@@ -9813,10 +9828,9 @@
           "explore-chapter",
           "tako-nian",
           "realm-breach",
-          "guild-breach",
-          "shikigami-foster"
+          "guild-breach"
         ],
-        "description": "晚间自动刷取御魂或觉醒副本、章节探索与石距年兽，清完积攒的突破券并完成睡前式神寄养。",
+        "description": "晚间自动刷取御魂或觉醒副本、章节探索与石距年兽，清完积攒的突破券。",
         "jitterMinutes": 15,
         "latestStartMinutes": 60,
         "taskConfigs": {
