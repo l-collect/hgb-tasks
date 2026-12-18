@@ -175,8 +175,8 @@
     "widget": "SINGLE_CHOICE",
     "required": true,
     "section": "狭间暗域",
-    "description": "每个暗域按精英、副将、首领的顺序打；奖励次数到上限的那类怪不再打",
-    "recommended": "peacock",
+    "description": "每个暗域按精英、副将、首领的顺序打，一只约 3 分半钟；30 分钟挑战期大约只够打完一个暗域，所以默认不打第二个",
+    "recommended": "none",
     "options": [
       {
         "value": "none",
