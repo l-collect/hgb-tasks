@@ -5449,6 +5449,62 @@
                 "pick": "top",
                 "danger": "none",
                 "note": "式神录里式神立绘下方的御魂六角环，点它进御魂页；没有文字。位置随式神名字长短上下浮动，所以框放宽。模板取自 S21（2400×1080）12-10 截图：式神录帧上 1.000，其他页面 ≤0.35。"
+              },
+              "排序按钮": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  560,
+                  60,
+                  400,
+                  180
+                ],
+                "template": "shiki-list-menu",
+                "minimumScore": 0.85,
+                "danger": "none",
+                "note": "式神列表右上「≡」，点开排序筛选面板（等级/星级/稀有度/入手顺序/式神名称），选一项面板自己收起。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）裁的模板，S21 图标 786..832,122..170（模板中心 809、底 170）。读「我的式神 N」用 偏 -464,-45 大小 170,47；稀有度页签用 偏 全部 -628、UR -538、SP -452、SSR -368、SR -280，dy 30，大小 60,40。庭院、御魂页 ≤0.59"
+              },
+              "排序星级": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  690,
+                  230,
+                  310,
+                  110
+                ],
+                "text": "星级",
+                "exact": true,
+                "danger": "none",
+                "note": "排序筛选面板左列「星级」（S21 约 990,280），切到按星级分页签（全部/6星/5星…）。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）"
+              },
+              "排序稀有度": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  690,
+                  345,
+                  310,
+                  100
+                ],
+                "text": "稀有度",
+                "exact": true,
+                "danger": "none",
+                "note": "排序筛选面板左列「稀有度」（S21 约 990,390），切回按稀有度分页签（全部/UR/SP/SSR/SR/R/N/素材），这是游戏默认。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）"
+              },
+              "六星页签": {
+                "layer": "ui",
+                "anchor": "左上",
+                "box": [
+                  100,
+                  180,
+                  400,
+                  80
+                ],
+                "text": "6星",
+                "exact": true,
+                "danger": "none",
+                "note": "按星级模式下页签行的「6星」（S21 约 305..370,205..240），只筛选列表。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）"
               }
             }
           },
@@ -9952,9 +10008,10 @@
           "weekly-routine",
           "guild-shop",
           "share-collection",
-          "shrine-exchange"
+          "shrine-exchange",
+          "shikigami-census"
         ],
-        "description": "每周三采购杂货铺黑蛋蓝票和寮功勋商店，领式神图鉴每周分享的奖励，再去神龛换御行达摩和五星奉为达摩。",
+        "description": "每周三采购杂货铺黑蛋蓝票和寮功勋商店，领式神图鉴每周分享的奖励，再去神龛换御行达摩和五星奉为达摩，最后数一遍 UR/SP/SSR/SR、6 星和御魂件数。",
         "jitterMinutes": 15,
         "latestStartMinutes": 90
       },
@@ -10522,6 +10579,12 @@
       "assetName": "soul-blue-icon.2fa647c8.png",
       "bytes": 3314,
       "sha256": "2fa647c8e6e843c041112d5e9a0708fd44670edce20ce92356896a020d3838c2"
+    },
+    {
+      "id": "shiki-list-menu",
+      "assetName": "shiki-list-menu.ec63093e.png",
+      "bytes": 2136,
+      "sha256": "ec63093e0c2f76772a2026d2f328abcc326091a16e62a16f0d9d94955b2b4a89"
     }
   ],
   "taskOrder": [
