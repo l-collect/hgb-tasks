@@ -4565,25 +4565,27 @@
                 "layer": "ui",
                 "anchor": "右下",
                 "box": [
-                  1735,
-                  892,
-                  128,
-                  128
+                  1500,
+                  860,
+                  240,
+                  190
                 ],
                 "template": "pet-menu",
-                "minimumScore": 0.85
+                "minimumScore": 0.85,
+                "note": "底栏最右爪印（12-18 S21 样本 宠物小屋·爪子菜单 中心约 2110,955：这页 UI 留了左右安全边，引擎按 +480 平移会找偏，框放宽）"
               },
               "宠物返回": {
                 "layer": "ui",
                 "anchor": "左上",
                 "box": [
-                  22,
-                  8,
-                  110,
-                  104
+                  0,
+                  0,
+                  330,
+                  150
                 ],
                 "template": "pet-back",
-                "minimumScore": 0.85
+                "minimumScore": 0.85,
+                "note": "左上返回箭头（S21 约 196,64，这页 UI 留了安全边，框放宽）"
               },
               "小屋标题": {
                 "layer": "ui",
@@ -4608,6 +4610,20 @@
                 "text": "快速喂养",
                 "danger": "none",
                 "note": "宠物小屋的快速喂养只消耗宠物口粮，不涉及御魂和式神"
+              },
+              "快速喂养图标": {
+                "layer": "ui",
+                "anchor": "右下",
+                "box": [
+                  1070,
+                  885,
+                  250,
+                  125
+                ],
+                "template": "pet-quick-feed",
+                "minimumScore": 0.85,
+                "danger": "none",
+                "note": "底栏「快速喂养」图标盘子中间（12-18 S21 样本 宠物小屋·爪子菜单 [1663,933,44,40]）；底栏字连成一行，按字或按标题推位置都点歪过（点到拜访好友）。只消耗宠物口粮"
               },
               "快速喂养标题": {
                 "layer": "ui",
@@ -10110,6 +10126,12 @@
       "assetName": "pet-menu.48aa5054.png",
       "bytes": 10667,
       "sha256": "48aa505471186af2bf49696481e75725517fc98bf3bbbaa28e653d3c4769cf91"
+    },
+    {
+      "id": "pet-quick-feed",
+      "assetName": "pet-quick-feed.cca1f99b.png",
+      "bytes": 4817,
+      "sha256": "cca1f99b9c9d6834237d1f8bf36a8e9d4a66be6c43b06f8a3b282069bef0dec2"
     },
     {
       "id": "pet-back",
