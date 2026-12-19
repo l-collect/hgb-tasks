@@ -9794,8 +9794,8 @@
         "latestStartMinutes": 30
       },
       {
-        "id": "night-farming",
-        "name": "晚间体力刷本",
+        "id": "evening-soul-farming",
+        "name": "晚间刷御魂",
         "days": [
           1,
           2,
@@ -9807,7 +9807,31 @@
         ],
         "minuteOfDay": 1200,
         "tasks": [
-          "soul-farming",
+          "soul-farming"
+        ],
+        "description": "晚上 20:00 刷御魂。不是每天都要：今天的御魂不想要就在星期里去掉这天，或者临时停用；组队刷时停用它，改开「多号协同组队刷本」。",
+        "jitterMinutes": 5,
+        "latestStartMinutes": 60,
+        "taskConfigs": {
+          "soul-farming": {
+            "rounds": 30
+          }
+        }
+      },
+      {
+        "id": "night-farming",
+        "name": "晚间收尾",
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "minuteOfDay": 1205,
+        "tasks": [
           "realm-breach",
           "guild-breach",
           "weekly-orochi",
@@ -9816,13 +9840,10 @@
           "shikigami-foster",
           "soul-tidy"
         ],
-        "description": "晚上 20:00 刷御魂（开了多号组队就把这里的刷御魂去掉），刷完再清一轮突破；地图上刷出真蛇就顺手打掉这周的，再做章节探索和石距年兽，放第二轮寄养挂过夜，最后按强化方案强化到 +3、弃置并奉纳已弃置的御魂。",
+        "description": "20:05 排在刷御魂后面（那天不刷就直接开始）：清一轮突破；地图上刷出真蛇就顺手打掉这周的，再做章节探索和石距年兽，放第二轮寄养挂过夜，最后按强化方案强化到 +3、弃置并奉纳已弃置的御魂。",
         "jitterMinutes": 10,
         "latestStartMinutes": 60,
         "taskConfigs": {
-          "soul-farming": {
-            "rounds": 30
-          },
           "soul-tidy": {
             "batchStrengthen": true,
             "discardByPlan": true,
@@ -9900,7 +9921,7 @@
         "tasks": [
           "team-farming"
         ],
-        "description": "大小号 2 人或 3 人同心队准点同步：主号建房自动跨设备唤醒协战小号跟车刷满寮30，任一账号刷完同步收尾。定好固定队友后打开，同时把「晚间体力刷本」里的单刷御魂去掉。",
+        "description": "大小号 2 人或 3 人同心队准点同步：主号建房自动跨设备唤醒协战小号跟车刷满寮30，任一账号刷完同步收尾。定好固定队友后打开，同一天停用单刷的「晚间刷御魂」；不想要当天的御魂就两个都不开。",
         "jitterMinutes": 0,
         "latestStartMinutes": 30,
         "taskConfigs": {
