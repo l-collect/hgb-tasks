@@ -9791,37 +9791,18 @@
           6,
           7
         ],
-        "minuteOfDay": 450,
+        "minuteOfDay": 570,
         "tasks": [
           "daily-tour",
           "place-card",
           "wanted-quests",
           "realm-breach",
           "guild-breach",
+          "shikigami-foster",
           "account-ledger"
         ],
-        "description": "每天早上自动领齐签到、邮件、友情点、花合战与商店礼包，清理早班悬赏封印与结界突破，最后盘点金币、勾玉、体力、蓝票、魂和突破券。",
+        "description": "早上 9:30 一段：领齐签到、邮件、友情点、花合战与商店礼包，清早班悬赏和突破，放第一轮寄养，最后盘点金币、勾玉、体力、蓝票、魂和突破券。",
         "jitterMinutes": 10,
-        "latestStartMinutes": 60
-      },
-      {
-        "id": "foster-relay",
-        "name": "寄养（到期自动续放）",
-        "days": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
-        ],
-        "minuteOfDay": 580,
-        "tasks": [
-          "shikigami-foster"
-        ],
-        "description": "单独排寄养：放卡成功 6 小时后自动再跑一次；还在寄养中或没放成 1 小时后重试，出错半小时后重试。设的时间只在接不上时兜底。",
-        "jitterMinutes": 0,
         "latestStartMinutes": 60
       },
       {
@@ -9838,7 +9819,7 @@
         "tasks": [
           "duel"
         ],
-        "description": "工作日 12:00 斗技开放后刷满每日斗技荣誉；周末改由「周末双号协同斗技」14:00 组队打。",
+        "description": "中午 12:15 一段：工作日刷满每日斗技荣誉；周末改由「周末双号协同斗技」同一时间组队打。",
         "jitterMinutes": 10,
         "latestStartMinutes": 45,
         "taskConfigs": {
@@ -9860,7 +9841,7 @@
           6,
           7
         ],
-        "minuteOfDay": 1050,
+        "minuteOfDay": 1120,
         "tasks": [
           "daily-activities",
           "area-boss",
@@ -9868,9 +9849,9 @@
           "hyakkiyakou",
           "wanted-quests"
         ],
-        "description": "每天傍晚做现世逢魔和密信答题、首领集结、地域鬼王、式神委派、百鬼夜行撒豆，再接 18:00 刷新的悬赏。",
-        "jitterMinutes": 10,
-        "latestStartMinutes": 60
+        "description": "晚上 18:40 开始的一段：现世逢魔和密信答题、首领集结、地域鬼王、式神委派、百鬼夜行撒豆，再接 18:00 刷新的悬赏，做完正好 19 点进寮。",
+        "jitterMinutes": 5,
+        "latestStartMinutes": 30
       },
       {
         "id": "guild-weekday-event",
@@ -9914,12 +9895,12 @@
         "days": [
           6
         ],
-        "minuteOfDay": 630,
+        "minuteOfDay": 1225,
         "tasks": [
           "guild-retreat"
         ],
-        "description": "首领退治只在周六 10:00-23:00 开放，上午打一局。",
-        "jitterMinutes": 10,
+        "description": "首领退治只在周六 10:00-23:00 开放，排在晚间这一段里，组队后、刷本前打一局。",
+        "jitterMinutes": 5,
         "latestStartMinutes": 60
       },
       {
@@ -9948,16 +9929,17 @@
           6,
           7
         ],
-        "minuteOfDay": 1260,
+        "minuteOfDay": 1230,
         "tasks": [
           "soul-farming",
           "explore-chapter",
           "tako-nian",
           "realm-breach",
-          "guild-breach"
+          "guild-breach",
+          "shikigami-foster"
         ],
-        "description": "晚间自动刷取御魂或觉醒副本、章节探索与石距年兽，清完积攒的突破券。",
-        "jitterMinutes": 15,
+        "description": "晚间 20:30 接着刷御魂或觉醒副本、章节探索与石距年兽，清完积攒的突破券，最后放第二轮寄养挂过夜。",
+        "jitterMinutes": 10,
         "latestStartMinutes": 60,
         "taskConfigs": {
           "soul-farming": {
@@ -9971,7 +9953,7 @@
         "days": [
           1
         ],
-        "minuteOfDay": 600,
+        "minuteOfDay": 585,
         "tasks": [
           "weekly-challenges",
           "weekly-orochi",
@@ -9979,7 +9961,7 @@
           "hero-trial",
           "spirit-realm"
         ],
-        "description": "每周一上午刷完周常：秘闻副本、真·八岐大蛇、六道之门、英杰试炼，再打御灵。",
+        "description": "每周一排在早间日常后面接着刷周常：秘闻副本、真·八岐大蛇、六道之门、英杰试炼，再打御灵。",
         "jitterMinutes": 15,
         "latestStartMinutes": 90
       },
@@ -9989,7 +9971,7 @@
         "days": [
           3
         ],
-        "minuteOfDay": 720,
+        "minuteOfDay": 585,
         "tasks": [
           "weekly-routine",
           "guild-shop",
@@ -9997,7 +9979,7 @@
           "shrine-exchange",
           "shikigami-census"
         ],
-        "description": "每周三采购杂货铺黑蛋蓝票和寮功勋商店，领式神图鉴每周分享的奖励，再去神龛换御行达摩和五星奉为达摩，最后数一遍 UR/SP/SSR/SR、6 星和御魂件数。",
+        "description": "每周三早上排在早间日常后面接着采购杂货铺黑蛋蓝票和寮功勋商店，领式神图鉴每周分享的奖励，再去神龛换御行达摩和五星奉为达摩，最后数一遍 UR/SP/SSR/SR、6 星和御魂件数。",
         "jitterMinutes": 15,
         "latestStartMinutes": 90
       },
@@ -10013,11 +9995,11 @@
           6,
           7
         ],
-        "minuteOfDay": 710,
+        "minuteOfDay": 730,
         "tasks": [
           "version-event"
         ],
-        "description": "大型版本活动期间打开，每天中午从庭院进活动页按设定次数爬塔。超鬼王、对弈竞猜、花车巡游是单独的任务，需要时加进来。",
+        "description": "大型版本活动期间打开，每天中午 12:10 跟斗技同一段，从庭院进活动页按设定次数爬塔。超鬼王、对弈竞猜、花车巡游是单独的任务，需要时加进来。",
         "jitterMinutes": 10,
         "latestStartMinutes": 45
       },
@@ -10055,11 +10037,11 @@
           6,
           7
         ],
-        "minuteOfDay": 840,
+        "minuteOfDay": 735,
         "tasks": [
           "duel"
         ],
-        "description": "周六、周日 14:00 准点联动主号与默认协战小号双机匹配组队斗技，自动完成候补式神上阵。",
+        "description": "周六、周日 12:15 准点联动主号与默认协战小号双机匹配组队斗技，自动完成候补式神上阵。",
         "jitterMinutes": 0,
         "latestStartMinutes": 45,
         "taskConfigs": {
