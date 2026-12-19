@@ -9715,15 +9715,17 @@
           6,
           7
         ],
-        "minuteOfDay": 1120,
+        "minuteOfDay": 1110,
         "tasks": [
+          "wanted-quests",
+          "realm-breach",
+          "guild-breach",
           "daily-activities",
           "area-boss",
           "delegation",
-          "hyakkiyakou",
-          "wanted-quests"
+          "hyakkiyakou"
         ],
-        "description": "晚上 18:40 开始的一段：现世逢魔和密信答题、首领集结、地域鬼王、式神委派、百鬼夜行撒豆，再接 18:00 刷新的悬赏，做完正好 19 点进寮。",
+        "description": "晚上 18:30 上线先接 18:00 刷新的悬赏、清一轮结界和寮突破，再做现世逢魔和密信答题、首领集结、地域鬼王、式神委派、百鬼夜行撒豆，做完正好 19 点进寮。",
         "jitterMinutes": 5,
         "latestStartMinutes": 30
       },
@@ -9803,21 +9805,28 @@
           6,
           7
         ],
-        "minuteOfDay": 1230,
+        "minuteOfDay": 1200,
         "tasks": [
           "soul-farming",
-          "explore-chapter",
-          "tako-nian",
           "realm-breach",
           "guild-breach",
-          "shikigami-foster"
+          "weekly-orochi",
+          "explore-chapter",
+          "tako-nian",
+          "shikigami-foster",
+          "soul-tidy"
         ],
-        "description": "晚间 20:30 接着刷御魂或觉醒副本、章节探索与石距年兽，清完积攒的突破券，最后放第二轮寄养挂过夜。",
+        "description": "晚上 20:00 刷御魂（开了多号组队就把这里的刷御魂去掉），刷完再清一轮突破；地图上刷出真蛇就顺手打掉这周的，再做章节探索和石距年兽，放第二轮寄养挂过夜，最后按强化方案强化到 +3、弃置并奉纳已弃置的御魂。",
         "jitterMinutes": 10,
         "latestStartMinutes": 60,
         "taskConfigs": {
           "soul-farming": {
             "rounds": 30
+          },
+          "soul-tidy": {
+            "batchStrengthen": true,
+            "discardByPlan": true,
+            "offerDiscarded": true
           }
         }
       },
@@ -9830,12 +9839,11 @@
         "minuteOfDay": 585,
         "tasks": [
           "weekly-challenges",
-          "weekly-orochi",
           "weekly-six-realms",
           "hero-trial",
           "spirit-realm"
         ],
-        "description": "每周一排在早间日常后面接着刷周常：秘闻副本、真·八岐大蛇、六道之门、英杰试炼，再打御灵。",
+        "description": "每周一排在早间日常后面接着刷周常：秘闻副本、六道之门、英杰试炼，再打御灵。真蛇改在晚上刷完御魂后看到就打。",
         "jitterMinutes": 15,
         "latestStartMinutes": 90
       },
@@ -9892,7 +9900,7 @@
         "tasks": [
           "team-farming"
         ],
-        "description": "大小号 2 人或 3 人同心队准点同步：主号建房自动跨设备唤醒协战小号跟车刷满寮30，任一账号刷完同步收尾。",
+        "description": "大小号 2 人或 3 人同心队准点同步：主号建房自动跨设备唤醒协战小号跟车刷满寮30，任一账号刷完同步收尾。定好固定队友后打开，同时把「晚间体力刷本」里的单刷御魂去掉。",
         "jitterMinutes": 0,
         "latestStartMinutes": 30,
         "taskConfigs": {
