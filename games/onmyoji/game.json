@@ -3343,48 +3343,6 @@
                 "text": "唤",
                 "danger": "none",
                 "note": "庭院右上「召唤」灯笼（竖字，OCR 拆成 召/唤，只认「唤」），点它 1 秒进召唤页、无过场。随庭院皮肤可能变位置。S21（2400×1080）12-17 样本量的，换算到 1920 参考系"
-              },
-              "金币图标": {
-                "layer": "ui",
-                "anchor": "右上",
-                "box": [
-                  590,
-                  0,
-                  350,
-                  110
-                ],
-                "template": "gold-icon",
-                "minimumScore": 0.75,
-                "danger": "none",
-                "note": "顶部资产栏金币图标（只读数，不点右边的＋）。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures）裁的模板；S21 图标在 1108..1144,30..66，读数框 偏 34,-38 大小 136,46。别的页面换了背景约 0.78"
-              },
-              "勾玉图标": {
-                "layer": "ui",
-                "anchor": "右上",
-                "box": [
-                  860,
-                  0,
-                  330,
-                  110
-                ],
-                "template": "jade-bar-icon",
-                "minimumScore": 0.75,
-                "danger": "none",
-                "note": "顶部资产栏勾玉图标（只读数，不点＋：＋是买勾玉）。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures）裁的模板；S21 图标在 1372..1406,26..70，读数框 偏 46,-44 大小 122,48。召唤页同一图标约 0.78"
-              },
-              "体力图标": {
-                "layer": "ui",
-                "anchor": "右上",
-                "box": [
-                  1130,
-                  0,
-                  320,
-                  110
-                ],
-                "template": "stamina-icon",
-                "minimumScore": 0.75,
-                "danger": "none",
-                "note": "顶部资产栏体力（寿司）图标（只读数，不点＋）。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures）裁的模板；S21 图标在 1638..1676,30..68，读数框 偏 38,-42 大小 130,48；体力过万显示 9.3万"
               }
             }
           },
@@ -4325,19 +4283,6 @@
                   80
                 ],
                 "text": "队伍预设"
-              },
-              "突破券数": {
-                "layer": "ui",
-                "anchor": "中中",
-                "box": [
-                  1700,
-                  8,
-                  210,
-                  64
-                ],
-                "text": "/30",
-                "danger": "none",
-                "note": "右上突破券「N/30」，读分数用（突破券用尽 只认 0/30）。框同 突破券用尽；S21 12-18 截图 2/30 在 1980..2070,25..65"
               }
             },
             "priority": 10
@@ -5449,48 +5394,6 @@
                 "pick": "top",
                 "danger": "none",
                 "note": "式神录里式神立绘下方的御魂六角环，点它进御魂页；没有文字。位置随式神名字长短上下浮动，所以框放宽。模板取自 S21（2400×1080）12-10 截图：式神录帧上 1.000，其他页面 ≤0.35。"
-              },
-              "排序按钮": {
-                "layer": "ui",
-                "anchor": "左上",
-                "box": [
-                  560,
-                  60,
-                  400,
-                  180
-                ],
-                "template": "shiki-list-menu",
-                "minimumScore": 0.85,
-                "danger": "none",
-                "note": "式神列表右上「≡」，点开排序筛选面板（等级/星级/稀有度/入手顺序/式神名称），选一项面板自己收起。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）裁的模板，S21 图标 786..832,122..170（模板中心 809、底 170）。读「我的式神 N」用 偏 -464,-45 大小 170,47；稀有度页签用 偏 全部 -628、UR -538、SP -452、SSR -368、SR -280，dy 30，大小 60,40。庭院、御魂页 ≤0.59"
-              },
-              "排序星级": {
-                "layer": "ui",
-                "anchor": "左上",
-                "box": [
-                  690,
-                  230,
-                  310,
-                  110
-                ],
-                "text": "星级",
-                "exact": true,
-                "danger": "none",
-                "note": "排序筛选面板左列「星级」（S21 约 990,280），切到按星级分页签（全部/6星/5星…）。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）"
-              },
-              "排序稀有度": {
-                "layer": "ui",
-                "anchor": "左上",
-                "box": [
-                  690,
-                  345,
-                  310,
-                  100
-                ],
-                "text": "稀有度",
-                "exact": true,
-                "danger": "none",
-                "note": "排序筛选面板左列「稀有度」（S21 约 990,390），切回按稀有度分页签（全部/UR/SP/SSR/SR/R/N/素材），这是游戏默认。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures 的 assets-2）"
               }
             }
           },
@@ -9248,20 +9151,6 @@
                 "text": "龛",
                 "danger": "none",
                 "note": "召唤页右侧「神龛」小屋上的竖字，只打开神龛。召唤页其他按钮（普通/神秘/勾玉召唤）一律不点"
-              },
-              "蓝票图标": {
-                "layer": "ui",
-                "anchor": "右上",
-                "box": [
-                  960,
-                  0,
-                  340,
-                  110
-                ],
-                "template": "blue-ticket-icon",
-                "minimumScore": 0.85,
-                "danger": "none",
-                "note": "顶部神秘的符咒（蓝票）图标，只读数。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures）裁的模板；S21 图标在 1412..1450,22..68，读数框 偏 31,-44 大小 150,48。左边灰色现世符咒约 0.65"
               }
             }
           },
@@ -9336,20 +9225,6 @@
                 "text": "换取",
                 "danger": "none",
                 "note": "右侧「换取」只是切到式神返魂（真正销毁的是返魂页里的「返魂」按钮，那个标 destroy）。S21 约 2060,620"
-              },
-              "魂图标": {
-                "layer": "ui",
-                "anchor": "右上",
-                "box": [
-                  1560,
-                  0,
-                  360,
-                  110
-                ],
-                "template": "soul-blue-icon",
-                "minimumScore": 0.93,
-                "danger": "none",
-                "note": "右上蓝色「魂」（神龛兑换用的货币）图标，只读数。S21（2400×1080）12-18 截图（hgb-private 分支 claude/asset-captures）裁的模板；S21 图标在 2012..2048,18..62，读数框 偏 32,-40 大小 170,48。左边金色魂约 0.87，所以门槛 0.93"
               }
             }
           },
@@ -9798,10 +9673,9 @@
           "wanted-quests",
           "realm-breach",
           "guild-breach",
-          "shikigami-foster",
-          "account-ledger"
+          "shikigami-foster"
         ],
-        "description": "早上 9:30 一段：领齐签到、邮件、友情点、花合战与商店礼包，清早班悬赏和突破，放第一轮寄养，最后盘点金币、勾玉、体力、蓝票、魂和突破券。",
+        "description": "早上 9:30 一段：领齐签到、邮件、友情点、花合战与商店礼包，清早班悬赏和突破，放第一轮寄养。",
         "jitterMinutes": 10,
         "latestStartMinutes": 60
       },
@@ -9976,10 +9850,9 @@
           "weekly-routine",
           "guild-shop",
           "share-collection",
-          "shrine-exchange",
-          "shikigami-census"
+          "shrine-exchange"
         ],
-        "description": "每周三早上排在早间日常后面接着采购杂货铺黑蛋蓝票和寮功勋商店，领式神图鉴每周分享的奖励，再去神龛换御行达摩和五星奉为达摩，最后数一遍 UR/SP/SSR/SR、6 星和御魂件数。",
+        "description": "每周三早上排在早间日常后面接着采购杂货铺黑蛋蓝票和寮功勋商店，领式神图鉴每周分享的奖励，再去神龛换御行达摩和五星奉为达摩。",
         "jitterMinutes": 15,
         "latestStartMinutes": 90
       },
@@ -10517,42 +10390,6 @@
       "assetName": "friend-collect.729f1d77.png",
       "bytes": 4621,
       "sha256": "729f1d778c079f84f8201d9d7a9236526b651c0771d89c8a09682315c24b09dc"
-    },
-    {
-      "id": "gold-icon",
-      "assetName": "gold-icon.892ae607.png",
-      "bytes": 3127,
-      "sha256": "892ae607d97c5ae7ce59ab343339bbdce2d6bb06a560d8b94f6098ebba16ca23"
-    },
-    {
-      "id": "jade-bar-icon",
-      "assetName": "jade-bar-icon.ec39a791.png",
-      "bytes": 3287,
-      "sha256": "ec39a791348fc20338d0a92de5c04cda5baa2fce84381da25022360589026ddb"
-    },
-    {
-      "id": "stamina-icon",
-      "assetName": "stamina-icon.d11b5636.png",
-      "bytes": 3014,
-      "sha256": "d11b563630aee57436a307d813a522a342ce8217eb193cb72ffbdd84ba627331"
-    },
-    {
-      "id": "blue-ticket-icon",
-      "assetName": "blue-ticket-icon.9a86db73.png",
-      "bytes": 3794,
-      "sha256": "9a86db73cb326df2ba88763eb235fc6072f5cbd20aa3b4b1f46640b2532d4143"
-    },
-    {
-      "id": "soul-blue-icon",
-      "assetName": "soul-blue-icon.2fa647c8.png",
-      "bytes": 3314,
-      "sha256": "2fa647c8e6e843c041112d5e9a0708fd44670edce20ce92356896a020d3838c2"
-    },
-    {
-      "id": "shiki-list-menu",
-      "assetName": "shiki-list-menu.ec63093e.png",
-      "bytes": 2136,
-      "sha256": "ec63093e0c2f76772a2026d2f328abcc326091a16e62a16f0d9d94955b2b4a89"
     }
   ],
   "taskOrder": [
