@@ -81,6 +81,9 @@ jobs:
       - name: Elements used by scripts were seen on their own page's samples (checks/elements.json)
         run: python3 "$GITHUB_WORKSPACE/tasks/tools/element_ledger.py" check
 
+      - name: Page states were judged on every sample after their last change (checks/pages.json)
+        run: python3 "$GITHUB_WORKSPACE/tasks/tools/page_regress.py" check
+
       - name: Set up JDK 17
         if: env.ENGINE_TOKEN != ''
         env:
