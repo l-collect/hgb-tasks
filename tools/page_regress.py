@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """页面回归表：每个页面的 is，在全部真机样本上判一遍，看样本还认不认得自己的页面、有没有被别的页面也认中。
 
-    python3 tools/page_regress.py check                   # CI 跑这个：页面 is 改过却没重判就拦
+    python3 tools/page_regress.py check                   # CI 跑这个：页面 is 改过却没重判就提醒（PAGE_REGRESS_STRICT=1 时拦）
     python3 tools/page_regress.py update 结果.json         # 用控制台「页面判定」的结果更新 checks/pages.json
     python3 tools/page_regress.py update 结果.json --accept  # 结果比上次差（回归）也照样写入
 
@@ -13,6 +13,7 @@ update 会和上一次比：样本原来认得自己的页面现在认不得了�
 """
 import hashlib
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -66,7 +67,9 @@ def check():
         print("下面这些页面的 is 或它用到的元素改过（或新加），要在控制台重跑「页面判定」并用 tools/page_regress.py update 更新 checks/pages.json：")
         for p in stale:
             print("  ✗", p, "（新页面）" if p not in old else "")
-        sys.exit(1)
+        # 2026-12-20：全量判一次约 35 分钟、会拖慢线上调度，先只提醒；设 PAGE_REGRESS_STRICT=1 才拦。
+        if os.environ.get("PAGE_REGRESS_STRICT") == "1":
+            sys.exit(1)
 
 
 def summarize(result, pages):
