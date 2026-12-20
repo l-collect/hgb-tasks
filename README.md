@@ -153,3 +153,18 @@ games/
    ```
 3. 存成文件后跑 `python3 tools/element_ledger.py update 结果.json`，提交 `checks/elements.json`。
 4. 本地 `python3 tools/element_ledger.py check` 通过再开 PR。认不到就按样本改元素的位置或文字，不要拿别的页面的样本凑。
+
+## 页面回归表（CI 会查）
+
+每个带 `is` 的页面，都要在**全部真机样本**上判过一遍，结果记在 `checks/pages.json`：样本还认不认得自己的页面（「本页」），有没有被别的页面也认中（「也认成」，脚本等这一页时可能认错）。这是不碰真机的回归测试，发任务包前用它挡住「改了一个页面、别的页面认不出来了」。
+
+**改了页面的 `is` 或它用到的元素时**
+1. 在已登录的控制台页面里判全部页面、全部样本（改了还没合并的，把 URL 换成分支）：
+   ```js
+   const g = await fetch("https://raw.githubusercontent.com/l-collect/hgb-tasks/main/games/onmyoji/game.json", { cache: "no-store" }).then(r => r.json());
+   const r = await fetch("https://api-hgb.l2cl.link/api/dev/games/onmyoji/judge", { method: "POST", credentials: "include",
+     headers: { "X-YYS-Request": "1", "Content-Type": "application/json" },
+     body: JSON.stringify({ library: g.target.library, resources: g.resources.map(x => x.id) }) }).then(r => r.json());
+   ```
+2. 存成文件后跑 `python3 tools/page_regress.py update 结果.json`。比上次差（原来认得自己页面的样本认不得了、或多被认成别的页面）会列出来并拒绝写入：先改 `is`；确认是预期变了才加 `--accept`。
+3. 提交 `checks/pages.json`，本地 `python3 tools/page_regress.py check` 通过再开 PR。
