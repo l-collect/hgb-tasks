@@ -34,7 +34,7 @@
 | 22 | `games/onmyoji/tasks/explore-chapter.hgb` | **困28 章节探索** | 进探索大地图清理第二十八章（困28），可开加成。已知限制：地图宝箱还不会自动点；困 28 卡住、御魂满等失败结束时，“打完关加成”不会跑，加成可能还开着，请自己关掉 |
 | 23 | `games/onmyoji/tasks/exp-youkai.hgb` | **经验妖怪** | 组队大厅建队挑战经验妖怪（每局 12 体力），可开加成 |
 | 24 | `games/onmyoji/tasks/gold-youkai.hgb` | **金币妖怪** | 组队大厅建队挑战金币妖怪（每局 12 体力），可开加成 |
-| 25 | `games/onmyoji/tasks/tako-nian.hgb` | **石距与年兽** | 探索地图上出现石距或年兽时挑战 |
+| 25 | `games/onmyoji/tasks/tako-nian.hgb` | **石距与年兽** | 探索地图上出现石距时打一次（年兽暂不支持） |
 | 26 | `games/onmyoji/tasks/team-farming.hgb` | **组队协战刷本** | 支持 **2人私密队 / 3人全自建队 / 2+1野人混合队**，主号建房自动联动唤醒 1～2 位协战小号跟车并同步收尾 |
 | 27 | `games/onmyoji/tasks/duel.hgb` | **自动斗技** | 支持单人荣誉挂机、正常自动上阵、自动退场刷名仕荣誉，以及 **周末双号协同斗技（自动上阵3式神）** |
 | 28 | `games/onmyoji/tasks/weekly-challenges.hgb` | **秘闻副本** | 秘闻副本每周挑战 1～10 层 |
