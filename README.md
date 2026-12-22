@@ -31,7 +31,7 @@
 | 19 | `games/onmyoji/tasks/soul-farming.hgb` | **御魂与觉醒刷本** | 八岐大蛇（魂十/悲鸣魂土/神罚魂王）、业原火（贪/嗔/痴）、日轮之陨、永生之海、觉醒材料（火/风/水/雷麒麟） |
 | 20 | `games/onmyoji/tasks/spirit-realm.hgb` | **御灵与契灵** | 御灵之境（壹～叁层）、契灵之境（探查；结契还没做好） |
 | 21 | `games/onmyoji/tasks/hero-trial.hgb` | **英杰试炼** | 源赖光鬼兵演武或兵藏秘境，按局数循环挑战 |
-| 22 | `games/onmyoji/tasks/explore-chapter.hgb` | **困28 章节探索** | 进探索大地图清理第二十八章（困28），可开加成，打完可顺手领地图宝箱。已知限制：困 28 卡住、御魂满等失败结束时，“打完关加成”不会跑，加成可能还开着，请自己关掉 |
+| 22 | `games/onmyoji/tasks/explore-chapter.hgb` | **困28 章节探索** | 进探索大地图清理第二十八章（困28），可开加成。已知限制：地图宝箱还不会自动点；困 28 卡住、御魂满等失败结束时，“打完关加成”不会跑，加成可能还开着，请自己关掉 |
 | 23 | `games/onmyoji/tasks/exp-youkai.hgb` | **经验妖怪** | 组队大厅建队挑战经验妖怪（每局 12 体力），可开加成 |
 | 24 | `games/onmyoji/tasks/gold-youkai.hgb` | **金币妖怪** | 组队大厅建队挑战金币妖怪（每局 12 体力），可开加成 |
 | 25 | `games/onmyoji/tasks/tako-nian.hgb` | **石距与年兽** | 探索地图上出现石距或年兽时挑战 |
