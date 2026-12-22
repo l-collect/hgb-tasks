@@ -101,6 +101,27 @@ jobs:
           git clone --depth 1 --recurse-submodules --shallow-submodules "https://x-access-token:${ENGINE_TOKEN}@github.com/l-collect/hgb-private.git" engine
           ./engine/gradlew -p engine :core:engine:taskRepo --args="check "$GITHUB_WORKSPACE/tasks""
 
+      # Past jobs run again on the scripts before and after this change (README「历史作业回放」). A step that no longer goes
+      # the way it went fails, unless the pull request says `Replay-Ok: <why>`; the text is read now, so a re-run sees an edit.
+      - name: Replay past jobs on the scripts before and after
+        if: env.ENGINE_TOKEN != '' && github.event_name == 'pull_request'
+        env:
+          ENGINE_TOKEN: ${{ secrets.HGB_ENGINE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          if [ ! -d engine/tools/replays ]; then echo "引擎仓库里还没有录像，跳过"; exit 0; fi
+          git -C tasks fetch -q --depth 2 origin "$GITHUB_SHA"
+          git -C tasks worktree add -q --detach "$GITHUB_WORKSPACE/before" "$GITHUB_SHA^1"
+          if ./engine/gradlew -q -p engine :core:engine:taskRepo --args="replay $GITHUB_WORKSPACE/tasks $GITHUB_WORKSPACE/engine/tools/replays $GITHUB_WORKSPACE/before" > replay.txt 2> replay.err; then
+            cat replay.txt; exit 0
+          fi
+          cat replay.txt
+          if ! grep -q '^回放 ' replay.txt; then cat replay.err; echo "::error::回放没跑起来"; exit 1; fi
+          if gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" --jq '.body // ""' | grep '^Replay-Ok: *[^ ]'; then exit 0; fi
+          echo "::error::上面这些步骤在历史作业上走法变了。改错了就修；是有意改的，在 PR 说明里加一行「Replay-Ok: 原因」再重跑这个检查。"
+          exit 1
+
   release:
     needs: check
     # A v* tag releases itself. A push to main releases too (user's decision 2026-12-14: every merge ships as the next
