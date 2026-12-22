@@ -3,7 +3,8 @@
 
     python3 tools/page_regress.py check                   # CI 跑这个：页面 is 改过却没重判就提醒（PAGE_REGRESS_STRICT=1 时拦）
     python3 tools/page_regress.py update 结果.json         # 用控制台「页面判定」的结果更新 checks/pages.json
-    python3 tools/page_regress.py update 结果.json --accept  # 结果比上次差（回归）也照样写入
+    python3 tools/page_regress.py update 结果.json --partial # 只判了几个页面（请求里带 pages）：只更新这几个页面，其他页面和指纹不动
+    python3 tools/page_regress.py update 结果.json --accept  # 结果比上次差（回归）也照样写入，可和 --partial 一起用
 
 回归表 checks/pages.json：
 - "页面"：每个带 is 的界面库页面的指纹（is 和它用到的元素写法）。改了 is 或元素，指纹对不上，要重判。
@@ -72,17 +73,26 @@ def check():
             sys.exit(1)
 
 
-def summarize(result, pages):
-    """控制台判定表 -> {样本名: {本页, 也认成, 原因}}；名字重复的样本在名字后带 id 前 8 位。"""
+def cells_by_name(result):
+    """{样本名: {页面: 判定}}；名字重复的样本在名字后带 id 前 8 位。"""
     rows = result["rows"]
     counts = {}
     for r in rows:
         counts[r["sampleName"]] = counts.get(r["sampleName"], 0) + 1
+    return {r["sampleName"] if counts[r["sampleName"]] == 1 else f"{r['sampleName']}（{r['sample'][:8]}）":
+            {c["page"]: c for c in r["results"]} for r in rows}
+
+
+def own_page(name):
+    """样本名「页面·画面说明」里的页面；没写说明又重名的，去掉后面带的 id。"""
+    return name.split("·")[0].split("（")[0].strip()
+
+
+def summarize(result, pages):
+    """控制台判定表 -> {样本名: {本页, 也认成, 原因}}。"""
     out = {}
-    for r in rows:
-        name = r["sampleName"] if counts[r["sampleName"]] == 1 else f"{r['sampleName']}（{r['sample'][:8]}）"
-        own = r["sampleName"].split("·")[0].strip()
-        cells = {c["page"]: c for c in r["results"]}
+    for name, cells in cells_by_name(result).items():
+        own = own_page(name)
         entry = {}
         if own in pages and own in cells:
             c = cells[own]
@@ -110,16 +120,45 @@ def regressions(old, new):
     return found
 
 
-def update(result_path, accept):
+def merge(old, rows, new):
+    """只判了几个页面：判过的格子换成新结果，没判和判不了的留旧的。上次表里没有的样本不加，它们还没判过其他页面。"""
+    out = {name: dict(entry) for name, entry in old.items()}
+    known = {}
+    for name, cells in rows.items():
+        known[name] = {p for p, c in cells.items() if not c.get("unknown")}
+    for name, now in new.items():
+        if name not in out:
+            continue
+        entry = out[name]
+        if own_page(name) in known[name]:
+            for k in ("本页", "原因"):
+                entry.pop(k, None)
+                if k in now:
+                    entry[k] = now[k]
+        also = sorted((set(entry.pop("也认成", [])) - known[name]) | set(now.get("也认成", [])))
+        if also:
+            entry["也认成"] = also
+    skipped = sorted(set(new) - set(old))
+    if skipped:
+        print(f"有 {len(skipped)} 张样本上次没判过全部页面，这次没加进来")
+    return out
+
+
+def update(result_path, accept, partial=False):
     result = json.loads(Path(result_path).read_text(encoding="utf-8"))
     current = fingerprints()
     judged = {c["page"] for r in result["rows"] for c in r["results"]}
     missing = sorted(set(current) - judged)
-    if missing:
-        print("结果里缺这些页面，请判全部页面（请求里不要带 pages）：", "、".join(missing[:10]))
+    ledger = load() or {}
+    if missing and not partial:
+        print("结果里缺这些页面，请判全部页面（请求里不要带 pages），或加 --partial 只更新判过的：", "、".join(missing[:10]))
         sys.exit(1)
     new = summarize(result, current)
-    old = (load() or {}).get("样本", {})
+    old = ledger.get("样本", {})
+    if partial:
+        new = merge(old, cells_by_name(result), new)
+        before = ledger.get("页面", {})
+        current = {p: fp if p in judged else before[p] for p, fp in current.items() if p in judged or p in before}
     found = regressions(old, new)
     if found:
         print(f"比上次差的 {len(found)} 处：")
@@ -142,8 +181,8 @@ def update(result_path, accept):
 if __name__ == "__main__":
     if len(sys.argv) >= 2 and sys.argv[1] == "check":
         check()
-    elif len(sys.argv) in (3, 4) and sys.argv[1] == "update":
-        update(sys.argv[2], sys.argv[3:] == ["--accept"])
+    elif len(sys.argv) >= 3 and sys.argv[1] == "update" and set(sys.argv[3:]) <= {"--accept", "--partial"}:
+        update(sys.argv[2], "--accept" in sys.argv, "--partial" in sys.argv)
     else:
         print(__doc__)
         sys.exit(2)
