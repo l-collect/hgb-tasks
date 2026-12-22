@@ -167,6 +167,7 @@ games/
      body: JSON.stringify({ library: g.target.library, resources: g.resources.map(x => x.id) }) }).then(r => r.json());
    ```
    全量判一次约 35 分钟，会拖慢线上调度：分批（每批 4 张样本）跑，别在计划集中的时段跑。现在 CI 只提醒不拦。
+   只改了几个页面时，请求里加 `pages: ["页面名", …]` 只判这几个（全部样本仍要判，约 10 分钟），下一步的 update 加 `--partial`。
 2. 存成文件后跑 `python3 tools/page_regress.py update 结果.json`。比上次差（原来认得自己页面的样本认不得了、或多被认成别的页面）会列出来并拒绝写入：先改 `is`；确认是预期变了才加 `--accept`。
 3. 提交 `checks/pages.json`，本地 `python3 tools/page_regress.py check` 通过再开 PR。
 
