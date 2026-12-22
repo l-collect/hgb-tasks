@@ -3962,6 +3962,19 @@
                 ],
                 "text": "追踪"
               },
+              "一键追踪": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  1700,
+                  880,
+                  200,
+                  130
+                ],
+                "template": "bounty-track-all",
+                "minimumScore": 0.8,
+                "note": "悬赏列表右下「一键追踪」菱形钮里的「键」字，点它追踪全部。12-22 真机：4 张都没做、按钮就在画面上，但书法字「追踪」没认出来，被当成全封印，所以按图认。模板裁自 S21 样本 悬赏封印·列表已封印 (2042,912,34,36)：同钮 1.00，真机实时画面 0.93，「取消追踪」0.39"
+              },
               "刷新·判定": {
                 "layer": "ui",
                 "anchor": "中中",
@@ -10593,6 +10606,12 @@
       "assetName": "friend-collect.729f1d77.png",
       "bytes": 4621,
       "sha256": "729f1d778c079f84f8201d9d7a9236526b651c0771d89c8a09682315c24b09dc"
+    },
+    {
+      "id": "bounty-track-all",
+      "assetName": "bounty-track-all.63fe261e.png",
+      "bytes": 2958,
+      "sha256": "63fe261e63e7577aeee72c6ba154537a90a83a8f89f028920cecc75d40896bd5"
     }
   ],
   "taskOrder": [
