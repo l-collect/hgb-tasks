@@ -4202,6 +4202,19 @@
                   }
                 }
               },
+              "进攻按钮": {
+                "layer": "ui",
+                "anchor": "中中",
+                "box": [
+                  284,
+                  150,
+                  1352,
+                  900
+                ],
+                "template": "breach-attack",
+                "minimumScore": 0.85,
+                "note": "点格后弹出的小面板右下橙色按钮上的“进攻”；模板裁自 S21「结界突破·进攻弹窗」。整块区域找图比认字快得多（认字一次约 2.3 秒）"
+              },
               "进攻按钮网格": {
                 "layer": "ui",
                 "anchor": "中中",
@@ -10405,6 +10418,12 @@
       "sha256": "a5a18598cd2e437caad0a48615766aed9d4e6bc042f315fff9e39f0d63f82580"
     },
     {
+      "id": "breach-attack",
+      "assetName": "breach-attack.f7ab3913.png",
+      "bytes": 1591,
+      "sha256": "f7ab39138261ecaf15cc5101a3cced49c184430d465a1707a3e093c604a0d54d"
+    },
+    {
       "id": "event-supply-close",
       "assetName": "event-supply-close.64ff0e47.png",
       "bytes": 5452,
@@ -10504,6 +10523,7 @@
     "结界·到自己结界",
     "突破·认输四次",
     "突破·打开突破页",
+    "突破·点进攻",
     "突破·点掉结算",
     "悬赏·挑来源",
     "悬赏·碎片挑战",
