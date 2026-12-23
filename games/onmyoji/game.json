@@ -3336,6 +3336,18 @@
                 "minimumScore": 0.8,
                 "note": "庭院里悬赏封印入口：纸人头上的“封”字牌（外圈光圈会转，模板只取中间的字牌）。不同庭院皮肤位置不同，所以按图找，不按木牌偏移"
               },
+              "悬赏完成勾": {
+                "layer": "scene",
+                "box": [
+                  0,
+                  200,
+                  1300,
+                  700
+                ],
+                "template": "bounty-done",
+                "minimumScore": 0.85,
+                "note": "有悬赏做完、等领奖时，“封”字牌换成的对勾，点它同样进悬赏列表。模板裁自 12-23 真机 1920×1080 截图 (421,508,44,44)，只取勾和圈内底色：12 张对勾画面 0.993 以上，其他 173 张最高 0.63"
+              },
               "邮件图标·判定": {
                 "layer": "ui",
                 "anchor": "右上",
@@ -10631,6 +10643,12 @@
       "assetName": "bounty-feng.499b35f3.png",
       "bytes": 5479,
       "sha256": "499b35f300f8d961c5407f8bc5c2a7d48f1a80e199f6be5e77240e3d041f4f05"
+    },
+    {
+      "id": "bounty-done",
+      "assetName": "bounty-done.2545dc8f.png",
+      "bytes": 4605,
+      "sha256": "2545dc8fbd9801e21137096c0ca4951bb628a857294713850fe432ef026adb6b"
     },
     {
       "id": "scroll-icon-trial",
