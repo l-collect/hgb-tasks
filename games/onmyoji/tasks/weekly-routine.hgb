@@ -1,7 +1,7 @@
 名称: 杂货铺每周采购
 分类: daily
 优先级: 11
-说明: 杂货铺用勋章、荣誉、魅力换黑蛋、蓝票、御灵钥
+说明: 杂货铺用勋章、荣誉、魅力换黑蛋、蓝票
 
 设置: [
   {
@@ -9,7 +9,7 @@
     "label": "杂货铺",
     "widget": "SWITCH",
     "section": "每周商店采购",
-    "description": "用勋章、荣誉、魅力换黑蛋、蓝票、御灵钥",
+    "description": "用勋章、荣誉、魅力换黑蛋、蓝票",
     "recommended": true,
     "stepId": "mall-weekly"
   },

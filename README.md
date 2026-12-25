@@ -19,7 +19,7 @@
 | 7 | `games/onmyoji/tasks/area-boss.hgb` | **地域鬼王** | 地域鬼王筛选热门挑战，按设定只数打 |
 | 8 | `games/onmyoji/tasks/delegation.hgb` | **式神委派** | 式神委派收获已完成的委派并派发新任务 |
 | 9 | `games/onmyoji/tasks/hyakkiyakou.hgb` | **百鬼夜行** | 町中百鬼夜行自动撒豆一次 |
-| 10 | `games/onmyoji/tasks/weekly-routine.hgb` | **杂货铺每周采购** | 杂货铺用勋章、荣誉、魅力换黑蛋、蓝票、御灵钥 |
+| 10 | `games/onmyoji/tasks/weekly-routine.hgb` | **杂货铺每周采购** | 杂货铺用勋章、荣誉、魅力换黑蛋、蓝票 |
 | 11 | `games/onmyoji/tasks/guild-shop.hgb` | **功勋商店** | 阴阳寮功勋商店每周采购 |
 | 12 | `games/onmyoji/tasks/travel-shop.hgb` | **千物宝库** | 珍旅居千物宝库每周采购 |
 | 13 | `games/onmyoji/tasks/share-collection.hgb` | **图鉴分享** | 式神图鉴每周分享领蓝票（只打开分享面板，不点分享渠道） |
