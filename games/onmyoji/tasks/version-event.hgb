@@ -148,15 +148,6 @@
     "stepId": "run-version-event"
   },
   {
-    "id": "summonBoss",
-    "label": "自动召唤鬼王",
-    "widget": "SWITCH",
-    "section": "活动选择",
-    "description": "超鬼王：没有鬼王时自动点“召唤”（消耗活动道具）",
-    "recommended": true,
-    "stepId": "run-version-event"
-  },
-  {
     "id": "rounds",
     "label": "局数",
     "widget": "NUMBER",
