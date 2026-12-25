@@ -389,6 +389,12 @@
           "priority": 10
         },
         {
+          "id": "chapter-entry-solo",
+          "name": "章节入口单人",
+          "state": "章节入口单人",
+          "priority": 10
+        },
+        {
           "id": "area-boss",
           "name": "地域鬼王",
           "state": "地域鬼王",
@@ -572,6 +578,12 @@
         {
           "id": "rt-entry-explore",
           "from": "chapter-entry",
+          "to": "explore",
+          "use": "导航·章节入口返回"
+        },
+        {
+          "id": "rt-entry-solo-explore",
+          "from": "chapter-entry-solo",
           "to": "explore",
           "use": "导航·章节入口返回"
         },
@@ -5751,6 +5763,15 @@
                 "text": "组队"
               }
             },
+            "priority": 10
+          },
+          "章节入口单人": {
+            "is": [
+              "章节入口.困难",
+              "章节入口.入口返回",
+              "没 章节入口.组队"
+            ],
+            "elements": {},
             "priority": 10
           },
           "章节场景": {
