@@ -160,9 +160,9 @@ jobs:
             echo "main 已有标签 $HEAD_TAG，由标签自己发版"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0
           fi
           # Merges seconds apart: only the newest commit releases, its version has all of them. An older one tagging later
-          # would put old content under a higher version. A newer [skip release] commit never releases, so it doesn't count.
+          # would put old content under a higher version. Only commits pushed to main count (first parents), and not a [skip release] one: nothing else gets a release run.
           git fetch --force origin '+refs/heads/main:refs/remotes/origin/main'
-          for c in $(git rev-list HEAD..origin/main); do
+          for c in $(git rev-list --first-parent HEAD..origin/main); do
             if ! git log -1 --pretty=%B "$c" | grep -qF '[skip release]'; then
               echo "main 上已有更新的提交 $c，由它一起发版"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0
             fi
