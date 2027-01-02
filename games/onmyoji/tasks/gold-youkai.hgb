@@ -137,8 +137,8 @@
     "label": "开经验 +100%",
     "widget": "SWITCH",
     "section": "加成",
-    "description": "开打前在“加成”里打开（有这张卡才开）",
-    "recommended": true,
+    "description": "加经验，不加金币；想顺带练狗粮再开",
+    "recommended": false,
     "stepId": "buff-on"
   },
   {
@@ -146,7 +146,7 @@
     "label": "开经验 +50%",
     "widget": "SWITCH",
     "section": "加成",
-    "recommended": true,
+    "recommended": false,
     "stepId": "buff-on"
   },
   {
@@ -154,8 +154,8 @@
     "label": "开金币 +100%",
     "widget": "SWITCH",
     "section": "加成",
-    "description": "练狗粮主要看经验，金币卡留给刷御魂",
-    "recommended": false,
+    "description": "开打前在“加成”里打开（有这张卡才开）",
+    "recommended": true,
     "stepId": "buff-on"
   },
   {
